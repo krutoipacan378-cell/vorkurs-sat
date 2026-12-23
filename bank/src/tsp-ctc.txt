@@ -1,0 +1,233 @@
+=== tsp-01 | 1
+P: Most birds sing to defend a territory or to attract a mate. The superb lyrebird of Australia does both, but it sings with borrowed material. A male may string together the calls of a dozen other species, and birds living near people have been heard copying camera shutters and car alarms. Researchers believe that females prefer males with larger collections of sounds.
+Q: Which choice best describes the overall structure of the text?
++ It makes a general statement about birds and then describes a species with an unusual way of singing. || Сначала сказано о большинстве птиц, затем подробно о лирохвосте и его подражаниях.
+- It presents a debate among researchers and then supports one side of it. || Спора учёных в тексте нет.
+- It describes a problem facing a species and then proposes a solution. || Ни проблемы, ни решения нет.
+- It compares the songs of two species of birds and then explains which of the two is louder and why. || Сравнения двух видов и громкости нет.
+
+=== tsp-02 | 1
+P: The following text is from a short story about a girl waiting for her brother's ship.
+
+Ines had counted the boats twice. Eleven had gone out, and ten had come home. She did not say this to her mother, who was mending a net with great attention, passing the needle through the same knot again and again. The lamp had been lit an hour early.
+Q: Which choice best states the main purpose of the text?
++ To show that the characters are quietly anxious about someone who has not returned || Одной лодки не хватает, мать штопает один и тот же узел, лампу зажгли рано — это тихая тревога.
+- To explain how fishing nets are repaired || Сеть — деталь, которая выдаёт волнение матери.
+- To describe a disagreement between a girl and her mother about whether a net can be repaired || Они не спорят: Инес просто молчит.
+- To celebrate the return of a group of boats || Настроение тревожное, одна лодка не вернулась.
+
+=== tsp-03 | 1
+P: Paper was once made mostly from rags. As printing spread in the 1800s, mills could not collect enough old cloth to meet demand. <u>Manufacturers tried straw, grass, and other plant fibers before settling on wood pulp.</u> Because trees were plentiful, the price of paper fell sharply, and cheap newspapers and novels soon followed.
+Q: Which choice best describes the function of the underlined sentence in the text as a whole?
++ It describes the search for a replacement for a material that had become scarce. || Тряпья не хватало, и производители перебирали замену, пока не выбрали древесину.
+- It explains why printing spread in the 1800s. || Распространение печати — причина нехватки, а не то, что объясняет эта фраза.
+- It argues that paper made from rags was of higher quality than the wood-pulp paper that replaced it. || Качество бумаги не сравнивается.
+- It gives an example of a novel made possible by cheap paper. || Романы упомянуты позже и без примеров.
+
+=== tsp-04 | 1
+P: How does a gecko walk across a ceiling? For a long time, people guessed that its feet were sticky or worked like suction cups. Neither idea is correct. Each toe is covered with hundreds of thousands of tiny hairs, and each hair splits into even smaller tips. The tips come so close to a surface that weak forces between molecules, added together, can hold the animal's full weight.
+Q: Which choice best describes the overall structure of the text?
++ It asks a question, rejects two possible answers, and then gives the correct explanation. || Вопрос, две неверные догадки, затем верное объяснение про волоски.
+- It describes an experiment on animals, reports its results, and then questions whether they are accurate. || Никакой опыт не описан.
+- It introduces an animal, lists its habitats, and then warns of threats to it. || Нет ни мест обитания, ни угроз.
+- It states a theory, provides evidence for it, and then shows that it is outdated. || Верное объяснение идёт в конце и не опровергается.
+
+=== tsp-05 | 1
+P: The following text is from a novel about a boy starting work at a bakery.
+
+Mr. Aldous did not believe in instructions. "You'll see how it's done," he said, and then he did it, so quickly that Tomas saw only flour and elbows. By noon Tomas had ruined two trays of rolls. Mr. Aldous looked at them, broke one open, and ate it. "Better than my first," he said.
+Q: Which choice best describes the function of the final sentence in the text as a whole?
++ It reveals an unexpected kindness in Mr. Aldous. || До этого пекарь казался нетерпеливым, а последняя реплика ободряет мальчика.
+- It shows that Mr. Aldous plans to replace Tomas. || Он хвалит, а не увольняет.
+- It proves that Tomas has followed the instructions correctly. || Булочки испорчены, а инструкций не было.
+- It explains why Mr. Aldous works so quickly. || О причинах скорости фраза не говорит.
+
+=== tsp-06 | 1
+P: Every autumn, volunteers along the coast walk the same stretches of beach and record each piece of trash they find. A single walk reveals little. But because the counts have been repeated for more than twenty years, they show which kinds of litter are increasing and whether new laws have made a difference.
+Q: Which choice best states the main purpose of the text?
++ To explain why a long-running project produces useful information || Одна прогулка мало что даёт, а двадцать лет подсчётов показывают тенденции.
+- To persuade readers to volunteer for a beach cleanup || Призыва участвовать нет, волонтёры считают мусор, а не убирают.
+- To criticize a law that was intended to reduce the amount of litter on beaches || Законы упомянуты как то, что можно оценить, без критики.
+- To describe the most common kinds of trash found on beaches || Виды мусора не названы.
+
+=== tsp-07 | 2
+P: In the 1930s, the linguist Lorenzo Dow Turner began recording speakers of Gullah, a language of the coastal islands of South Carolina and Georgia. Many scholars had described Gullah as merely imperfect English. Turner, who studied several West African languages, <u>traced thousands of Gullah words and names to African sources</u>. His 1949 book changed how linguists thought about the origins of the language.
+Q: Which choice best describes the function of the underlined portion in the text as a whole?
++ It presents the evidence that undermined a view held by many scholars. || Тысячи африканских слов опровергли мнение, что гулла — просто испорченный английский.
+- It illustrates a weakness in the methods Turner used. || Слабостей метода текст не называет.
+- It explains why Turner first became interested in studying the languages of West Africa. || О причинах интереса не сказано.
+- It summarizes the view that Turner's book was written to defend. || Книга опровергала прежний взгляд, а подчёркнуто доказательство, а не чужое мнение.
+
+=== tsp-08 | 2
+P: The following text is from a novel. Edda has inherited her aunt's house.
+
+The house had been described to Edda as "full of character," and she now understood that character meant stairs. They began behind doors where one expected closets; they rose three steps and thought better of it. Her aunt, who had lived here for fifty years, was said never to have fallen. Edda, on her first evening, fell twice, and apologized each time to the banister.
+Q: Which choice best describes the main purpose of the text?
++ To give a humorous picture of a character's first evening in an odd house || Лестницы, которые «передумали», и извинения перед перилами — это шутливое знакомство с домом.
+- To suggest that a house is too dangerous for anyone to live in || Тётя прожила там пятьдесят лет, тон шутливый.
+- To contrast a character's childhood memories with her present life || Воспоминаний детства нет.
+- To explain why a character has decided to sell a house || О продаже ни слова.
+
+=== tsp-09 | 2
+P: Economists have long used the price of a product to estimate how much people value it. This works poorly for things that have no price, such as a quiet park or a clean river. One alternative is to study what people give up to enjoy them: the hours they spend traveling to the park, for instance, or the higher rent they pay to live near the river. Such figures are only estimates, but they are better than treating the park as worth nothing.
+Q: Which choice best describes the overall structure of the text?
++ It points out a limitation of a common method and then describes another approach that addresses it. || Цена не работает для парка и реки, поэтому предложен другой способ оценки.
+- It describes two rival methods, compares the results that each one produces, and then concludes that neither can be trusted. || Второй способ назван полезным, хотя и приблизительным.
+- It explains the history of a method and then predicts how it will develop. || Ни истории, ни прогноза нет.
+- It presents a surprising result and then lists several possible causes of it. || Неожиданного результата нет.
+
+=== tsp-10 | 2
+P: Sea otters eat sea urchins, and sea urchins eat kelp. When hunters nearly wiped out the otters along parts of the Pacific coast, urchins multiplied and stripped the seafloor bare. <u>Where otters have returned, the kelp has often returned as well, along with the fish that shelter in it.</u> The pattern suggests that a single predator can hold an entire community together.
+Q: Which choice best describes the function of the underlined sentence in the text as a whole?
++ It provides support for the claim made in the sentence that follows. || Возвращение водорослей и рыб вместе с выдрами подкрепляет вывод о роли одного хищника.
+- It introduces an exception to the pattern described in the text. || Это не исключение, а подтверждение закономерности.
+- It explains why hunters pursued sea otters along parts of the Pacific coast. || О причинах охоты не сказано.
+- It questions whether urchins actually eat kelp. || Питание ежей под сомнение не ставится.
+
+=== tsp-11 | 2
+P: The following text is from a poem.
+
+The clock my father could not mend
+still stands and tells one hour.
+I do not wind it, nor pretend
+it has some hidden power.
+But twice a day the light comes round
+to where its two hands rest,
+and for a minute, without sound,
+it's right as all the rest.
+Q: Which choice best describes the overall structure of the text?
++ The speaker describes a broken object and then identifies moments in which it seems to work. || Сначала сломанные часы, затем две минуты в день, когда они «правы».
+- The speaker recalls repairing an object and then regrets having done so. || Часы никто не починил.
+- The speaker praises a family member and then lists several of that person's most impressive achievements. || Об успехах отца не говорится.
+- The speaker compares two clocks and then chooses the more accurate one. || Описаны только одни часы.
+
+=== tsp-12 | 2
+P: Visitors to the reconstructed village often ask the guides which parts are "real." The guides have learned to answer with a question of their own. A roof thatched last spring by a craftsman using medieval tools, or a stone wall that is original but has been moved forty miles: which of these is authentic? <u>Few visitors settle on an answer, but most look at the buildings longer afterward.</u>
+Q: Which choice best describes the function of the underlined sentence in the text as a whole?
++ It indicates the effect that the guides' question tends to have on visitors. || Фраза сообщает, что после вопроса посетители дольше рассматривают постройки.
+- It provides the correct answer to the guides' question. || Ответа нет: посетители к нему не приходят.
+- It criticizes visitors for misunderstanding the village's history. || Критики нет, скорее одобрение.
+- It explains how the village was reconstructed. || О самом восстановлении эта фраза не говорит.
+
+=== tsp-13 | 2
+P: Until recently, textbooks stated that the human tongue has separate zones for sweet, salty, sour, and bitter tastes. The claim can be traced to a 1901 paper that reported slight differences in sensitivity around the tongue's edge. Later writers copied its graph without its cautions, and slight differences became strict borders. In fact, every region of the tongue that has taste buds can detect every basic taste.
+Q: Which choice best states the main purpose of the text?
++ To explain how a mistaken idea grew out of a misread piece of research || Осторожные данные 1901 года переписали без оговорок, и получилась ошибочная карта языка.
+- To argue that the 1901 paper contained invented data || Статья сообщала о реальных небольших отличиях, исказили её другие.
+- To describe how taste buds in different regions of the tongue send signals to the brain || О передаче сигналов в мозг не сказано.
+- To recommend that textbooks stop printing graphs || Такой рекомендации нет.
+
+=== tsp-14 | 3
+P: In her history of the telephone, Asha Verran resists the temptation to tell a story of steady progress. She lingers over devices that failed, letters from customers who saw no use for the thing, and a company memo predicting that the public would never tolerate being interrupted by a bell. The effect is not to diminish the inventors but <u>to restore the uncertainty in which they worked</u>.
+Q: Which choice best describes the function of the underlined portion in the text as a whole?
++ It identifies what Verran achieves by including material that a simpler account would leave out. || Неудачи, письма и записка возвращают в рассказ неизвестность — вот результат её подхода.
+- It concedes a flaw in Verran's selection of historical sources. || Это достоинство книги, а не уступка критикам.
+- It restates a prediction that Verran considers mistaken. || Предсказание было в записке компании, а не здесь.
+- It suggests that the inventors themselves came to doubt whether the telephone would ever have any practical value. || Речь о неясном исходе, а не о сомнениях изобретателей.
+
+=== tsp-15 | 3
+P: The following text is from a short story. Mr. Pell is a retired judge.
+
+It was Mr. Pell's custom to read the newspaper aloud, and it was his household's custom not to listen. Both parties honored the arrangement. If a niece looked up at the word "earthquake," he paused, displeased, as though a member of the jury had spoken; and when her eyes returned to her sewing he resumed, reassured that he was being properly ignored.
+Q: Which choice best describes the overall structure of the text?
++ It describes a household routine and then shows how a character reacts to a break in it. || Сначала обычай читать и не слушать, затем реакция судьи, когда племянница вдруг слушает.
+- It introduces a family conflict and then explains how it was resolved. || Конфликта нет: обе стороны довольны порядком.
+- It recounts a news event and then describes its effect on a town. || Землетрясение — только слово из газеты.
+- It lists a character's habits and then reveals why he left his profession. || О причинах ухода из профессии не сказано.
+
+=== tsp-16 | 3
+P: That bees can be trained to associate a scent with food is well established. Whether they can form something like an expectation is harder to say. In one experiment, bees that had received a surprise drop of sugar water flew more quickly toward an unfamiliar flower than bees that had not. <u>The authors are careful to say that this resembles optimism in its effects, not that it is felt as optimism.</u> Even so, the result has made simple descriptions of insects as machines harder to defend.
+Q: Which choice best describes the function of the underlined sentence in the text as a whole?
++ It clarifies the limits of what the experiment's authors claim to have shown. || Авторы говорят о сходстве в действии, но не о чувстве — это граница вывода.
+- It rejects the experiment's results as unreliable. || Результаты не отвергнуты, оговорён лишь их смысл.
+- It describes a second experiment that was designed to confirm the results of the first. || Второго опыта нет.
+- It defines a term that scientists use to describe scent training. || Обучение запахам упомянуто раньше и термина не требует.
+
+=== tsp-17 | 3
+P: Translators of comic writing face an awkward choice. A pun that depends on two English words sounding alike will rarely survive in another language. The translator can explain the joke in a footnote, which preserves its meaning and kills it, or replace it with a different joke, which preserves the laughter and abandons the text. Readers who praise a translation as both faithful and funny seldom realize which of the two they have been given.
+Q: Which choice best states the main purpose of the text?
++ To describe a dilemma in translation in which each option sacrifices something || Сноска губит шутку, замена бросает текст: у каждого пути своя цена.
+- To argue that comic writing should not be translated || Запрета на перевод автор не предлагает.
+- To recommend footnotes as the best way of handling puns || Сказано, что сноска убивает шутку.
+- To explain why some languages contain more puns than others do || Языки по числу каламбуров не сравниваются.
+
+=== tsp-18 | 3
+P: It is tempting to picture the medieval mapmaker as someone who tried to draw the world accurately and failed. <u>The picture is unfair.</u> Many large maps of the period were not meant for travelers at all. They placed Jerusalem at the center, set events from different centuries side by side, and filled the margins with moral lessons. Judged as guides to the road, they are hopeless; judged as summaries of what their makers thought worth knowing, they are remarkably complete.
+Q: Which choice best describes the function of the underlined sentence in the text as a whole?
++ It signals that the text will challenge the assumption described in the previous sentence. || «Несправедливо» отвергает привычный взгляд, а дальше идёт возражение.
+- It expresses doubt about whether medieval maps have survived. || О сохранности карт не сказано.
+- It introduces evidence that medieval travelers who relied on such maps were often lost. || О путешественниках сказано лишь, что карты были не для них.
+- It summarizes the moral lessons that appeared on medieval maps. || Уроки упомянуты позже, без пересказа.
+
+=== tsp-19 | 3
+P: The following text is from a novel. Lydia has just been offered a post abroad.
+
+She read the letter standing, as if to sit down would be to accept it. It was a handsome offer; it was, in fact, exactly the offer she had described to friends for years as the one she would take at once. She folded it along its creases and set it under the sugar bowl, where, she told herself, she would be sure to see it.
+Q: Which choice best describes the function of the final sentence in the text as a whole?
++ It suggests that Lydia is less eager to go than she has claimed. || Годами говорила, что согласится сразу, а сама прячет письмо под сахарницу и откладывает.
+- It shows that Lydia has forgotten the contents of the letter. || Она помнит условия и сравнивает их со своими словами.
+- It reveals that Lydia's friends disapprove of the offer. || Мнение друзей не названо.
+- It indicates that Lydia has already written a reply. || Ответа она не писала.
+
+=== ctc-01 | 1
+P1: Homework in elementary school does little good. Young children learn mostly through play and conversation, and an evening of worksheets takes time from both. Schools that have ended homework in the early grades report happier families and no drop in test scores.
+P2: Homework for young children need not mean worksheets. Ten minutes of reading with a parent each night builds vocabulary and, just as important, the habit of setting aside time to learn. The question is not whether to assign homework but what kind.
+Q: Based on the texts, how would the author of Text 2 most likely respond to the argument in Text 1?
++ By suggesting that it considers only one kind of homework || Автор 2 замечает, что домашняя работа бывает не только листами с упражнениями.
+- By claiming that worksheets are the best use of an evening || Автор 2 сам отходит от листов с заданиями.
+- By arguing that play has no value for young children || Об игре автор 2 ничего плохого не говорит.
+- By agreeing that all homework should be ended || Он прямо предлагает задавать чтение.
+
+=== ctc-02 | 2
+P1: The collapse of the ancient port of Tessara is usually blamed on invaders. Burn marks on the harbor walls and a layer of ash in the merchants' quarter show that the city was attacked and never recovered.
+P2: Sediment cores from Tessara's harbor show that it had been filling with silt for at least a century before the fire. By then, large ships could no longer dock there, and trade had already shifted down the coast. The attackers burned a city that was half empty.
+Q: Based on the texts, how would the author of Text 2 most likely view the explanation presented in Text 1?
++ As incomplete, because the city was already in decline before it was attacked || Пожар не отрицается, но упадок начался за век до него из-за ила.
+- As convincing, because the sediment cores confirm the date of the fire that destroyed the city || Осадок показывает заиливание гавани, а не дату пожара.
+- As mistaken, because there is no evidence that the city was burned || Автор 2 сам пишет, что город сожгли.
+- As irrelevant, because Tessara was never an important port || Торговля там была, пока гавань не обмелела.
+
+=== ctc-03 | 2
+P1: A 2016 survey of office workers found that those in open-plan spaces spoke to their colleagues less, not more, than those with private offices. Psychologists who study such spaces conclude that workers who feel watched withdraw behind headphones and e-mail.
+P2: Whether an open office encourages conversation depends on what surrounds it. In firms where I have consulted, open floors worked well when they were paired with small rooms for private calls and quiet work. Without such rooms, people had nowhere to retreat, and so they retreated from one another.
+Q: Based on the texts, both authors would most likely agree with which statement?
++ In some open-plan offices, workers avoid talking with one another. || В тексте 1 это результат опроса, в тексте 2 — случай без отдельных комнат.
+- Open-plan offices should be replaced by private offices. || Автор 2 считает, что открытые этажи могут работать хорошо.
+- Headphones are the main cause of poor communication at work. || Наушники упомянуты только в тексте 1 и как следствие.
+- Small rooms for private calls are too costly for most firms. || О стоимости не говорит никто.
+
+=== ctc-04 | 2
+P1: Crows in several cities drop walnuts at intersections and collect the pieces after cars have crushed them. Observers have concluded that the birds deliberately use cars as nutcrackers, an impressive case of animal planning.
+P2: Researchers who watched crows at one busy crossing compared periods with and without traffic. The birds dropped nuts just as often when no cars were coming, and just as often on empty stretches of road. Crows drop nuts on hard surfaces; sometimes, a car happens to arrive.
+Q: Based on the texts, how would the researchers in Text 2 most likely respond to the conclusion described in Text 1?
++ They would argue that the birds' behavior does not depend on the presence of cars. || Вороны бросали орехи одинаково часто с машинами и без них.
+- They would agree that crows plan their actions around traffic. || Их наблюдения показывают обратное.
+- They would claim that crows are unable to open walnuts without the help of passing cars. || Вороны бросают орехи на твёрдое и раскалывают их.
+- They would suggest that the observers watched a different species. || О другом виде речи нет.
+
+=== ctc-05 | 3
+P1: Biographers of the painter Ilse Marrow have treated her final decade, in which she exhibited nothing, as a period of defeat. Having lost her dealer and her eyesight, the usual account goes, she simply stopped.
+P2: The studio inventory made after Marrow's death lists over two hundred small works in wax and clay, none of them mentioned in her letters. They are rough, and many are broken. But an artist who has given up does not order clay every spring for nine years.
+Q: Based on the texts, how would the author of Text 2 most likely characterize the "usual account" described in Text 1?
++ As mistaking a lack of exhibitions for a lack of work || Она не выставлялась, но девять лет лепила: это видно по описи и заказам глины.
+- As exaggerating the importance of Marrow's dealer || О роли дилера автор 2 не говорит.
+- As relying too heavily on the studio inventory || Опись приводит автор 2, а привычный рассказ её не учитывает.
+- As unfairly criticizing the quality of the sculptures that Marrow made || Привычный рассказ о скульптурах не упоминает, а грубость признаёт сам автор 2.
+
+=== ctc-06 | 3
+P1: Economist Rafael Osei argues that small shops survive competition from large chains by offering what chains cannot: advice, credit to familiar customers, and a place to talk. Where such shops have closed, he contends, it is because they tried to compete on price.
+P2: Interviews with the owners of sixty small shops that closed in one region reveal that most had offered generous service to the end. What they could not survive was rent, which doubled in five years as new housing brought in wealthier residents, many of whom were also loyal customers.
+Q: Based on the texts, how would the author of Text 2 most likely respond to Osei's claim about shops that have closed?
++ By noting that many shops failed for a different reason || Магазины хорошо обслуживали, но не выдержали аренды, а не ценовой борьбы.
+- By asserting that good service is of little interest to wealthy customers || Наоборот, многие состоятельные жители были верными покупателями.
+- By suggesting that shops should have lowered their prices sooner || О снижении цен автор 2 не говорит.
+- By confirming that chains offer better service than small shops do || Сервис сетей в тексте 2 не обсуждается.
+
+=== ctc-07 | 3
+P1: The so-called Mozart effect began with a modest 1993 finding: college students who listened to ten minutes of Mozart did slightly better on a test of spatial reasoning than students who sat in silence. The improvement faded within about fifteen minutes.
+P2: Later experiments compared Mozart not with silence but with other pleasant experiences, such as a lively story. Listeners who enjoyed the story improved just as much as those who enjoyed the music. A brief lift in mood and alertness, it seems, helps on many tasks.
+Q: Based on the texts, the experiments described in Text 2 most directly suggest which interpretation of the finding described in Text 1?
++ The students may have benefited from being in a better mood rather than from the music itself. || Приятная история помогла не хуже Моцарта, значит дело в настроении и бодрости.
+- The students who sat in silence may have been less skilled at spatial reasoning before the study began. || О начальных способностях групп ничего не сказано.
+- The improvement would have lasted longer if the music had been livelier. || Длительность эффекта в тексте 2 не изучали.
+- The test of spatial reasoning did not measure any real ability. || Надёжность теста не обсуждается.

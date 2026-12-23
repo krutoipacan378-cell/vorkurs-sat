@@ -1,0 +1,389 @@
+=== cid-01 | 1
+P: The Great Barrier Reef is often called the largest living structure on Earth, but it is not a single organism. It consists of nearly 3,000 separate reefs, each built up over thousands of years by colonies of tiny animals called coral polyps. As old polyps die, new ones grow on top of their hard skeletons, and the reef slowly rises.
+Q: Which choice best states the main idea of the text?
++ The Great Barrier Reef is a collection of many reefs formed gradually by small animals. || Текст объясняет, что риф состоит из тысяч рифов, медленно построенных полипами.
+- The Great Barrier Reef is the oldest reef on Earth. || О самом старом рифе не сказано.
+- Coral polyps can survive only by attaching themselves to the hard skeletons of other polyps. || Сказано лишь, что новые растут поверх старых, а не что иначе не выживут.
+- The Great Barrier Reef has stopped growing in recent years. || Об остановке роста речи нет.
+
+=== cid-02 | 1
+P: The following text is from a short story. Marguerite has moved to a new city.
+
+For the first month Marguerite wrote home every evening, and every evening she wrote that all was well. She described the park, the trams, the baker who had learned her name. She did not mention that she took the long way back to her room each night because the short way passed a window where a family sat at supper.
+Q: According to the text, why does Marguerite take the long way back to her room?
++ She wants to avoid seeing a family eating together. || Короткий путь идёт мимо окна, за которым ужинает семья.
+- She enjoys walking through the park. || Парк упомянут в письмах, а не как причина маршрута.
+- She hopes to meet the baker. || Пекарь — деталь из писем.
+- She is afraid of the trams. || О страхе перед трамваями не сказано.
+
+=== cid-03 | 1
+P: When a honeybee finds a good patch of flowers, it returns to the hive and performs a "waggle dance." The angle of the dance shows the direction of the flowers relative to the sun, and the length of the waggling part shows how far away they are. Other bees follow the dancer closely and then fly out to the spot, often arriving with surprising accuracy.
+Q: According to the text, what does the length of the waggling part of the dance indicate?
++ The distance to the flowers || Прямо сказано: длина показывает, как далеко цветы.
+- The direction of the flowers || Направление показывает угол танца.
+- The number of flowers || О числе цветов танец не сообщает.
+- The position of the sun || Солнце — точка отсчёта для угла.
+
+=== cid-04 | 1
+P: In 1854, a deadly outbreak of cholera struck a London neighborhood. Most doctors believed that the disease spread through bad air. The physician John Snow recorded where each victim had lived and noticed that the deaths clustered around a single water pump on Broad Street. He persuaded officials to remove the pump's handle, and the map he later drew of the deaths became a famous early example of tracing a disease to its source.
+Q: Which choice best states the main idea of the text?
++ By tracking where victims lived, Snow found evidence linking an outbreak to a particular source of water. || Адреса умерших указали на одну колонку — в этом суть рассказа.
+- Snow proved that most doctors of his time had falsified their records of how patients in the area had died. || О подделке записей не сказано.
+- Cholera disappeared from London after the pump handle was removed. || Об исчезновении холеры из города текст не говорит.
+- Officials refused to act on the information that Snow had gathered. || Чиновники как раз сняли ручку насоса.
+
+=== cid-05 | 2
+P: Sourdough bread rises without packaged yeast. Bakers instead keep a "starter," a mixture of flour and water in which wild yeasts and bacteria live together. The yeasts produce the gas that lifts the dough, while the bacteria produce acids that give the bread its tang and keep mold from growing. Because each starter holds its own community of microbes, two bakers using the same recipe may produce noticeably different loaves.
+Q: Based on the text, what accounts for differences between loaves made from the same recipe?
++ The particular microbes living in each baker's starter || В каждой закваске своё сообщество микробов, отсюда разница.
+- The amount of packaged yeast that each baker adds || Пакетированных дрожжей в этом хлебе нет.
+- The presence of mold in some starters but not in others || Кислоты как раз не дают плесени расти.
+- The length of time that each loaf is baked || О времени выпечки не сказано.
+
+=== cid-06 | 2
+P: The following text is from a novel. Anselm is a piano tuner.
+
+People assumed that Anselm loved music, and he let them. What he loved was the moment just before it: the string drawn tighter by degrees, the two notes quarreling, then quarreling less, and then the sudden absence of any quarrel at all. When the owner sat down to try the instrument, he was usually already putting on his coat.
+Q: Which choice best states the main idea of the text?
++ Anselm takes pleasure in tuning itself rather than in the music that follows. || Он любит миг, когда ноты перестают «ссориться», а когда начинают играть, уже надевает пальто.
+- Anselm wishes that he had become a professional pianist. || О такой мечте не сказано.
+- Anselm dislikes the people whose pianos he tunes. || Он уходит от музыки, а не из неприязни к владельцам.
+- Anselm hurries through his work because he has many customers waiting for him. || Он наслаждается процессом, спешки нет.
+
+=== cid-07 | 2
+P: Museums in cold climates often struggle to keep the air humid enough for wooden objects, which can crack when they dry out. For years the standard advice was to hold humidity at exactly 50 percent. Conservators now accept a wider range, since measurements have shown that most wood tolerates slow seasonal changes well. What damages it is rapid change, such as the drop that occurs when a heating system switches on.
+Q: According to the text, what have measurements shown about most wooden objects?
++ They can withstand gradual changes in humidity. || Медленные сезонные изменения дерево переносит хорошо.
+- They must be kept at exactly 50 percent humidity. || Это старый совет, от которого отошли.
+- They crack more often in summer than in winter. || Лето с зимой не сравнивают.
+- They are unaffected by heating systems. || Включение отопления как раз вредно.
+
+=== cid-08 | 2
+P: The Harlem Renaissance is usually dated to the 1920s and placed, as its name suggests, in New York. But many of its writers published first in newspapers based in Chicago, Baltimore, and Pittsburgh, whose readers were spread across the country. A poem printed in one of these papers might be read aloud in a Mississippi kitchen within days. The movement had a neighborhood's name and a nation's audience.
+Q: Which choice best states the main idea of the text?
++ The Harlem Renaissance reached well beyond the place for which it is named. || Газеты из разных городов несли тексты по всей стране — «имя района, аудитория страны».
+- The Harlem Renaissance began later than most historians believe. || О пересмотре дат речи нет.
+- Writers of the Harlem Renaissance generally preferred living in Chicago to living in New York. || О предпочтениях писателей не сказано.
+- Newspapers in the 1920s printed more poetry than books did. || Газеты с книгами не сравниваются.
+
+=== cid-09 | 2
+P: The following text is from a poem.
+
+I planted beans the week you left
+and did not think of why.
+They climbed the string, they climbed the post,
+they had designs on sky.
+I water them. I tie them back.
+I tell them, not so fast.
+There is a use in growing things
+that do not ask the past.
+Q: Which choice best describes the speaker's attitude toward the beans?
++ The speaker finds comfort in caring for plants that have no connection to a loss. || Польза в том, чтобы растить то, что «не спрашивает о прошлом», — это утешение после расставания.
+- The speaker is annoyed that the beans have grown without permission. || «Not so fast» сказано ласково, раздражения нет.
+- The speaker is growing the beans in order to give them to the person who left when that person returns. || О подарке ничего не сказано.
+- The speaker regrets having planted the beans. || В конце говорится о пользе, а не о сожалении.
+
+=== cid-10 | 3
+P: Historians of technology used to ask why the steam engine was not developed in other places that possessed the necessary knowledge. The question assumed that knowledge was what mattered. More recent work begins with coal. In eighteenth-century Britain, mines flooded constantly, fuel lay in heaps at the pithead, and wages were high; a clumsy machine that wasted fuel but replaced labor was worth building there and almost nowhere else. The engine, on this view, answered a local problem before it was a general triumph.
+Q: Which choice best states the main idea of the text?
++ Economic conditions specific to Britain, rather than knowledge alone, may explain why steam engines were developed there. || Затопленные шахты, дешёвый уголь и высокая зарплата сделали грубую машину выгодной именно там.
+- British engineers possessed knowledge that was unavailable elsewhere. || Знания были и в других местах, это сказано сразу.
+- The earliest steam engines were admired for using fuel efficiently. || Они как раз тратили топливо зря.
+- Historians no longer consider the steam engine to have been one of the most important inventions of the eighteenth century. || Меняется объяснение, а не оценка важности.
+
+=== cid-11 | 3
+P: The following text is from a novel. Colonel Hart is speaking with his daughter about a neighbor.
+
+"I have nothing against the man," the Colonel said, and began to list what he had. The hedge; the dog; a habit of whistling. That he had been twice to dinner and praised the soup. "One doesn't praise soup," said the Colonel. His daughter, who had made the soup, said that she had not minded, and he looked at her then as he had not looked at her all evening.
+Q: Based on the text, what does the Colonel most likely realize at the end of the passage?
++ His daughter may think well of the neighbor. || Дочь не против похвалы, и отец вдруг смотрит на неё по-новому.
+- His daughter did not cook the soup herself. || Суп приготовила именно она.
+- The neighbor has been insulting his family. || Сосед суп похвалил.
+- He has forgotten to invite the neighbor to dinner. || Сосед уже дважды был на ужине.
+
+=== cid-12 | 3
+P: A language is commonly said to die when its last fluent speaker does. Linguists who work with communities reviving their languages find this definition too tidy. In some cases, children have learned a language from recordings and grammars made decades after daily use of it had stopped. Their speech differs from that of their great-grandparents, as speech always does. To call the language dead during the silent years, these linguists suggest, is to confuse sleep with something more final.
+Q: Which choice best states the main idea of the text?
++ The loss of fluent speakers does not necessarily mean the permanent end of a language. || Детей учат по записям, поэтому молчание сравнивают со сном, а не со смертью.
+- Children can learn a language more easily from recordings and grammars than from fluent speakers. || Записи с живыми носителями не сравнивают.
+- Revived languages should be spoken exactly as they were in the past. || Сказано, что речь всегда меняется.
+- Linguists agree on how to determine when a language has died. || Текст как раз показывает несогласие с привычным определением.
+
+=== cid-13 | 3
+P: Reviewers of Oduya's first novel praised its plot, and she has said that she found this discouraging. The plot, she explained, was borrowed: she had taken it almost whole from a folktale so that no one would be distracted by wondering what came next. She had hoped that readers, freed from suspense, would notice the sentences.
+Q: According to the text, why did Oduya base her novel's plot on a folktale?
++ She wanted readers to concentrate on her prose rather than on the story's outcome. || Знакомый сюжет убирал напряжение, чтобы читатели заметили сами фразы.
+- She wanted reviewers to recognize and praise her extensive knowledge of traditional folktales. || Похвала сюжета её расстроила.
+- She believed that folktales were more suspenseful than novels. || Ей нужно было убрать напряжение.
+- She had been unable to finish a plot of her own. || О неудачных попытках не сказано.
+
+=== cet-01 | 1
+P: A biology student claims that the leaves of a certain houseplant turn toward light because the plant responds to the direction of the light, not simply to warmth.
+Q: Which finding, if true, would most directly support the student's claim?
++ The leaves turned toward a cool lamp but not toward a warm heater that gave off no light. || Холодная лампа притягивает листья, а тёплый обогреватель — нет: дело в свете.
+- The leaves grew larger when the plant was watered every day. || Полив не связан со светом и теплом.
+- The leaves turned toward a large, sunny window that was also the warmest spot in the entire room. || Здесь свет и тепло совпадают, причину не отличить.
+- The leaves of a different houseplant did not turn at all. || Другое растение ничего не доказывает об этом.
+
+=== cet-02 | 1
+P: "The Lantern Road" is a 1911 short story by M. Carrow. In the story, the narrator describes her grandmother as a person who is generous but unwilling to be thanked: ______
+Q: Which quotation from "The Lantern Road" most effectively illustrates the claim?
++ "She left the basket on the step and was gone before the door opened, and if you spoke of it later she would ask about the weather." || Она дарит корзину, исчезает и меняет тему — щедрость и нежелание благодарностей.
+- "She had walked the road so often that she no longer carried a light, even in November." || Это о привычке к дороге, а не о щедрости.
+- "She counted her coins on Sunday evenings, stacking them by size along the edge of the table." || Счёт монет щедрости не показывает.
+- "She thanked everyone, the postman and the priest and the boy who brought the milk, as if each had done her a great favor." || Здесь благодарит она сама, а нужно наоборот.
+
+=== cet-03 | 1
+P: Researchers studying a town's new bicycle lanes hypothesize that the lanes have led some residents to cycle to work instead of driving.
+Q: Which finding, if true, would most directly support the researchers' hypothesis?
++ In a survey, many residents who now cycle to work said they had driven until the lanes opened. || Прямо видно, что люди пересели с машины на велосипед после появления дорожек.
+- The lanes are wider than those in most other towns of the same size. || Ширина не говорит, кто ими пользуется.
+- Many residents say that the town should repair its older roads more often than it currently does. || Ремонт дорог не связан с пересадкой на велосипед.
+- Sales of children's bicycles rose in the year before the lanes opened. || Дети на работу не ездят, и рост был до открытия дорожек.
+
+=== cet-04 | 2
+P: Ecologist Dana Whitcombe and her team placed small speakers in an orchard and played recordings of bat calls at night. They hypothesize that moths that hear bat calls avoid landing, which would mean fewer eggs laid on the trees and less damage to the fruit.
+Q: Which finding, if true, would most directly support the team's hypothesis?
++ Trees near the speakers had fewer moth eggs and less damaged fruit than trees in a silent part of the orchard. || Сравнение с тихой частью сада подтверждает всю цепочку: меньше яиц, меньше вреда.
+- Trees near the speakers produced fruit earlier in the season than other trees did. || Срок созревания не относится к гипотезе.
+- Bats visited the trees near the speakers more often than they visited the trees in the silent part of the orchard. || Тогда вред могли снизить сами летучие мыши, а не звук.
+- Moths of the same species were found in several nearby orchards. || Присутствие моли в других садах ничего не проверяет.
+
+=== cet-05 | 2
+P: Historian Jon Teller argues that the popularity of coffeehouses in the port of Vessen was driven mainly by merchants, who used them as places to exchange news about ships and prices.
+Q: Which finding, if true, would most directly support Teller's argument?
++ Account books show that most regular customers of the coffeehouses were traders and that shipping lists were posted on the walls each morning. || Постоянные гости — торговцы, а на стенах списки судов: это и есть обмен новостями о торговле.
+- Coffee was more expensive in Vessen than in inland towns. || Цена не объясняет, кто и зачем ходил.
+- Several poets of the period wrote affectionately about the coffeehouses of Vessen. || Поэты скорее указывают на другую публику.
+- The number of merchants living in Vessen fell steadily during the same years in which the number of coffeehouses in the city rose most quickly. || Это ослабило бы довод о роли торговцев.
+
+=== cet-06 | 2
+P: "Winter Tenants" is a poem by Rosalind Achebe-Moore. A student claims that the speaker of the poem regards the mice living in her house with sympathy rather than annoyance.
+Q: Which quotation from "Winter Tenants" most effectively illustrates the student's claim?
++ "They ask so little: crumbs, a coat's old hem, / a wall between the wind and all of them." || Мыши просят немного и прячутся от ветра — говорящая им сочувствует.
+- "All night they run their races in the wall / and wake me, and I lie and count them all." || Мыши мешают спать, сочувствия здесь не видно.
+- "The house is ninety; every winter it / forgets some brick, some board that used to fit." || Здесь речь о доме, а не о мышах.
+- "I set the trap, then went upstairs to bed / and did not think of it, as I have said." || Ловушка — противоположность сочувствию.
+
+=== cet-07 | 2
+P: Psychologist Mina Sorrel proposes that people remember a list of words better when they draw a picture of each word than when they write each word repeatedly, and that the benefit does not depend on skill at drawing.
+Q: Which finding, if true, would most directly support both parts of Sorrel's proposal?
++ Participants who drew recalled more words than those who wrote, and among those who drew, trained artists and beginners recalled about the same number. || Первая часть: рисование лучше письма. Вторая: художники и новички запомнили поровну.
+- Participants who drew recalled more words than those who wrote, but only if they had already taken several years of formal art classes before the study. || Вторая часть опровергнута: умение оказалось важным.
+- Trained artists reported enjoying the task more than beginners did. || Удовольствие — это не запоминание.
+- Participants who wrote each word ten times recalled more words than those who wrote each word twice. || Рисования в этом сравнении нет.
+
+=== cet-08 | 2
+P: Some archaeologists believe that a set of small clay discs found at a farming settlement were used as weights for fishing nets. Archaeologist Pia Lund disagrees, arguing that the discs were instead used in spinning thread.
+Q: Which finding, if true, would most directly support Lund's argument?
++ Traces of wool fibers were found in the holes at the centers of many of the discs. || Волокна шерсти в отверстиях прямо указывают на прядение.
+- The settlement was located a short distance from a large lake. || Близость озера скорее поддержит версию о сетях.
+- The discs vary slightly in color, depending on the clay used. || Цвет глины о назначении не говорит.
+- Discs of a similar size have been found at farming settlements of many different periods. || Распространённость не объясняет, для чего они.
+
+=== cet-09 | 3
+P: Many plants release chemicals into the air when insects chew their leaves. Biologist Theo Anand hypothesizes that neighboring plants detect these chemicals and strengthen their own defenses in response, before any insect reaches them.
+Q: Which finding, if true, would most directly weaken Anand's hypothesis?
++ Undamaged plants exposed to air from chewed plants had the same level of defensive compounds as undamaged plants exposed to clean air. || Если воздух от повреждённых растений ничего не меняет, соседи сигнал не используют.
+- Plants that had been chewed by insects produced a much higher level of defensive compounds than plants of the same species that had never been chewed. || Это про сами повреждённые растения, гипотеза о соседях не затронута.
+- Insects were more likely to feed on young leaves than on old ones. || Выбор листьев насекомыми к сигналу не относится.
+- Some plants released the chemicals for several hours after the insects were removed. || Долгий выброс гипотезе не противоречит.
+
+=== cet-10 | 3
+P: Literary scholar Ines Halloran argues that the Victorian novelist George Tarrant used weather not merely as background but as a way of revealing what his characters refuse to admit about themselves.
+Q: Which quotation from a Tarrant novel would best support Halloran's argument?
++ "'I am perfectly content,' said Mrs. Vane, and drew the curtain; but the rain had been at the window all morning, and it went on saying otherwise." || Дождь «говорит обратное» словам героини — погода выдаёт то, в чём она не признаётся.
+- "The snow came early that year, and by the first of December the road to Harrow was closed to all but the mail." || Снег здесь — просто обстановка.
+- "He hated the heat, and said so to everyone he met, at length, until they hated it too." || Герой открыто говорит о чувствах, ничего не скрывая.
+- "It was a fine bright day, the kind on which nothing in particular happens and everyone is glad of it." || Погода ничего не раскрывает о герое.
+
+=== cet-11 | 3
+P: A research team found that students who took notes by hand scored higher on a test of concepts than students who typed. The team proposes that because handwriting is slow, students must select and rephrase ideas instead of copying a lecture word for word, and that this rephrasing, rather than the act of writing by hand, is what improves understanding.
+Q: Which finding, if true, would most directly support the team's explanation?
++ Students who typed but were required to summarize in their own words scored as high as those who wrote by hand. || Без письма от руки, но с пересказом результат тот же: важен именно пересказ.
+- Students who wrote by hand said that they found the lecture more interesting. || Интерес — другое возможное объяснение.
+- Students who typed produced notes that were longer than those written by hand. || Это согласуется с копированием, но роль пересказа не выделяет.
+- Students who wrote by hand and copied the lecture word for word scored higher than students who wrote by hand and summarized it. || Это опровергло бы объяснение.
+
+=== cet-12 | 3
+P: Marine biologists have observed that humpback whales sometimes interfere when killer whales attack other animals, including seals. One hypothesis is that humpbacks respond to the sounds of killer whales hunting in general, because those sounds could mean that a humpback calf is in danger, and learn which animal is being attacked only when they arrive.
+Q: Which finding, if true, would most directly support this hypothesis?
++ Humpbacks approached speakers playing the sounds of killer whales hunting even when no prey animal could be seen or heard. || Киты идут на звук охоты, ещё не зная, кто жертва, — как и говорит гипотеза.
+- Humpbacks interfered more often when they could see that the animal under attack was a seal than when they could see that it was a humpback calf. || Тогда выбор жертвы был бы важен заранее, а гипотеза говорит обратное.
+- Killer whales hunt seals more often in winter than in summer. || Сезон охоты о реакции горбачей не говорит.
+- Humpbacks and seals often feed in the same areas. || Соседство не объясняет, на что реагируют киты.
+
+=== cet-13 | 3
+P: In a study of bird migration, researcher Olu Bankole claims that young birds of one species do not follow experienced adults but inherit a tendency to fly in a certain direction for a certain length of time.
+Q: Which finding, if true, would most directly support Bankole's claim?
++ Young birds that were moved 500 miles east before their first migration and kept away from adults flew the usual direction and distance and ended up 500 miles east of the usual wintering grounds. || Птицы без взрослых пролетели заложенный маршрут и ошиблись ровно на сдвиг.
+- Young birds that traveled with adults arrived at the wintering grounds sooner than those that traveled alone. || Здесь видно пользу взрослых, а не врождённое направление.
+- Adult birds that were moved 500 miles east before migration corrected their course and reached the usual wintering grounds. || Это о взрослых и их опыте, а не о молодых.
+- Young birds hatched late in the season began their migration later than others did. || Срок вылета о направлении не говорит.
+
+=== ceq-01 | 1
+P: A school library recorded how many books of each type were borrowed in one month. The librarian concluded that science fiction was borrowed more often than any other type, with ______
+F: {"type":"bar","title":"Books Borrowed in One Month","yLabel":"Number of books","labels":["Mystery","Science fiction","Biography","Poetry"],"series":[{"values":[85,120,45,30]}]}
+Q: Which choice most effectively uses data from the graph to complete the statement?
++ 120 science fiction books borrowed, compared with 85 mysteries, the next most popular type. || Фантастика — 120, на втором месте детективы — 85.
+- 85 science fiction books borrowed, compared with 120 mysteries. || Числа перепутаны местами.
+- 120 science fiction books borrowed, compared with 45 mysteries, the least popular type. || Детективов 85, а 45 — это биографии.
+- 30 science fiction books borrowed, fewer than any other type. || 30 — это поэзия.
+
+=== ceq-02 | 1
+P: Researchers measured how long four types of battery powered the same lamp. They noted that the most expensive battery did not last the longest: ______
+F: {"type":"table","title":"Battery Life and Price","head":["Battery","Price","Hours of light"],"rows":[["A","$2","14"],["B","$4","31"],["C","$5","22"],["D","$7","26"]]}
+Q: Which choice most effectively uses data from the table to complete the statement?
++ battery D cost $7 and lasted 26 hours, while battery B cost $4 and lasted 31 hours. || D самая дорогая, но B за $4 светила дольше.
+- battery D cost $7 and lasted 31 hours, while battery B cost $4 and lasted 26 hours. || Часы перепутаны, и утверждение вышло бы неверным.
+- battery A cost $2 and lasted 14 hours, the shortest time of the four. || Верно по таблице, но не о самой дорогой батарее.
+- battery C cost $5 and lasted 22 hours, while battery A cost $2 and lasted 14 hours. || Числа верные, но самая дорогая — D.
+
+=== ceq-03 | 2
+P: To test whether a roadside strip of wildflowers helps bees, ecologists counted bees along three roads before and two years after planting. Roads 1 and 2 were planted; Road 3 was left unplanted for comparison. The ecologists concluded that the flowers, and not a general rise in the bee population, explain the increase on the planted roads.
+F: {"type":"bar","title":"Bees Counted per Hour","yLabel":"Bees per hour","labels":["Road 1 (planted)","Road 2 (planted)","Road 3 (unplanted)"],"series":[{"name":"Before","values":[12,15,14]},{"name":"Two years after","values":[37,41,15]}]}
+Q: Which choice best describes data from the graph that support the ecologists' conclusion?
++ The number of bees rose sharply on Roads 1 and 2 but barely changed on Road 3. || Без цветов число почти не выросло, значит дело не в общем росте популяции.
+- The number of bees on all three roads was similar before planting. || Верно, но без данных «после» вывод не подтверждён.
+- Road 2 had more bees per hour than Road 1 did both before the planting and two years after it. || Обе дороги с цветами, их сравнение ничего не доказывает.
+- The number of bees on Road 3 was higher than on Road 1 before planting. || Начальная разница не объясняет рост.
+
+=== ceq-04 | 2
+P: A city tracked how residents traveled to work in 2010 and in 2020. A planner claims that the decline in driving over this period was matched mostly by growth in working from home rather than by growth in the use of public transit.
+F: {"type":"table","title":"How Residents Traveled to Work (percent)","head":["","2010","2020"],"rows":[["Drove","71","58"],["Public transit","18","20"],["Worked from home","4","15"],["Walked or cycled","7","7"]]}
+Q: Which choice best describes data from the table that support the planner's claim?
++ Driving fell by 13 percentage points, while working from home rose by 11 points and public transit by only 2. || −13 у машин покрыто в основном +11 у работы из дома, транспорт дал лишь +2.
+- In both 2010 and 2020, the percentage of residents who drove to work was greater than the percentage who used all of the other methods combined. || Верно по таблице, но о причинах снижения не говорит.
+- In 2020, more residents used public transit than worked from home. || Верно, но сравнивать надо рост, а не уровень.
+- The percentage of residents who walked or cycled did not change. || Верно, но работу из дома и транспорт не сравнивает.
+
+=== ceq-05 | 2
+P: Agronomists grew three varieties of wheat with normal and with reduced watering. They want to recommend a variety to farmers in a region where droughts are common but not certain, and they conclude that Variety R is the best choice because its harvest is ______
+F: {"type":"bar","title":"Harvest by Variety","yLabel":"Tons per hectare","labels":["Variety P","Variety Q","Variety R"],"series":[{"name":"Normal water","values":[6.8,4.1,6.2]},{"name":"Reduced water","values":[2.3,3.6,5.1]}]}
+Q: Which choice most effectively uses data from the graph to complete the text?
++ the highest of the three when water is reduced and still close to the highest when water is normal. || При засухе R первая (5.1), при обычном поливе почти как P (6.2 против 6.8).
+- the highest of the three under both conditions. || При обычном поливе выше P: 6.8.
+- less affected by reduced watering than the harvest of either of the other two varieties is. || Q теряет всего 0.5, а R — 1.1.
+- more than twice that of Variety P under both conditions. || При обычном поливе R даже немного ниже P.
+
+=== ceq-06 | 3
+P: Psychologists asked volunteers to solve puzzles either alone or in groups of four and recorded the share of puzzles solved. They had predicted that groups would do better on every kind of puzzle. The results only partly support this prediction, since ______
+F: {"type":"table","title":"Percent of Puzzles Solved","head":["Puzzle type","Alone","Groups of four"],"rows":[["Word","52","71"],["Number","48","66"],["Spatial","61","60"]]}
+Q: Which choice most effectively uses data from the table to complete the text?
++ groups solved more word and number puzzles than individuals did but did no better on spatial puzzles. || Два вида подтверждают прогноз, а в пространственных 60 против 61 — нет.
+- groups solved a smaller share of spatial puzzles than of word or number puzzles. || Верно по таблице, но прогноз был о сравнении с одиночками.
+- individuals solved more spatial puzzles than word puzzles. || Верно, но группы здесь не упомянуты.
+- groups solved more puzzles of every type than individuals did. || Для пространственных неверно, и это подтвердило бы прогноз полностью.
+
+=== ceq-07 | 3
+P: Lakes A and B lie in the same valley. In 2015 a fish that eats algae-grazing insects was introduced into Lake B only. A biologist hypothesizes that with fewer insects to graze on it, algae in Lake B increased.
+F: {"type":"table","title":"Measurements Before and After Introduction of the Fish","head":["","Lake A 2014","Lake A 2018","Lake B 2014","Lake B 2018"],"rows":[["Grazing insects per sample","88","85","90","21"],["Algae (micrograms per liter)","4.1","4.3","3.9","11.8"]]}
+Q: Which choice best describes data from the table that support the biologist's hypothesis?
++ In Lake B, grazing insects fell and algae rose between 2014 and 2018, while both stayed nearly constant in Lake A. || Насекомых стало меньше, водорослей больше, а в озере без рыбы ничего не изменилось.
+- In 2014, the two lakes had similar numbers of grazing insects and similar amounts of algae. || Верно, но это только исходные условия.
+- In 2018, Lake A had more grazing insects than Lake B had in 2014. || По таблице 85 меньше 90, и это сравнение не о гипотезе.
+- In Lake B, algae rose sharply between 2014 and 2018, while in Lake A the number of grazing insects rose over the same period. || В озере A насекомых стало чуть меньше: 88 и 85.
+
+=== inf-01 | 1
+P: Cacti lose very little water through their thick, waxy skin. Their shallow roots spread widely and can absorb rain quickly before it evaporates. As a result, a cactus can survive in places where rain falls only a few times a year, because it ______
+Q: Which choice most logically completes the text?
++ collects water rapidly and then holds on to it. || Корни быстро собирают дождь, а кожица удерживает воду.
+- does not need any water to live. || Он собирает воду, значит она нужна.
+- grows only in places with deep soil. || Корни неглубокие, о глубокой почве речи нет.
+- produces more flowers than other plants do. || О цветках не сказано.
+
+=== inf-02 | 1
+P: A town replaced the bright white bulbs in its streetlights with dimmer amber ones. The following summer, volunteers counted far fewer dead insects beneath the lights. Nothing else about the lights was changed, and insect numbers in nearby towns stayed the same. The volunteers therefore concluded that ______
+Q: Which choice most logically completes the text?
++ the new bulbs attract fewer insects than the old ones did. || Изменились только лампы, а у соседей всё прежнее.
+- insects had become less common throughout the region than before. || В соседних городах число насекомых не изменилось.
+- the old bulbs used less electricity than the new ones. || Об электричестве не сказано.
+- amber light helps insects live longer. || Данные о том, сколько погибло у ламп, а не о долголетии.
+
+=== inf-03 | 1
+P: The scroll describes a comet that astronomers know appeared in the sky only once, in the year 1066. The scroll must therefore have been written ______
+Q: Which choice most logically completes the text?
++ no earlier than 1066. || Описать комету можно только после её появления, но это могло быть и намного позже.
+- in exactly the year 1066. || Описать могли и позже.
+- by an astronomer. || О профессии автора данных нет.
+- before 1066. || До появления кометы описать её было нельзя.
+
+=== inf-04 | 2
+P: Medieval scribes copying a text sometimes skipped a line by accident. If two surviving manuscripts are missing exactly the same line, it is possible that both scribes made the same mistake independently. But when two manuscripts share dozens of identical omissions, that explanation becomes hard to accept, and scholars usually conclude that ______
+Q: Which choice most logically completes the text?
++ the two manuscripts derive from a common source that already had those omissions. || Десятки одинаковых пропусков проще объяснить общим образцом, чем совпадением.
+- the scribes of both manuscripts deliberately left out lines that they considered unimportant. || Пропуски названы случайными.
+- one of the manuscripts must be a modern forgery. || О подделке ничто не говорит.
+- the original text was shorter than either manuscript. || Из общих пропусков это не следует.
+
+=== inf-05 | 2
+P: Some seeds will not sprout until they have been exposed to smoke. In places where wildfires are common, this trait is useful: after a fire, the ground is cleared of taller plants, and ash enriches the soil. A seed that waits for smoke thus ______
+Q: Which choice most logically completes the text?
++ begins to grow when light and nutrients are especially plentiful. || После пожара нет высоких растений и почва удобрена золой.
+- protects the taller plants around it from being burned in the next fire. || Семя не защищает другие растения.
+- is less likely to be found in regions with frequent fires. || Наоборот, там этот признак полезен.
+- sprouts earlier in the year than other seeds do. || О времени года речи нет.
+
+=== inf-06 | 2
+P: Sales of printed maps fell for years after navigation apps appeared, and many publishers stopped making them. Recently, however, sales have begun to rise. Surveys show that the buyers nearly all use navigation apps as well, and that most hang their maps on a wall or use them to plan a trip at home. This suggests that people who buy printed maps today ______
+Q: Which choice most logically completes the text?
++ value them for purposes other than finding their way while traveling. || Карты вешают на стену и планируют поездки дома, а дорогу ищут в приложении.
+- do not trust the information in navigation apps. || Они почти все пользуются приложениями.
+- are unaware that navigation apps are available. || Они ими пользуются.
+- travel less often than people who do not buy maps. || О частоте поездок не сказано.
+
+=== inf-07 | 2
+P: In one experiment, dogs watched a person open a box in two ways: some saw the person use a hand, and others saw the person use a foot while both hands were full. Dogs in the first group later opened the box with a paw. Most dogs in the second group ignored the foot and used their mouths, their usual method. The researchers suggest that dogs do not simply copy what they see but ______
+Q: Which choice most logically completes the text?
++ take into account whether there was a special reason for a person's action. || Руки были заняты — собаки поняли, что нога здесь вынужденная, и не стали повторять.
+- learn a new behavior more easily from people whose hands are full than from other people. || Вторая группа как раз не переняла способ.
+- are unable to recognize a person's feet. || Дело не в узнавании ног.
+- prefer boxes that can be opened with a paw. || О предпочтении коробок речи нет.
+
+=== inf-08 | 2
+P: The violin maker's labels give the year in which each instrument was finished. Yet rings in the wood of one violin, which record the tree's growth, continue for eleven years after the date on its label. Because the wood cannot be younger than the instrument made from it, ______
+Q: Which choice most logically completes the text?
++ the label cannot be giving the true date of this violin. || Дерево росло ещё одиннадцать лет после «даты», значит дата ложная.
+- the violin must have been repaired by its maker. || О починке данных нет.
+- the tree must have been unusually old when it was cut. || Возраст дерева не решает противоречия.
+- the maker must have labeled all of his violins incorrectly. || Речь об одной скрипке, на все вывод не переносится.
+
+=== inf-09 | 2
+P: Whales produce more earwax as they age, and it builds up in layers that trap chemicals from the animal's body. By analyzing a plug of earwax layer by layer, scientists can measure how levels of a stress hormone changed over a whale's life. When they compared plugs from whales that lived at different times, stress hormones were highest in the decades when whaling was most intense, which implies that ______
+Q: Which choice most logically completes the text?
++ hunting may have caused stress even in whales that were not killed at the time. || Высокий гормон записан в слоях у китов, которые в те годы продолжали жить.
+- whales that had built up more earwax were easier for hunters to find and kill. || О поиске китов по сере речи нет.
+- stress hormones cause earwax to form more quickly. || Скорость роста серы не изучали.
+- whales no longer experience stress. || Сравнение уровней не значит, что стресса нет вовсе.
+
+=== inf-10 | 3
+P: Statues from the ancient city were long believed to have been left unpainted, since they appear as bare marble today. But under ultraviolet light, many show faint traces of pigment, and ancient writers mention painters who were paid more than the sculptors whose work they finished. If the pay reflects the value that people of the time placed on each task, then ______
+Q: Which choice most logically completes the text?
++ the color of a statue may have mattered to its original viewers at least as much as its form. || Раз раскрашивание оплачивали выше резьбы, цвет ценили не меньше формы.
+- sculptors of the period were generally unskilled. || Меньшая плата не значит, что мастера были плохи.
+- statues were usually painted only when the original sculptor had been unable to finish carving them. || «Finished» — это этап работы, а не замена скульптора.
+- modern viewers would prefer the statues if their paint were restored. || О современных вкусах вывода сделать нельзя.
+
+=== inf-11 | 3
+P: When economists surveyed shoppers leaving a supermarket, most said that they had compared prices before choosing a brand. Video from the aisles told a different story: the typical shopper took under ten seconds to choose and looked at a single price tag or none. The shoppers were not necessarily lying. Many may have been describing how they believe one ought to shop. For researchers, the lesson is that ______
+Q: Which choice most logically completes the text?
++ people's accounts of their own behavior may reflect their ideals more than their actions. || Покупатели описали, как «следует» выбирать, а не как выбирали.
+- shoppers should be given more time to compare prices. || Урок для исследователей, а не совет магазинам.
+- video recordings are less reliable than surveys. || Видео как раз показало, что было на самом деле.
+- supermarkets often display their prices in ways that are designed to mislead shoppers. || О вине магазинов не сказано.
+
+=== inf-12 | 3
+P: The islands' two species of lizard eat the same insects, yet on islands where both live, one is found high in the trees and the other near the ground. On islands where only one of the species is present, whichever it is, it occupies the full height of the trees. This pattern suggests that ______
+Q: Which choice most logically completes the text?
++ each species limits the other's range where the two live together. || Поодиночке каждый вид занимает всё дерево, а вместе они делят высоту.
+- one species is unable to climb as high as the other. || Любой из видов в одиночку занимает всю высоту.
+- insects are more plentiful near the ground than in the treetops. || О распределении насекомых данных нет.
+- the two species rarely live on the same island. || Частота совместного обитания не указана.
+
+=== inf-13 | 3
+P: In the 1920s, a phonograph company sent engineers to record musicians in small towns. The company kept only the performances it expected to sell and labeled each musician with a single style. Letters from the engineers show that many performers offered waltzes, hymns, and popular songs that were turned down in favor of the blues or fiddle tunes expected of them. Listeners who treat the surviving records as a full picture of what these musicians played ______
+Q: Which choice most logically completes the text?
++ are likely to underestimate the variety of music the performers knew. || Компания отбирала записи по ожиданиям, остальное до нас не дошло.
+- are likely to overestimate how many musicians were recorded in small towns. || О числе музыкантов речи нет.
+- will conclude that the engineers had no interest in music. || Из записей этого не следует.
+- can determine which songs the performers preferred. || Отбирала компания, а не исполнители.

@@ -1,0 +1,282 @@
+=== trn-01 | 1
+P: Emperor penguins breed during the Antarctic winter, when temperatures can fall below −40 degrees. ______ they huddle together in large groups, taking turns standing in the warm center.
++ To stay warm, || Они сбиваются в группы, чтобы согреться: это цель.
+- In contrast, || Противопоставления нет.
+- For example, || Это не пример, а реакция на холод.
+- Even so, || «Тем не менее» не подходит: холод — причина, а не помеха.
+
+=== trn-02 | 1
+P: The first design for the tower was rejected because it was too expensive. The second was rejected because it blocked the view of the lake. ______ the architects produced a third design that satisfied everyone.
++ Finally, || Третий, последний шаг в цепочке событий.
+- Similarly, || Третий проект как раз приняли, он не похож на первые два.
+- For instance, || Это не пример, а итог.
+- In other words, || Это новое событие, а не пересказ.
+
+=== trn-03 | 1
+P: Many people believe that lightning never strikes the same place twice. ______ tall buildings such as the Empire State Building are struck many times each year.
++ In fact, || Второе предложение опровергает поверье фактом.
+- Therefore, || Удары в здание не следуют из поверья.
+- Likewise, || Мысли не похожи, а противоположны.
+- Afterward, || Порядка во времени нет.
+
+=== trn-04 | 1
+P: Glass can be melted and reshaped again and again without losing quality. Paper is different: its fibers become shorter each time it is recycled. ______ paper can be recycled only about five to seven times.
++ As a result, || Волокна укорачиваются, поэтому число переработок ограничено.
+- Nevertheless, || Вывод следует из сказанного, а не спорит с ним.
+- For example, || Это следствие, а не пример.
+- Meanwhile, || Одновременности событий нет.
+
+=== trn-05 | 1
+P: The town's new library has twice as many computers as the old one. ______ it stays open three hours later every weekday.
++ In addition, || Добавлено второе преимущество.
+- However, || Противопоставления нет: оба факта хорошие.
+- As a result, || Поздние часы не следуют из числа компьютеров.
+- For instance, || Часы работы не пример компьютеров.
+
+=== trn-06 | 1
+P: Some spiders build a new web every night. The golden silk orb-weaver, ______ may use the same web for weeks, repairing it as needed.
++ by contrast, || Один паук строит сеть каждую ночь, другой чинит старую: контраст.
+- as a result, || Причинной связи нет.
+- for example, || Он не пример пауков, которые строят сеть каждую ночь.
+- in short, || Это не обобщение.
+
+=== trn-07 | 2
+P: The archaeologists expected the grave to belong to a warrior, since it contained a sword and a shield. ______ analysis of the skeleton showed signs of years spent weaving rather than fighting.
++ Instead, || Ожидали воина, а оказался ткач: instead — «вместо этого».
+- Accordingly, || Результат не соответствует ожиданию.
+- Specifically, || Второе предложение не уточняет, а опровергает.
+- In conclusion, || Итог рассуждения здесь не подводится.
+
+=== trn-08 | 2
+P: Tea plants grow best in warm climates with heavy rainfall. Most of the world's tea is ______ grown in countries such as China, India, Kenya, and Sri Lanka.
++ therefore || Из условий роста следует, где чай выращивают.
+- nonetheless || Нет уступки: страны соответствуют условиям.
+- instead || Замены одного другим нет.
+- previously || О прошлом речи нет.
+
+=== trn-09 | 2
+P: Critics complained that the musical's plot made little sense. ______ audiences adored it, and it ran for eleven years.
++ Still, || Критики ругали, а зрители любили: уступка.
+- Consequently, || Любовь зрителей не следует из жалоб критиков.
+- In other words, || Это противоположная мысль, а не пересказ.
+- Similarly, || Оценки критиков и зрителей разные.
+
+=== trn-10 | 2
+P: The human eye can distinguish millions of colors, yet most languages have only a handful of basic color words. Speakers of Dani, a language of New Guinea, ______ were long reported to use just two such terms, one for light colors and one for dark.
++ for example, || Язык дани — пример языка с немногими словами для цвета.
+- however, || Факт подтверждает мысль, а не спорит с ней.
+- afterward, || Последовательности во времени нет.
+- therefore, || Конкретный язык не следует из общего утверждения.
+
+=== trn-11 | 2
+P: In the first experiment, the plants were given extra water but no extra light, and they grew no taller than usual. In the second, they were given extra light but no extra water. ______ they grew no taller than usual.
++ Again, || Результат повторился.
+- On the contrary, || Результат тот же, а не противоположный.
+- For this reason, || Второй опыт не причина такого результата в логике текста.
+- In particular, || Уточнения нет.
+
+=== trn-12 | 2
+P: The city could repair the old stadium, which would take two years and keep the team downtown. ______ it could build a new stadium outside the city, where land is cheaper.
++ Alternatively, || Предложен второй вариант вместо первого.
+- Consequently, || Новый стадион не следует из ремонта старого.
+- In summary, || Это новый вариант, а не итог.
+- Likewise, || Варианты не похожи, а противопоставлены.
+
+=== trn-13 | 2
+P: Sailors on long voyages once suffered from scurvy, a disease caused by a lack of vitamin C. In 1747, the ship's surgeon James Lind found that sick sailors who ate oranges and lemons recovered quickly. ______ the British navy did not require citrus juice on its ships until nearly fifty years later.
++ Surprisingly, || Средство известно, а ввели его лишь через полвека — это неожиданно.
+- For example, || Задержка не пример выздоровления.
+- As a result, || Из открытия следовало бы скорое применение, а не задержка.
+- In other words, || Это новый факт, а не пересказ.
+
+=== trn-14 | 3
+P: Defenders of the old theory point out that it explains the motion of every known planet to within a tiny margin of error. That margin, ______ is precisely what the new theory accounts for.
++ however, || Защитники гордятся малой погрешностью, а новая теория объясняет именно её: возражение.
+- for instance, || Это не пример, а возражение.
+- likewise, || Мысль противоположна доводу защитников.
+- in turn, || Очерёдности действий нет.
+
+=== trn-15 | 3
+P: The company's profits rose for the tenth straight year. Its executives credited a bold new strategy. Rival firms with no such strategy, ______ saw their profits rise by almost exactly the same amount.
++ meanwhile, || В то же время у соперников без стратегии был такой же рост — это ставит заслугу под сомнение.
+- therefore, || Прибыль соперников не следует из слов руководства.
+- for example, || Соперники не пример фирм с новой стратегией.
+- in other words, || Это новый факт, а не пересказ.
+
+=== trn-16 | 3
+P: It is often said that the invention of printing made books cheap. ______ it made them cheaper: a printed Bible in the 1450s still cost a clerk several years' wages.
++ More precisely, || Второе предложение уточняет слишком сильное утверждение.
+- As a consequence, || «Дешевле» не следствие «дёшевы», а поправка.
+- In addition, || Второго факта нет, первый исправляют.
+- By comparison, || Сравнения двух предметов нет.
+
+=== trn-17 | 3
+P: To say that the desert is empty is to say only that it is empty of us. Its silence at noon hides hundreds of burrows; its bare sand is crossed each night by foxes, beetles, and snakes. ______ the desert is crowded, but on a schedule we do not keep.
++ In short, || Последняя фраза коротко подводит итог.
+- Nonetheless, || Вывод согласуется с примерами, а не спорит с ними.
+- For instance, || Это обобщение, а не пример.
+- Beforehand, || О порядке во времени речи нет.
+
+=== trn-18 | 3
+P: The committee admitted that the study was small and that its participants were all from one city. It did not, ______ consider these limits serious enough to delay the new policy.
++ though, || Недостатки признали, но откладывать не стали: уступка.
+- thus, || Решение не следует из признанных недостатков.
+- moreover, || Это не ещё один довод в ту же сторону.
+- for example, || Примера нет.
+
+=== trn-19 | 3
+P: Scrub jays hide food and return to it later. If another jay was watching, they will often come back alone and move the food to a new spot. Such behavior suggests that the birds keep track of what others have seen. ______ jays that have never stolen food themselves rarely bother to do this, as if only a thief suspects thieves.
++ Intriguingly, || Добавлена любопытная подробность, которая усложняет картину.
+- Consequently, || Поведение неопытных соек не следствие вывода.
+- In summary, || Это новый факт, а не итог.
+- For example, || Сойки, которые еду не перепрятывают, не могут быть примером такого поведения.
+
+=== rhs-01 | 1
+P: • The axolotl is a salamander native to lakes near Mexico City.
+• It can regrow lost legs, parts of its heart, and parts of its brain.
+• Scientists study it to learn how tissue is repaired.
+• It is critically endangered in the wild.
+Q: The student wants to explain why scientists are interested in the axolotl. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Because the axolotl can regrow legs and even parts of its heart and brain, scientists study it to learn how tissue is repaired. || Названа и способность, и причина интереса учёных.
+- The axolotl, a salamander native to lakes near Mexico City, can regrow lost legs but is critically endangered in the wild. || О причине интереса учёных ничего нет.
+- The axolotl lives in lakes near Mexico City and is studied by scientists. || Сказано, что изучают, но не почему.
+- Though it can still be found near Mexico City, the axolotl is critically endangered. || Речь об исчезновении, а не об исследованиях.
+
+=== rhs-02 | 1
+P: • The Channel Tunnel connects England and France.
+• It opened in 1994.
+• It is about 50 kilometers long.
+• The Seikan Tunnel connects two islands of Japan.
+• It opened in 1988 and is about 54 kilometers long.
+Q: The student wants to compare the lengths of the two tunnels. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ At about 54 kilometers, the Seikan Tunnel is slightly longer than the Channel Tunnel, which is about 50 kilometers long. || Названы обе длины и сделано сравнение.
+- The Seikan Tunnel opened in 1988, six years before the Channel Tunnel did. || Сравниваются годы, а не длина.
+- The Channel Tunnel, which opened in 1994 and is about 50 kilometers long, connects England and France by passing under the sea. || Назван только один туннель.
+- The Channel Tunnel and the Seikan Tunnel are both long tunnels that opened in the twentieth century. || Длины не названы и не сравнены.
+
+=== rhs-03 | 1
+P: • Wangari Maathai was a Kenyan environmentalist.
+• She founded the Green Belt Movement in 1977.
+• The movement paid women to plant trees.
+• It has planted tens of millions of trees in Kenya.
+• She won the Nobel Peace Prize in 2004.
+Q: The student wants to introduce Maathai to an audience unfamiliar with her. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Wangari Maathai, a Kenyan environmentalist who won the 2004 Nobel Peace Prize, founded a movement that has planted tens of millions of trees. || Сказано, кто она, чем известна и чем отмечена, — этого и ждёт незнакомый читатель.
+- Maathai's movement, which began in 1977, paid women to plant trees. || Не сказано, кто такая Маатаи.
+- In 2004, the Nobel Peace Prize was awarded to the founder of the Green Belt Movement. || Имя не названо, движение не объяснено.
+- Since the Green Belt Movement was founded in 1977, tens of millions of trees have been planted across Kenya by women whom the movement has paid for their work. || Сама Маатаи не упомянута.
+
+=== rhs-04 | 1
+P: • Some chefs salt beans before cooking them.
+• Others say that salt makes beans tough.
+• In a test, a cooking magazine soaked one batch in salted water and one in plain water.
+• The beans soaked in salted water had softer skins.
+Q: The student wants to use the test to challenge a belief about cooking beans. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Although some say that salt makes beans tough, beans soaked in salted water in one test actually had softer skins. || Названо мнение и опровергающий его результат.
+- Chefs disagree about whether beans should be salted before they are cooked. || Спор назван, а результат опыта нет.
+- A cooking magazine soaked one batch of beans in salted water and another in plain water in order to test a belief. || Описан опыт без результата.
+- Some chefs salt beans before cooking them, while others say that salt makes beans tough. || Мнение не опровергнуто.
+
+=== rhs-05 | 2
+P: • Kintsugi is a Japanese method of repairing broken pottery.
+• Pieces are joined with lacquer mixed with gold, silver, or platinum.
+• The repaired cracks remain visible.
+• Many artists see the cracks as part of the object's history.
+• Conservators in museums usually try to make repairs invisible.
+Q: The student wants to emphasize a difference between kintsugi and museum repair. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ While museum conservators usually try to hide their repairs, kintsugi leaves cracks visible, joined with lacquer and precious metal. || Прямое противопоставление: скрытый ремонт и видимые швы.
+- In kintsugi, a Japanese method of repairing broken pottery, the pieces are joined with lacquer that has been mixed with gold, silver, or platinum. || Музейный ремонт не упомянут.
+- Both museum conservators and kintsugi artists repair broken objects. || Показано сходство, а не различие.
+- Many artists who practice kintsugi see cracks as part of an object's history. || Сравнения с музеями нет.
+
+=== rhs-06 | 2
+P: • In 2009, researchers placed cameras in a forest reserve in Sumatra.
+• They wanted to estimate the number of tigers there.
+• Each tiger's stripes form a unique pattern.
+• The researchers identified individual tigers from the photographs.
+• They counted 18 different tigers.
+Q: The student wants to describe the method the researchers used. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Researchers photographed tigers with cameras placed in the reserve and told individuals apart by their unique stripes. || Описано, как действовали: камеры и узор полос.
+- Researchers working in a Sumatran reserve in 2009 found 18 different tigers. || Это результат, а не метод.
+- Researchers working in Sumatra in 2009 wanted to estimate how many tigers were living in a particular forest reserve. || Это цель, а не метод.
+- No two tigers have the same pattern of stripes. || Это факт о тиграх, а о действиях учёных не сказано.
+
+=== rhs-07 | 2
+P: • Zora Neale Hurston was a novelist and an anthropologist.
+• She collected folktales in Florida in the 1920s and 1930s.
+• Her book Mules and Men (1935) presents many of these tales.
+• Her novel Their Eyes Were Watching God appeared in 1937.
+• Characters in the novel tell stories in the style of the tales she collected.
+Q: The student wants to show how Hurston's research influenced her fiction. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ In Their Eyes Were Watching God, Hurston's characters tell stories in the style of the folktales she had collected in Florida. || Связаны исследование (сбор сказок) и роман.
+- Hurston collected folktales in Florida in the 1920s and 1930s and presented many of them in her 1935 book Mules and Men. || Это сборник, а не художественная проза.
+- Hurston, both a novelist and an anthropologist, published books in 1935 and 1937. || Влияния не показано.
+- Two years after Mules and Men, Hurston published the novel Their Eyes Were Watching God. || Дан только порядок выхода книг.
+
+=== rhs-08 | 2
+P: • Concrete is made with cement.
+• Making cement releases large amounts of carbon dioxide.
+• Engineers have tested concrete in which some cement is replaced by ash from burned rice husks.
+• The tested concrete was as strong as ordinary concrete.
+• Rice husks are usually thrown away.
+Q: The student wants to argue that rice-husk ash is a promising ingredient for concrete. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Replacing some cement with ash from rice husks, which are usually thrown away, could cut carbon dioxide emissions without making concrete weaker. || Собраны доводы: меньше выбросов, отходы идут в дело, прочность та же.
+- Concrete is made with cement, and making cement releases large amounts of carbon dioxide. || Описана проблема, а зола не упомянута.
+- Engineers have tested concrete that contains ash from burned rice husks. || Сказано о проверке, но не о пользе.
+- Rice husks, which are usually thrown away, can be burned to make ash. || Связи с бетоном нет.
+
+=== rhs-09 | 2
+P: • The Moon always shows the same side to Earth.
+• This happens because the Moon rotates once in the same time it takes to orbit Earth.
+• The far side was first photographed in 1959 by the Soviet probe Luna 3.
+• The far side has fewer large dark plains than the near side.
+Q: The student wants to explain why people on Earth never see the far side of the Moon. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The Moon rotates once in the time it takes to orbit Earth, so the same side always faces us. || Названа причина: периоды вращения и обращения совпадают.
+- The far side of the Moon was not photographed until 1959, when the Soviet probe Luna 3 passed behind it. || Это история съёмки, а не причина.
+- The far side of the Moon has fewer large dark plains than the side that faces Earth. || Различие сторон не объясняет, почему одной не видно.
+- People on Earth always see the same side of the Moon and never see the other. || Факт повторён без объяснения.
+
+=== rhs-10 | 3
+P: • Some historians date the start of the city's decline to an earthquake in 1202.
+• Tax records show that the city's income rose between 1205 and 1230.
+• The income fell sharply after 1240.
+• In 1238, a rival port opened nearby.
+Q: The student wants to use evidence to call the historians' view into question. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Though some historians trace the city's decline to an earthquake in 1202, tax records show that its income was still rising more than two decades later. || Мнение названо, и налоговые записи после 1202 года ему противоречат.
+- The city suffered an earthquake in 1202, and by the 1240s its income had fallen sharply. || Так мнение историков скорее подтверждается.
+- A rival port opened nearby in 1238, and the city's income, which had been rising earlier in the century, fell sharply just a few years afterward. || Предложена другая причина, но взгляд историков не назван и не опровергнут.
+- Historians have used tax records to study how the city's income changed between 1205 and 1240. || О расхождении с мнением не сказано.
+
+=== rhs-11 | 3
+P: • Naturalist Maria Sibylla Merian (1647–1717) painted insects from life.
+• Many Europeans of her time believed that insects arose from mud or rotting matter.
+• Her 1679 book shows caterpillars, pupae, and adult moths on a single page.
+• Each page also shows the plant that the caterpillar eats.
+Q: The student wants to make a generalization about the scientific importance of Merian's work and support it with a specific detail. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Merian's art challenged mistaken ideas about where insects come from: a single page of her 1679 book shows a moth's development from caterpillar to adult. || Есть обобщение о значении и конкретная подробность из книги.
+- Merian, a naturalist who lived from 1647 to 1717, painted insects from life and published a book in 1679 that shows caterpillars, pupae, moths, and the plants they eat. || Только факты биографии, обобщения о значении нет.
+- Many Europeans of Merian's time believed that insects arose from mud or rotting matter. || О работе Мериан не сказано.
+- Merian's 1679 book shows caterpillars, pupae, and moths, along with the plants that caterpillars eat. || Подробность есть, а обобщения нет.
+
+=== rhs-12 | 3
+P: • Esperanto was created by L. L. Zamenhof and published in 1887.
+• He hoped it would become a shared second language for the world.
+• No country has adopted it as an official language.
+• It has speakers in more than 100 countries.
+• Some children learn it at home from birth.
+Q: The student wants to acknowledge that Esperanto fell short of its creator's hopes while stressing what it has achieved. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Esperanto never became the world's shared second language, as Zamenhof had hoped, but it is spoken in more than 100 countries, and some children learn it from birth. || Уступка о несбывшейся надежде и затем успехи языка.
+- Zamenhof published Esperanto in 1887, hoping that it would become a shared second language for the world. || Нет ни неудачи, ни достижений.
+- Although Zamenhof hoped it would become a shared second language and it now has speakers in more than 100 countries, no country has made Esperanto official. || Упор сделан на неудачу, а нужен на успехи.
+- Esperanto, which some children learn from birth, was created by L. L. Zamenhof. || О несбывшихся надеждах не сказано.
+
+=== rhs-13 | 3
+P: • A 2018 study followed 40 nurses who worked night shifts.
+• Half took a 30-minute nap before their shifts; half did not.
+• Nurses who napped made fewer errors on an attention test at 4 a.m.
+• The study did not measure errors made while caring for patients.
+Q: The student wants to present the study's main finding along with one of its limitations. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Night-shift nurses who napped before work did better on a 4 a.m. attention test, though the study did not measure mistakes made in patient care. || Есть и главный результат, и ограничение.
+- In a 2018 study of 40 nurses who worked night shifts, half took a 30-minute nap before their shifts, half did not, and all took an attention test at 4 a.m. || Описан ход опыта без результата и ограничения.
+- Night-shift nurses who took a 30-minute nap made fewer errors on an attention test given at 4 a.m. || Есть результат, ограничение не названо.
+- The 2018 study of night-shift nurses did not measure errors made while caring for patients. || Есть ограничение, результата нет.

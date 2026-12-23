@@ -1,0 +1,314 @@
+=== bnd-01 | 1
+P: The Atacama Desert in Chile is one of the driest places on ______ some weather stations there have gone years without recording any rain.
++ Earth; || Два самостоятельных предложения: точка с запятой между ними верна.
+- Earth, || Запятая без союза не может соединять два предложения.
+- Earth || Без знака два предложения слились.
+- Earth, and, || Запятая после «and» лишняя.
+
+=== bnd-02 | 1
+P: Many people think of bamboo as a ______ is actually a type of grass, and some kinds can grow more than two feet in a single day.
++ tree. It || Точка разделяет два законченных предложения.
+- tree, it || Запятая без союза между предложениями — ошибка.
+- tree it || Два предложения слились без знака.
+- tree and, it || Запятая после союза стоит неверно.
+
+=== bnd-03 | 1
+P: The recipe calls for four basic ______ flour, water, salt, and yeast.
++ ingredients: || Перед перечнем после законченного предложения ставится двоеточие.
+- ingredients; || После точки с запятой должно идти целое предложение, а тут список.
+- ingredients. || После точки остаётся список без глагола — не предложение.
+- ingredients || Без знака перечень не отделён от слова, которое он поясняет.
+
+=== bnd-04 | 1
+P: The astronaut Mae ______ flew aboard the space shuttle Endeavour in 1992, had studied both engineering and medicine before joining NASA.
++ Jemison, who || Вставка «who flew… in 1992» выделяется запятыми с двух сторон, вторая уже есть.
+- Jemison who || Не хватает запятой, открывающей вставку.
+- Jemison. Who || Обрывок после точки не является предложением.
+- Jemison; who || Точка с запятой не может отделять придаточное.
+
+=== bnd-05 | 1
+P: When the tide goes ______ pools of seawater are left behind among the rocks, each one a small community of crabs, snails, and algae.
++ out, || Придаточное в начале предложения отделяется запятой.
+- out; || «When the tide goes out» — не самостоятельное предложение.
+- out. || После точки первая часть осталась бы обрывком.
+- out: || Двоеточие ставится после законченного предложения, а здесь придаточное.
+
+=== bnd-06 | 1
+P: The librarian ordered three new ______ and a globe for the reading room.
++ lamps, two chairs, || Однородные члены перечисляются через запятую, в том числе перед «and».
+- lamps; two chairs; || Точка с запятой в простом коротком списке не нужна.
+- lamps, two chairs; || Знаки в одном списке смешаны.
+- lamps two chairs, || Между первым и вторым членом нет запятой.
+
+=== bnd-07 | 1
+P: Honey can stay edible for ______ low water content and natural acidity prevent bacteria from growing in it.
++ centuries because its || Союз «because» вводит причину, лишних знаков не нужно.
+- centuries, its || Запятая без союза соединяет два предложения.
+- centuries its || Два предложения слились.
+- centuries. Because its || После точки остаётся придаточное без главного предложения.
+
+=== bnd-08 | 1
+P: The museum is closed on ______ it is open late on Thursdays.
++ Mondays, but || Два предложения соединены запятой и союзом.
+- Mondays, || Одной запятой мало.
+- Mondays but, || Запятая должна стоять перед союзом, а не после.
+- Mondays || Без знака и союза предложения слились.
+
+=== bnd-09 | 2
+P: The painter Clara Peeters, active in the early 1600s, is known for still lifes of food and ______ in several of these works, she included tiny self-portraits reflected in the polished surfaces.
++ tableware; || Разделены два самостоятельных предложения, второе начинается с «in several of these works».
+- tableware, || Запятая не может соединять два предложения.
+- tableware || Предложения слились.
+- tableware, and; || Точка с запятой после союза невозможна.
+
+=== bnd-10 | 2
+P: Most rivers in the region flow south toward the ______ the Marra, however, runs north and ends in a salt lake.
++ sea; || Перед «the Marra» начинается новое предложение, а «however» внутри него уже выделено.
+- sea, || Запятая без союза соединяет два предложения.
+- sea || Знака между предложениями нет.
+- sea, while; || Точка с запятой после «while» невозможна.
+
+=== bnd-11 | 2
+P: The bridge's ______ had never been tested on a structure of this size, held up well during the storm.
++ cables, which || Придаточное «which had never been tested…» — вставка, запятая после «size» её закрывает.
+- cables which || Вставка закрыта запятой, но не открыта.
+- cables || Без «which» у предложения два сказуемых без связи.
+- cables; which || Точка с запятой не может вводить придаточное.
+
+=== bnd-12 | 2
+P: In 1903, Marie Curie shared the Nobel Prize in ______ eight years later, she won a second Nobel Prize, this time in chemistry.
++ Physics; || Точка с запятой делит два предложения.
+- Physics, || Одна запятая между предложениями — ошибка.
+- Physics, then, || Слово «then» не союз и предложения не соединяет.
+- Physics || Предложения слились.
+
+=== bnd-13 | 2
+P: Scientists studying the cave found something they had not ______ a species of blind shrimp that lives nowhere else.
++ expected: || Двоеточие вводит пояснение к «something».
+- expected; || После точки с запятой нужен целый предикат, а «a species… that lives» — не предложение.
+- expected. || После точки остаётся обрывок без сказуемого.
+- expected || Пояснение не отделено никаким знаком.
+
+=== bnd-14 | 2
+P: The city's oldest theater, a brick building near the ______ was nearly torn down in the 1970s.
++ harbor, || Приложение «a brick building near the harbor» нужно закрыть запятой.
+- harbor || Приложение открыто запятой, но не закрыто.
+- harbor; || Точка с запятой отрывает подлежащее от сказуемого.
+- harbor— || Открыто запятой — закрывать тоже запятой, а не тире.
+
+=== bnd-15 | 2
+P: The researchers wanted to know why some volunteers finished the puzzle quickly and ______
++ others did not. || Косвенный вопрос после «wanted to know why» заканчивается точкой.
+- others did not? || Это не прямой вопрос, вопросительный знак не нужен.
+- did others not? || Порядок слов прямого вопроса в косвенном неверен.
+- did others not. || Порядок слов прямого вопроса здесь не подходит.
+
+=== bnd-16 | 2
+P: The composer wrote the first movement in a single ______ the second took her nearly a year.
++ week, but || Запятая и союз соединяют два предложения и показывают контраст.
+- week but, || Запятая должна стоять перед союзом.
+- week, || Запятая без союза.
+- week || Нет ни знака, ни союза.
+
+=== bnd-17 | 2
+P: Photographer Gordon ______ also directed films, wrote novels, and composed music.
++ Parks || Подлежащее и сказуемое не разделяются знаком.
+- Parks, || Одиночная запятая отрывает подлежащее от сказуемого.
+- Parks: || Двоеточие между подлежащим и сказуемым невозможно.
+- Parks— || Одиночное тире отрывает подлежащее от сказуемого.
+
+=== bnd-18 | 2
+P: Because the glacier has been retreating for ______ hikers can now reach a valley that was buried under ice in 1950.
++ decades, || Придаточное с «because» стоит в начале и отделяется запятой.
+- decades; || Слева не самостоятельное предложение, точка с запятой неверна.
+- decades. || Первая часть с «because» осталась бы обрывком.
+- decades, and || Союз «and» не соединяет придаточное с главным.
+
+=== bnd-19 | 3
+P: The expedition carried instruments of three kinds: thermometers, which had been tested in ______ which had not; and a single clock, on which everything depended.
++ Oslo; barometers, || Члены списка содержат запятые внутри, поэтому между ними стоит точка с запятой, как и перед «and».
+- Oslo, barometers, || Второй разделитель в списке — точка с запятой, первый должен быть таким же.
+- Oslo; barometers; || Придаточное «which had not» отделяется от «barometers» запятой.
+- Oslo, barometers; || Знаки стоят наоборот.
+
+=== bnd-20 | 3
+P: The novel was rejected by nine ______ its author later joked, was the number of lives a book ought to have.
++ publishers, which, || «Which» вводит придаточное, а «its author later joked» — вставка внутри него с запятыми с двух сторон.
+- publishers, which || Вставка закрыта запятой, но не открыта.
+- publishers which, || Перед «which» нужна запятая.
+- publishers; which, || Точка с запятой не может вводить придаточное.
+
+=== bnd-21 | 3
+P: What the committee had failed to consider was ______ the new road would cut the school off from its own playing fields.
++ that || Союз «that» вводит дополнение сразу после «was», знак не нужен.
+- that, || Запятая после «that» отрывает союз от его предложения.
+- that: || Двоеточие после «that» разрывает придаточное.
+- , that || Запятая между «was» и «that» лишняя.
+
+=== bnd-22 | 3
+P: The house has survived two fires, a flood, and a ______ it has not survived, in any recognizable form, is the enthusiasm of its owners.
++ century of neglect. What || Точка делит два предложения: второе начинается с придаточного-подлежащего «What it has not survived».
+- century of neglect, what || Запятая без союза соединяет два предложения.
+- century of neglect what || Предложения слились.
+- century of neglect; and what, || Запятая после «what» разрывает придаточное.
+
+=== bnd-23 | 3
+P: Octopuses have three ______ two of which pump blood only to the gills, and blood that is blue rather than red.
++ hearts, || «Two of which…» — вставка, она закрыта запятой после «gills» и должна открываться запятой.
+- hearts; || После точки с запятой нужен независимый кусок, а здесь придаточное.
+- hearts || Вставка не открыта.
+- hearts— || Тире пришлось бы закрывать тире, а стоит запятая.
+
+=== bnd-24 | 3
+P: Early critics of the telescope raised a reasonable ______ if the lens could show what the eye could not, how was anyone to check that it showed the truth?
++ question: || Двоеточие после законченного предложения вводит сам вопрос.
+- question, || Запятая не вводит целое предложение-пояснение.
+- question || Без знака предложение и вопрос слились.
+- question, and || Союз не вводит пояснение: вопрос раскрывает слово «question».
+
+=== bnd-25 | 3
+P: The linguist noticed that speakers in the northern villages, unlike those in the ______ pronounced the final vowel of nearly every word.
++ south, || Вставка «unlike those in the south» закрывается запятой.
+- south || Вставка открыта, но не закрыта.
+- south; || Точка с запятой разрывает подлежащее и сказуемое.
+- south, they || Лишнее местоимение: подлежащее «speakers» уже есть.
+
+=== bnd-26 | 3
+P: The orchestra had rehearsed the piece for ______ on the night of the concert, the conductor changed the tempo of its final section.
++ weeks; then, || Точка с запятой делит предложения, а «then» с запятой начинает второе.
+- weeks, then, || «Then» не союз, запятой мало.
+- weeks then; || После «then» точка с запятой разрывает смысл.
+- weeks then, || Между предложениями нет знака.
+
+=== fss-01 | 1
+P: Each of the paintings in the hallway ______ a different season of the year.
++ shows || Подлежащее «each» единственного числа.
+- show || «Paintings» стоит при предлоге и не управляет глаголом.
+- are showing || Форма множественного числа не согласуется с «each».
+- have shown || Форма множественного числа не согласуется с «each».
+
+=== fss-02 | 1
+P: Last summer, the park's rangers planted two hundred young oaks and ______ a path along the river.
++ built || Однородные сказуемые в одном прошедшем времени: planted and built.
+- build || Настоящее время не подходит к «last summer».
+- building || «Building» не может быть сказуемым рядом с «planted».
+- will build || Будущее время противоречит «last summer».
+
+=== fss-03 | 1
+P: The company has moved ______ headquarters three times since it was founded in 1988.
++ its || Притяжательное местоимение для «company» — its.
+- it's || «It's» значит «it is».
+- their || «Company» здесь единственного числа: далее «it was founded».
+- they're || «They're» значит «they are».
+
+=== fss-04 | 1
+P: Both of the storks returned in April, and by May the two ______ nests stood on opposite sides of the same chimney.
++ storks' || Гнёзда двух аистов: множественное число, апостроф после s.
+- stork's || Это «одного аиста», а их два.
+- storks || Нет апострофа, принадлежность не показана.
+- storks's || Такой формы нет.
+
+=== fss-05 | 1
+P: By the time the rescue team arrived, the climbers ______ their way down to the lower camp.
++ had already found || Действие завершилось до другого прошедшего: Past Perfect.
+- have already found || Present Perfect не сочетается с «by the time… arrived».
+- already find || Настоящее время не подходит.
+- will already find || Будущее время не подходит.
+
+=== fss-06 | 1
+P: Anyone who wants to join the tour should bring ______ own water bottle.
++ their || «Anyone» принято согласовывать с единственным «their».
+- there || «There» значит «там».
+- they're || «They're» значит «they are».
+- its || «Its» не используют о людях.
+
+=== fss-07 | 2
+P: Walking through the market at dawn, ______
++ the chef chose vegetables for that evening's menu. || Идёт через рынок шеф — он и должен быть подлежащим.
+- vegetables for that evening's menu were chosen by the chef. || Получается, что по рынку шли овощи.
+- that evening's menu was planned by the chef. || Получается, что шло меню.
+- the chef's choice of vegetables shaped that evening's menu. || Получается, что шёл «выбор».
+
+=== fss-08 | 2
+P: The collection of letters, together with several photographs, ______ to the university by the family in 2005.
++ was given || Подлежащее «collection» единственного числа, «together with…» его не меняет.
+- were given || «Letters» и «photographs» не подлежащие.
+- have been given || Множественное число, и время не подходит к «in 2005».
+- are given || Множественное и настоящее время неверны.
+
+=== fss-09 | 2
+P: The island's bakers, whose bread is sold as far away as the capital, ______ their ovens before three in the morning.
++ light || Подлежащее «bakers» множественного числа, придаточное не влияет.
+- lights || Единственное число не согласуется с «bakers».
+- has lit || Единственное число не согласуется с «bakers».
+- lighting || «Lighting» одно не может быть сказуемым.
+
+=== fss-10 | 2
+P: Painted on the ceiling of the old station ______ twelve constellations, one of them shown backward.
++ are || Обратный порядок слов: подлежащее «twelve constellations» стоит после глагола.
+- is || Глагол согласуется с «constellations», а не с «ceiling» или «station».
+- was || Форма единственного числа не согласуется с «constellations».
+- being || «Being» не может быть сказуемым.
+
+=== fss-11 | 2
+P: The engineer explained that steel expands when it is heated and that bridges ______ small gaps to allow for this change.
++ need || Общеизвестный факт в настоящем времени, как и «expands»; подлежащее «bridges».
+- needs || «Bridges» множественного числа.
+- needing || Придаточному с «that» нужно сказуемое.
+- to need || Инфинитив не может быть сказуемым.
+
+=== fss-12 | 2
+P: Unlike the novels of her sister, ______ are set almost entirely in cities.
++ Marguerite Doyle's || Сравнивают романы с романами: «Marguerite Doyle's (novels)».
+- Marguerite Doyle || Роман сравнивается с человеком, и глагол «are» не подходит.
+- those from Marguerite Doyle's || «From Marguerite Doyle's» — лишняя, неграмотная конструкция.
+- the cities of Marguerite Doyle || Романы сравниваются с городами.
+
+=== fss-13 | 2
+P: If the town had repaired the dam when engineers first warned of cracks, the flood ______ far less damage.
++ would have caused || Нереальное условие в прошлом: had repaired → would have caused.
+- would cause || Это форма для условия о настоящем.
+- will have caused || Будущее время не сочетается с «had repaired».
+- had caused || В главной части условного предложения нужен «would».
+
+=== fss-14 | 3
+P: Neither the director nor the actors ______ aware that the camera had stopped recording.
++ were || При «neither… nor» глагол согласуется с ближайшим подлежащим «actors».
+- was || Ближайшее подлежащее множественного числа.
+- is || Неверны и число, и время.
+- has been || Единственное число не согласуется с «actors».
+
+=== fss-15 | 3
+P: Trained first as a chemist, ______
++ Lena Forsberg brought a scientist's patience to the art of restoring old paintings. || Химиком училась она, поэтому подлежащее — Лена Форсберг.
+- Lena Forsberg's restoration of old paintings showed a scientist's patience. || Подлежащее «restoration», а химиком училась не реставрация.
+- the art of restoring old paintings benefited from Lena Forsberg's patience. || Подлежащее «art» — химиком училось не искусство.
+- a scientist's patience was what Lena Forsberg brought to restoring old paintings. || Подлежащее «patience» — химиком училось не терпение.
+
+=== fss-16 | 3
+P: What strikes most visitors to the ruins ______ not the size of the stones but the precision with which they were joined.
++ is || Подлежащее — всё придаточное «What strikes most visitors…», оно единственного числа.
+- are || «Ruins» и «visitors» не подлежащие.
+- have been || Множественное число не подходит к придаточному-подлежащему.
+- being || Не может быть сказуемым.
+
+=== fss-17 | 3
+P: The discovery of several unopened letters in the attic, along with a diary and a map, ______ historians to reconsider the date of the voyage.
++ has led || Подлежащее «discovery» единственного числа.
+- have led || «Letters», «diary» и «map» не подлежащие.
+- leading || Предложению нужно сказуемое.
+- are leading || Множественное число не согласуется с «discovery».
+
+=== fss-18 | 3
+P: The violinist said that of the two concert halls she had played in that week, the smaller one had the ______ sound.
++ warmer || Сравнивают два зала — нужна сравнительная степень.
+- warmest || Превосходная степень — для трёх и более.
+- most warm || Превосходная степень, к тому же неверно образована.
+- more warmer || Двойная сравнительная степень.
+
+=== fss-19 | 3
+P: The committee recommended that every new building in the district ______ at least one entrance without stairs.
++ have || После «recommended that» нужна форма subjunctive: have без -s.
+- has || После «recommended that» форма с -s не используется.
+- having || Придаточному нужен глагол в личной форме.
+- to have || После «that» инфинитив невозможен.

@@ -1,0 +1,156 @@
+[
+ {
+  "id": "inf-03",
+  "hash": "f2ceea577e41",
+  "answer": "A",
+  "also": [],
+  "note": "The 1066 comet is Halley's, which also appeared in earlier centuries (e.g., 989), so visibility in 1066 alone does not strictly prove the scroll is no earlier than 1066; the text should say the comet was visible only then."
+ },
+ {
+  "id": "cid-12",
+  "hash": "12695a54be8c",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "ctc-02",
+  "hash": "e28b52d685e8",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "fss-14",
+  "hash": "44d5ca324509",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "ctc-03",
+  "hash": "f6b7ba08e578",
+  "answer": "C",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "fss-09",
+  "hash": "a2eb9219f743",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "cet-13",
+  "hash": "4cd8fb620b45",
+  "answer": "D",
+  "also": [],
+  "note": "Choice D is a hard-to-parse garden-path sentence (\"Young birds moved ..., and kept away from adults, flew ...\"); it should read \"Young birds that were moved ... and kept away from adults flew ...\"."
+ },
+ {
+  "id": "rhs-02",
+  "hash": "68f1a5dd4464",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "rhs-05",
+  "hash": "018da87dd1f5",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "rhs-13",
+  "hash": "d0494f3e03d3",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "wic-04",
+  "hash": "77cd3ab9eb0a",
+  "answer": "C",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "wic-16",
+  "hash": "6cc18606575d",
+  "answer": "A",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "tsp-16",
+  "hash": "6969ae8b272e",
+  "answer": "A",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "cet-08",
+  "hash": "4b8a817bf2b9",
+  "answer": "C",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "cet-09",
+  "hash": "8f2c7786309f",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "bnd-12",
+  "hash": "66bbaaf8f165",
+  "answer": "C",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "tsp-05",
+  "hash": "b8562fd0d590",
+  "answer": "C",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "fss-10",
+  "hash": "d29b764664c9",
+  "answer": "C",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "wic-06",
+  "hash": "f286455e8f59",
+  "answer": "C",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "wic-11",
+  "hash": "fcf1291c94a4",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "wic-08",
+  "hash": "1e8973b30640",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "tsp-17",
+  "hash": "30c98731b83a",
+  "answer": "C",
+  "also": [],
+  "note": ""
+ }
+]

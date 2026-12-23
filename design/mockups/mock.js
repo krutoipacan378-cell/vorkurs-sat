@@ -43,7 +43,8 @@ document.addEventListener('click', (e) => {
     const c = n.parentElement;
     const on = c.classList.toggle('is-crossed');
     if (on) c.classList.remove('is-selected');
-    n.textContent = on ? 'Верни' : $('.choice-letter', c).textContent;
+    if (on) n.innerHTML = '<i class="icon icon-undo" aria-hidden="true"></i>';
+    else n.textContent = $('.choice-letter', c).textContent;
   } else if ((n = hit('.filter-btn'))) $$('.filter-btn').forEach((b) => b.setAttribute('aria-pressed', String(b === n)));
   else if ((n = hit('.switch button'))) $$('button', n.parentElement).forEach((b) => b.setAttribute('aria-pressed', String(b === n)));
   else if ((n = hit('.q-row'))) { flip(n, 'aria-expanded'); const r = n.nextElementSibling; if (r) r.hidden = !r.hidden; }

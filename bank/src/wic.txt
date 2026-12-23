@@ -1,0 +1,181 @@
+=== wic-01 | 1
+P: Desert tortoises spend most of the hottest months underground, where temperatures stay far below those at the surface. For the tortoises, a burrow is therefore not a luxury but a ______: without one, an adult could overheat within hours.
++ necessity || Противопоставление «not a luxury but» и гибель без норы указывают на жизненную необходимость.
+- curiosity || «Диковинка» не противоположна роскоши и не связана с перегревом.
+- burden || Нора спасает черепаху, а не обременяет её.
+- reward || О награде за что-либо в тексте нет речи.
+
+=== wic-02 | 1
+P: Early versions of the city's bus map were so crowded with symbols that riders could barely follow a single route. The redesigned map is far more ______: it uses six colors, straight lines, and only the information a passenger needs.
++ legible || Новую карту легко прочитать: это противоположность перегруженной старой.
+- elaborate || «Сложный, детальный» описывает старую карту, а не новую.
+- traditional || Текст говорит об изменениях, а не о традиции.
+- expensive || О стоимости ничего не сказано.
+
+=== wic-03 | 1
+P: When the river flooded in 1952, the town's only bridge was destroyed. Residents did not wait for outside help; within a week they had built a ______ crossing out of barges and planks, which served until a permanent bridge opened two years later.
++ temporary || Переправа служила до постоянного моста, значит была временной.
+- scenic || О красоте переправы текст не говорит.
+- hidden || Нет намёка, что переправу прятали.
+- celebrated || О славе переправы ничего не сказано.
+
+=== wic-04 | 1
+P: Although the two species of finch look almost identical, their songs are ______: one sings a rapid trill, while the other repeats three slow, separate notes.
++ distinct || «Although» и описание двух разных песен требуют слова «различны».
+- faint || О громкости песен речи нет.
+- complex || Три медленные ноты трудно назвать сложной песней.
+- familiar || О том, насколько песни известны, текст не говорит.
+
+=== wic-05 | 1
+P: The museum's new audio guide lets visitors choose how much detail they want. Someone in a hurry can hear a thirty-second summary of a painting, while an enthusiast can listen to a ten-minute lecture. This flexibility helps the guide ______ people with very different levels of interest.
++ accommodate || Гид подстраивается под разных посетителей: accommodate — «удовлетворять потребности».
+- persuade || Гид никого ни в чём не убеждает.
+- outnumber || Гид не может превосходить людей числом.
+- distinguish || Гид не различает посетителей, выбирают они сами.
+
+=== wic-06 | 1
+P: Volcanic soil is unusually rich in minerals that plants need. For this reason, farmers have long been willing to ______ the danger of living near an active volcano, returning to their fields soon after each eruption.
++ accept || Фермеры мирятся с опасностью ради плодородной почвы.
+- exaggerate || Преувеличивая опасность, они бы не возвращались.
+- predict || «Быть готовыми предсказать» опасность не объясняет возвращения на поля.
+- invent || Опасность реальна, её не выдумывают.
+
+=== wic-07 | 1
+P: The choreographer asked the dancers to learn every step of the routine exactly as written. Only after they had mastered it did she encourage them to ______, adding gestures of their own wherever the music seemed to call for them.
++ improvise || Добавлять собственные жесты по ходу музыки — это импровизировать.
+- rehearse || Репетировать они начали раньше, а здесь появляется новое.
+- hesitate || Сомневаться хореограф не предлагала.
+- compete || О соревновании речи нет.
+
+=== wic-08 | 2
+P: Many people assume that the first photographs were instantly admired. In fact, reactions in the 1840s were ______: some critics praised the precision of the new images, while others dismissed them as mechanical and lifeless.
++ mixed || Одни хвалили, другие отвергали — реакция неоднозначная.
+- unanimous || Единодушия не было: мнения разделились.
+- delayed || О запоздалой реакции не сказано.
+- private || Критики высказывались, а не держали мнение при себе.
+
+=== wic-09 | 2
+P: The botanist's field notebooks are prized less for their conclusions, many of which later proved wrong, than for their ______ descriptions: she recorded the color of each petal, the angle of each leaf, and even the time of day at which she made every observation.
++ meticulous || Цвет каждого лепестка, угол каждого листа, время записи — это крайняя тщательность.
+- speculative || Предположения — это про выводы, а описания точны.
+- concise || При таком числе подробностей описания не краткие.
+- persuasive || Описания никого не убеждают, они фиксируют детали.
+
+=== wic-10 | 2
+P: Because the islands lie more than a thousand miles from the nearest continent, very few land animals ever reached them. Those that did, however, encountered almost no competitors, and their descendants ______ into dozens of species, each suited to a different habitat.
++ diversified || Из немногих предков вышли десятки видов: они разделились на разные формы.
+- retreated || Потомки не отступали, а заселяли новые места.
+- merged || Слияние дало бы меньше видов, а не десятки.
+- migrated || «Migrated into species» не имеет смысла: мигрируют в места, а не в виды.
+
+=== wic-11 | 2
+P: In her essays, the philosopher refuses to treat a question as closed simply because experts agree on it. Her aim is not to overturn accepted views for its own sake but to ______ them, asking what evidence supports each one and what would count against it.
++ scrutinize || Спрашивать, какие доводы за и против, — значит тщательно проверять.
+- popularize || Она не распространяет взгляды, а проверяет их.
+- abandon || Она прямо не стремится отвергать принятые взгляды.
+- memorize || О заучивании речи нет.
+
+=== wic-12 | 2
+P: The company's engineers had expected the new alloy to fail at high temperatures. Instead, it proved remarkably ______, keeping its shape even after hundreds of hours in a furnace.
++ resilient || Сплав сохранил форму после сотен часов в печи — он стойкий.
+- malleable || «Ковкий» сплав легко менял бы форму, а он её сохранил.
+- conventional || Обычность сплава не вытекает из стойкости.
+- scarce || О редкости сплава речи нет.
+
+=== wic-13 | 2
+P: Critics often describe the composer's late works as difficult, but the word is misleading. The melodies are simple, and the rhythms repeat. What unsettles listeners is that the pieces end without warning, ______ the sense of closure that audiences have been taught to expect.
++ withholding || Пьесы обрываются и не дают ожидаемого завершения — withhold значит «не давать».
+- reinforcing || Внезапный конец не усиливает чувство завершённости, а лишает его.
+- imitating || Подражания завершённости в тексте нет.
+- announcing || «Without warning» противоречит объявлению.
+
+=== wic-14 | 2
+P: Bats that hunt in dense forests face a problem: echoes from leaves can hide the faint echo of an insect. Some species ______ this difficulty by waiting for an insect to land on a smooth leaf, which reflects sound away from the bat and makes the prey stand out.
++ circumvent || Летучие мыши обходят трудность: circumvent — «обойти».
+- aggravate || «Усугубить» противоположно смыслу: приём помогает.
+- overlook || Они не упускают проблему, а решают её.
+- illustrate || Мыши не иллюстрируют трудность, а справляются с ней.
+
+=== wic-15 | 2
+P: Written records from the kingdom are ______: a handful of inscriptions, two damaged letters, and a list of rulers. Historians must therefore rely heavily on pottery, burial sites, and other physical evidence.
++ sparse || Горстка надписей и два письма — записей крайне мало.
+- contradictory || О противоречиях между записями не сказано.
+- ornate || Украшенность не объясняет, почему нужны другие источники.
+- authentic || Подлинность не заставила бы искать другие источники.
+
+=== wic-16 | 2
+P: Urban planners once assumed that widening a road would reduce traffic. Studies have repeatedly shown, however, that the added space tends to ______ more driving, so that within a few years the road is as congested as before.
++ induce || Новое место порождает новые поездки, и пробки возвращаются.
+- prohibit || Запрет уменьшил бы движение, а оно растёт.
+- conceal || Место на дороге ничего не скрывает.
+- precede || Порядок во времени не объясняет, почему пробки вернулись.
+
+=== wic-17 | 2
+P: The novelist's early reviewers found her narrator cold. Later readers have seen the same restraint as ______, a deliberate refusal to tell the audience what to feel.
++ purposeful || Пояснение «a deliberate refusal» значит, что сдержанность намеренная.
+- accidental || Случайность противоречит слову «deliberate».
+- excessive || Так думали ранние критики, а поздние читатели увидели замысел.
+- sentimental || Сдержанность — противоположность сентиментальности.
+
+=== wic-18 | 2
+P: For decades, the painting was attributed to a famous court artist. When chemical analysis showed that one of its pigments had not been manufactured until long after his death, that attribution became ______, and the museum changed the label.
++ untenable || Утверждение больше нельзя защищать: краска появилась после смерти художника.
+- influential || Музей сменил подпись, значит версия потеряла вес.
+- inevitable || Анализ опроверг авторство, а не сделал его неизбежным.
+- plausible || После анализа версия перестала быть правдоподобной.
+
+=== wic-19 | 3
+P: The senator's memoir is most valuable where it is least guarded. In the chapters on his public career he repeats familiar speeches, but in those on his childhood he sets aside the politician's habit of caution and writes with real ______.
++ candor || «Least guarded» и отказ от осторожности означают откровенность.
+- eloquence || Красноречие не противопоставлено осторожности.
+- modesty || Скромность из отказа от осторожности не следует.
+- authority || Автор отличает эти главы открытостью, а не авторитетом.
+
+=== wic-20 | 3
+P: It would be a mistake to read the treaty as evidence that the two kingdoms had become friends. Their rivalry persisted; the agreement was a purely ______ arrangement, made because neither side could afford another year of war.
++ expedient || Договор заключён ради выгоды момента: воевать было не на что.
+- amicable || Дружеский характер договора прямо отрицается.
+- symbolic || Договор имел практическую причину, а не символическую.
+- irrevocable || О том, что договор нельзя отменить, речи нет.
+
+=== wic-21 | 3
+P: The theory's defenders point out that it has survived every test so far. Its critics reply that this record is less impressive than it seems, because the theory makes predictions so ______ that almost any result could be counted as a success.
++ nebulous || Под расплывчатый прогноз подойдёт почти любой результат.
+- audacious || Смелый прогноз легко опровергнуть, а этот — нельзя.
+- precise || Точный прогноз не совпал бы с любым результатом.
+- pessimistic || Мрачность прогноза не делает любой результат подходящим.
+
+=== wic-22 | 3
+P: Although the poet claimed to despise fashion, her notebooks suggest that this indifference was partly ______. She copied out reviews of popular books, tracked their sales, and more than once altered a manuscript to suit current taste.
++ feigned || Дневники показывают, что равнодушие было отчасти притворным.
+- justified || Записи не оправдывают равнодушие, а показывают, что его не было.
+- inherited || О происхождении этого отношения не сказано.
+- contagious || О влиянии на других речи нет.
+
+=== wic-23 | 3
+P: Rather than ______ the older scholar's account entirely, the new study keeps its chronology and most of its evidence, objecting only to the claim that trade alone explains the city's rise.
++ repudiating || «Rather than… entirely» при сохранении большей части требует «отвергать».
+- corroborating || Подтверждение не противопоставлено тому, что многое сохранено.
+- anticipating || Предвосхитить уже вышедшую работу нельзя.
+- paraphrasing || Пересказ не противоположен сохранению фактов и частичному возражению.
+
+=== wic-24 | 3
+P: Fungal networks can carry nutrients between trees, but how much this matters to a forest is unclear. Some popular accounts describe a generous underground community; many ecologists consider that picture ______, since it rests on a small number of studies whose results may not hold in every forest.
++ premature || Выводы сделаны раньше, чем накоплены данные: исследований мало, и неизвестно, верны ли они для других лесов.
+- redundant || Картина не повторяет известное, она плохо обоснована.
+- pragmatic || О практичности речи нет.
+- exhaustive || Несколько работ — противоположность исчерпывающим данным.
+
+=== wic-25 | 3
+P: The architect's admirers call the library timeless, but its design is in fact deeply ______ the moment in which it was built: the exposed ducts, the orange carpet, and the faith in open space all belong unmistakably to the 1970s.
++ rooted in || Все детали принадлежат 1970-м: проект неотделим от своего времени.
+- critical of || Критики эпохи в деталях нет, наоборот, они ей типичны.
+- detached from || «In fact» противопоставляет проект вневременности, а не подтверждает её.
+- unaware of || Здание разделяет вкусы эпохи, о неведении речи нет.
+
+=== wic-26 | 3
+P: Few of the inventor's contemporaries grasped the significance of her work, and she did little to ______ their confusion, publishing her results in an obscure journal and declining every invitation to explain them.
++ dispel || Она не пыталась рассеять непонимание: отказывалась объяснять.
+- provoke || «Did little to provoke» значило бы, что она избегала путаницы, а она её не устраняла.
+- share || Разделять чужое непонимание автору открытия незачем.
+- foresee || Предвидение непонимания не связано с отказом объяснять.

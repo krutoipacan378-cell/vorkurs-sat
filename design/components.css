@@ -4,7 +4,7 @@
 
 /* ---------- 1. База ---------- */
 *, *::before, *::after { box-sizing: border-box; }
-:where(html) { -webkit-text-size-adjust: 100%; scrollbar-gutter: stable; }
+:where(html) { -webkit-text-size-adjust: 100%; }
 :where(body) {
   margin: 0;
   background: var(--ground);
@@ -134,13 +134,14 @@
 .icon-up { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 7L21 17H3z'/%3E%3C/svg%3E"); }
 .icon-theme { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill-rule='evenodd' d='M12 2a10 10 0 1 0 0 20a10 10 0 0 0 0-20zM12 4.4v15.2a7.6 7.6 0 0 1 0-15.2z'/%3E%3C/svg%3E"); }
 .icon-file { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill-rule='evenodd' d='M4 2h10l6 6v14H4zM6.4 4.4v15.2h11.2V9.5H12.5V4.4z'/%3E%3C/svg%3E"); }
+.icon-undo { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 3v5h5a6.5 6.5 0 0 1 0 13H7v-2.6h7a3.9 3.9 0 0 0 0-7.8H9v5L2.5 9.3z'/%3E%3C/svg%3E"); }
 .icon-exit { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M3 3h10v2.4H5.4v13.2H13V21H3zM15 6l6 6l-6 6v-4.6H9v-2.8h6z'/%3E%3C/svg%3E"); }
 
 /* ---------- 3. Поля ----------
    Плоскости цвета. Внутри поля переопределяются чернила, поэтому
    любой компонент остаётся читаемым на любом поле. */
-.field { background: var(--field); color: var(--ink); padding: var(--pad); min-width: 0; }
-.field-paper { --field: var(--ground); }
+.field { background: var(--field); color: var(--ink); padding: var(--pad); min-width: 0; container-type: inline-size; }
+.field-paper { --field: var(--ground); --band: var(--red); }
 .field-plaster { --field: var(--plaster); }
 .field-pink { --field: var(--field-pink); }
 .field-sky { --field: var(--field-sky); }
@@ -173,6 +174,7 @@
 .stack { display: grid; gap: var(--s4); align-content: start; }
 .stack-l { gap: var(--s5); }
 .actions { display: flex; flex-wrap: wrap; gap: var(--s3); align-items: center; }
+.actions-split { justify-content: space-between; }
 
 /* ---------- 5. Кнопки ----------
    Форма говорит о направлении: полукруг справа ведёт вперёд,
@@ -284,6 +286,10 @@
 .map-read .shape { --size: 52px; }
 .map-name { font-size: var(--t-m); font-weight: 700; line-height: 1.15; }
 
+.map-key { display: grid; grid-template-columns: repeat(4, auto); justify-content: space-between; gap: var(--s2) var(--s4); padding: 0 var(--pad) var(--s5); font-size: var(--t-xs); }
+.map-key li { display: flex; align-items: center; gap: 10px; line-height: 1.15; }
+.map-key .shape { --size: 20px; }
+
 .start { display: flex; flex-direction: column; min-width: 0; }
 .start-full { flex: 1; display: flex; flex-direction: column; justify-content: space-between; gap: var(--s5); }
 .start-halves { display: grid; grid-template-columns: 1fr 1fr; }
@@ -309,16 +315,17 @@
 /* ---------- 8. Диапазон балла ----------
    --lo и --hi: доли шкалы 0..1. (балл − min) / (max − min) */
 .range-number {
-  font-size: var(--t-range); font-weight: 700; line-height: 0.82; letter-spacing: -0.055em;
+  font-size: min(18.6cqi, 18rem); font-weight: 700; line-height: 0.82; letter-spacing: -0.045em;
+  font-variant-numeric: proportional-nums lining-nums;
   white-space: nowrap; margin-left: -0.045em;
 }
-.range-number-m { font-size: clamp(2.75rem, 6vw, 5.5rem); letter-spacing: -0.045em; line-height: 0.9; }
+.range-number-m { font-size: min(23cqi, 8.5rem); letter-spacing: -0.045em; line-height: 0.9; }
 .scale { display: grid; gap: 6px; }
-.scale-line { position: relative; height: 28px; }
+.scale-line { position: relative; height: 44px; background: repeating-linear-gradient(90deg, var(--ink) 0 2px, transparent 2px calc((100% - 2px) / 6)) 0 100% / 100% 10px no-repeat; }
 .scale-line::before { content: ""; position: absolute; inset: auto 0 0; height: var(--stroke); background: var(--ink); }
 .scale-band {
-  position: absolute; inset-block: 0; left: calc(var(--lo) * 100%); width: calc((var(--hi) - var(--lo)) * 100%);
-  min-width: 8px; background: var(--ink);
+  position: absolute; inset-block: 0 0; left: calc(var(--lo) * 100%); width: calc((var(--hi) - var(--lo)) * 100%);
+  min-width: 8px; background: var(--band, var(--ink));
 }
 .scale-ends { display: flex; justify-content: space-between; font-size: var(--t-xs); color: var(--ink-2); }
 
@@ -336,9 +343,8 @@
 /* Запас новых вопросов: каждый квадрат сетки одна доля, --left 0..1 осталось */
 .stock {
   --cell: 12px;
-  height: calc(var(--cell) * 6);
+  height: calc(var(--cell) * 6 + 2px);
   background:
-    linear-gradient(var(--field) 0 0) 0 0 / 2px 100%,
     conic-gradient(from 90deg at 2px 2px, transparent 90deg, var(--field) 0) 0 0 / var(--cell) var(--cell),
     linear-gradient(90deg, var(--ink) calc(var(--left) * 100%), var(--line-soft) 0);
 }
@@ -349,7 +355,7 @@
   display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center;
   min-height: 64px; padding: 0 var(--s4) 0 var(--s5); border-bottom: var(--stroke) solid var(--ink);
 }
-.test-title { font-weight: 650; line-height: 1.2; }
+.test-title { font-size: var(--t-s); font-weight: 650; line-height: 1.2; }
 .test-title small { display: block; font-size: var(--t-xs); font-weight: 450; color: var(--ink-2); }
 .timer { display: flex; align-items: center; gap: var(--s2); }
 .timer-time { font-size: 1.625rem; font-weight: 650; letter-spacing: -0.01em; min-width: 3.1em; text-align: center; }
@@ -411,12 +417,10 @@
 .choice-cross::after { content: ""; position: absolute; width: 26px; height: 1.5px; background: currentColor; rotate: -18deg; }
 .choice-cross:hover { background: var(--plaster); color: var(--ink); }
 .choice.is-crossed .choice-pick { border-color: var(--line-soft); color: var(--ink-2); }
-.choice-pick::after {
-  content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 2px; background: var(--ink);
-  scale: 0 1; transform-origin: left; transition: scale var(--mid) var(--ease);
-}
-.choice.is-crossed .choice-pick::after { scale: 1 1; }
-.choice.is-crossed .choice-cross { color: var(--ink); text-decoration: underline; }
+.choice-text { text-decoration: line-through 1.5px transparent; transition: text-decoration-color var(--mid); }
+.choice.is-crossed .choice-text { text-decoration-color: currentColor; }
+.choice.is-crossed .choice-letter { background: linear-gradient(to top right, transparent calc(50% - 1px), currentColor 0 calc(50% + 1px), transparent 0); }
+.choice.is-crossed .choice-cross { color: var(--ink); }
 .choice.is-crossed .choice-cross::after { display: none; }
 
 /* Свой ответ (student-produced response) */
@@ -435,7 +439,8 @@
   display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: var(--s3);
   min-height: 72px; padding: var(--s3) var(--s5); border-top: var(--stroke) solid var(--ink); position: relative;
 }
-.test-foot > :last-child { justify-self: end; }
+.test-foot > .btn-back { justify-self: start; }
+.test-foot > .btn-go { justify-self: end; }
 .nav-open {
   display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 18px;
   background: var(--ink); color: var(--on-ink); font-weight: 600;
@@ -444,8 +449,8 @@
 .nav-open[aria-expanded="true"] .icon { rotate: 180deg; }
 
 .navigator {
-  position: absolute; z-index: 20; bottom: calc(100% + var(--stroke)); left: 50%; translate: -50% 0;
-  width: min(560px, 100vw); padding: var(--s5); display: grid; gap: var(--s4);
+  position: absolute; z-index: 20; bottom: calc(100% + var(--stroke)); inset-inline: 0; margin-inline: auto;
+  width: min(560px, 100%); padding: var(--s5); display: grid; gap: var(--s4);
   background: var(--ground); border: var(--stroke) solid var(--ink); border-bottom: 0;
   transform-origin: bottom; animation: unfold var(--mid) var(--ease);
 }
@@ -459,9 +464,9 @@
 .nav-cell:hover { background: var(--plaster); }
 .nav-cell.is-answered { background: var(--blue); border: 1.5px solid var(--blue); color: var(--on-blue); }
 .nav-cell.is-marked::after {
-  content: ""; position: absolute; top: -1.5px; right: -1.5px; width: 19px; height: 19px;
+  content: ""; position: absolute; top: 0; right: 0; width: 18px; height: 18px;
   background: var(--yellow); clip-path: polygon(0 0, 100% 0, 100% 100%);
-  }
+}
 .nav-cell.is-current { outline: 3px solid var(--ink); outline-offset: 2px; }
 .nav-cell.is-current:focus-visible { outline-color: var(--focus); }
 .legend { display: flex; flex-wrap: wrap; gap: var(--s2) var(--s5); font-size: var(--t-xs); }
@@ -491,26 +496,35 @@
 
 /* ---------- 11. Перерыв ----------
    Солнце садится за горизонт. --left 1..0 доля оставшегося времени. */
-.break { position: relative; min-height: 100dvh; overflow: hidden; display: grid; grid-template-rows: 58fr 42fr; background: var(--field-pink); isolation: isolate; }
+.break {
+  position: relative; height: 100dvh; min-height: 560px; overflow: hidden; isolation: isolate;
+  display: grid; grid-template-rows: minmax(0, 56fr) minmax(0, 44fr);
+  background: var(--field-pink); --above: var(--ink);
+}
 .sun {
-  position: absolute; z-index: -1; --d: min(74dvh, 86vw);
-  width: var(--d); height: var(--d); border-radius: 50%; background: var(--yellow);
-  left: 62%; top: 58dvh; translate: -50% calc(var(--left) * -78%);
+  position: absolute; z-index: -1; --d: min(76vh, 88vw); --d: min(76dvh, 88vw);
+  width: var(--d); height: var(--d); border-radius: 50%; background: var(--sun);
+  left: 74%; top: 56%; translate: -50% calc(var(--left) * -78%);
   transition: translate 1s linear;
 }
 .break-sky { padding: var(--pad); }
 .break-ground {
   background: var(--field-blue); padding: 0 var(--pad) var(--pad);
-  display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: var(--s4) var(--s6);
+  display: flex; flex-wrap: wrap; align-items: center; align-content: space-between; justify-content: space-between; gap: var(--s4) var(--s6);
   --ink: #ffffff; --ink-2: #dfe6ff; --on-ink: #10279b; --focus: #ffffff; color: var(--ink);
 }
-.break-clock { font-size: clamp(7.5rem, 27vw, 25rem); font-weight: 700; line-height: 0.72; letter-spacing: -0.06em; margin: 0 0 0 -0.05em; flex: 1 0 100%; translate: 0 -30%; }
-.break-side { display: grid; gap: var(--s3); max-width: 30em; }
+/* Цифры меняют цвет ровно на линии горизонта */
+.break-clock {
+  flex: 1 0 100%; margin: -0.36em 0 0 -0.05em; padding: 0.05em 0.05em 0.05em 0;
+  font-size: min(27vw, 46vh); font-weight: 700; line-height: 0.72; letter-spacing: -0.05em;
+  background: linear-gradient(var(--above) 0.36em, var(--ink) 0); -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.break-side { max-width: 30em; }
 
 /* Между модулями: слева сделанное, справа чертёж следующего */
-.handoff { min-height: 100dvh; display: grid; grid-template-columns: 1fr 1fr; }
-.handoff-part { display: grid; grid-template-rows: minmax(0, 1fr) auto; gap: var(--s5); padding: var(--pad); min-width: 0; }
-.handoff-shape { align-self: center; justify-self: center; --size: min(52dvh, 38vw); }
+.handoff { min-height: 100dvh; display: grid; grid-template: minmax(0, 1fr) auto / 1fr 1fr; }
+.handoff-part { display: grid; grid-row: span 2; grid-template-rows: subgrid; gap: var(--s5); container-type: normal; padding: var(--pad); min-width: 0; }
+.handoff-shape { align-self: center; justify-self: center; --size: min(54vh, 38vw); }
 
 /* ---------- 12. Результаты ---------- */
 .result-top { display: grid; gap: var(--s6); }
@@ -527,13 +541,14 @@
 .path-step.is-skipped { border-style: dashed; border-width: 1.5px; color: var(--ink-2); border-color: var(--ink-2); }
 
 .domains { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
-.domain { display: grid; gap: var(--s4); align-content: space-between; padding: var(--s5) var(--pad); }
+.domain { display: grid; gap: var(--s4); align-content: start; padding: var(--s5) var(--pad); }
 .domain .shape { --size: clamp(72px, 9vw, 132px); }
 .domain-score { font-size: var(--t-l); font-weight: 700; line-height: 1; }
 .domain-score small { font-size: var(--t-s); font-weight: 450; }
 
 .filter { display: inline-flex; flex-wrap: wrap; }
-.filter-btn { min-height: 48px; padding: 0 20px; font-weight: 600; border: var(--stroke) solid var(--ink); margin-right: -2px; }
+.filter-btn { min-height: 48px; padding: 0 20px; font-weight: 600; border: var(--stroke) solid var(--ink); }
+.filter-btn + .filter-btn { border-left: 0; }
 .filter-btn:hover { background: var(--plaster); }
 .filter-btn[aria-pressed="true"] { background: var(--ink); color: var(--on-ink); }
 
@@ -571,6 +586,7 @@
 
 /* ---------- 13. Статистика ---------- */
 .skills { display: grid; grid-template-columns: 1fr 1fr; }
+.skills-name { margin-bottom: var(--s6); }
 .skill-group + .skill-group { margin-top: var(--s7); }
 .skill-group-head { display: flex; align-items: center; gap: var(--s4); padding-bottom: var(--s3); border-bottom: var(--stroke) solid var(--ink); }
 .skill-group-head .shape { --size: 56px; }
@@ -585,17 +601,19 @@
 .meter::before { content: ""; display: block; height: 100%; width: calc(var(--fill) * 100%); min-width: 2px; background: var(--ink); }
 .meter-bb::before { background: repeating-linear-gradient(135deg, var(--ink) 0 2px, transparent 2px 5px); box-shadow: inset 0 0 0 1.5px var(--ink); }
 .skill-pct { font-weight: 650; text-align: right; }
-.skill-row.is-new .skill-pct { font-weight: 450; color: var(--ink-2); }
+.skill-row.is-new .meter::before { display: none; }
 .key { display: flex; flex-wrap: wrap; gap: var(--s2) var(--s5); font-size: var(--t-xs); }
 .key-item { display: flex; align-items: center; gap: 10px; }
 .key-item .meter { width: 44px; --fill: 1; }
+.key-bar { width: 14px; height: 26px; background: var(--blue); }
+.key-item .history-dot { position: static; translate: none; width: 16px; height: 16px; margin: 0 4px; }
 
 /* История: у каждой попытки столбик от нижней до верхней границы. --lo --hi 0..1 */
 .history { display: grid; grid-template-columns: 3em minmax(0, 1fr); gap: 0 var(--s3); }
 .history-axis { position: relative; height: 340px; font-size: var(--t-xs); color: var(--ink-2); }
 .history-axis span { position: absolute; right: 0; bottom: calc(var(--at) * 100%); translate: 0 50%; }
 .history-plot { position: relative; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); height: 340px;
-  background: repeating-linear-gradient(0deg, var(--line-soft) 0 1px, transparent 1px calc(100% / var(--steps, 4))); }
+  background: repeating-linear-gradient(0deg, var(--line-soft) 0 1px, transparent 1px calc((100% - 1px) / var(--steps, 4))); }
 .history-item { position: relative; display: block; }
 .history-item:hover { background: rgb(127 127 127 / 0.14); }
 .history-bar { position: absolute; left: 50%; translate: -50% 0; width: min(56px, 62%); bottom: calc(var(--lo) * 100%); height: calc((var(--hi) - var(--lo)) * 100%); background: var(--blue); }
@@ -614,9 +632,11 @@
 .step::before { content: counter(step); display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: var(--on-ink); font-weight: 700; font-size: var(--t-m); }
 .step p { padding-top: 9px; }
 .drop {
-  display: grid; place-items: center; align-content: center; gap: var(--s3); min-height: 300px; padding: var(--s5); text-align: center; cursor: pointer;
+  display: grid; place-items: center; align-content: center; gap: var(--s3); min-height: 300px; padding: var(--s5); text-align: center; cursor: pointer; font-weight: 700;
   border: 3px dashed var(--ink); transition: background var(--fast), border-radius var(--mid) var(--ease);
 }
+.drop .icon { width: 56px; height: 56px; }
+.drop .note { font-weight: 450; }
 .drop:hover, .drop.is-over { background: color-mix(in srgb, var(--ink) 10%, transparent); border-style: solid; }
 .drop.is-over { border-radius: 150px; }
 .drop:focus-within { outline: 3px solid var(--focus); outline-offset: 3px; }
@@ -632,7 +652,7 @@
 .table tr.is-unsure td:first-child { box-shadow: inset 6px 0 0 var(--red); padding-left: var(--s4); }
 .select { width: 100%; min-width: 0; min-height: var(--tap); padding: 0 8px; border: 1.5px solid var(--ink-2); background: var(--ground); border-radius: 0; }
 .switch { display: inline-flex; border: 1.5px solid var(--ink-2); }
-.switch button { display: grid; place-items: center; width: var(--tap); height: 42px; }
+.switch button { display: grid; place-items: center; width: var(--tap); height: var(--tap); }
 .switch button:hover { background: var(--plaster); }
 .switch .is-right[aria-pressed="true"] { background: var(--blue); color: var(--on-blue); }
 .switch .is-wrong[aria-pressed="true"] { background: var(--red); color: var(--on-red); }
@@ -646,6 +666,7 @@
   .start-full { min-height: 300px; }
   .col-4, .col-5, .col-6, .col-7, .col-8 { grid-column: span 12; }
   .domains { grid-template-columns: 1fr 1fr; }
+  .skills { grid-template-columns: minmax(0, 1fr); }
   .review { padding-left: 0; grid-template-columns: minmax(0, 1fr); }
   .tool span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   .attempt { grid-template-columns: 6.5em minmax(0, 1fr) auto; }
@@ -663,9 +684,10 @@
   /* На телефоне карта работает как одна ссылка */
   .plot { pointer-events: none; }
   .map-link::after { content: ""; position: absolute; inset: 0; }
-  .map-read { min-height: 0; }
+  .map-read { min-height: 0; grid-template-columns: minmax(0, 1fr) auto; }
+  .map-sample, .map-key { display: none; }
+  .start-full { min-height: 0; }
 
-  .skills { grid-template-columns: minmax(0, 1fr); }
   .btn-lg { min-height: 64px; }
 
   .test-bar { grid-template-columns: minmax(0, 1fr) auto auto; padding: 0 4px 0 var(--s4); min-height: 56px; }
@@ -685,16 +707,16 @@
   .nav-open { justify-content: center; padding: 0 10px; }
   .navigator { padding: var(--s4); border-inline: 0; }
 
-  .break-clock { translate: 0 -22%; }
-  .handoff { grid-template-columns: minmax(0, 1fr); grid-template-rows: 1fr 1fr; }
-  .handoff-shape { --size: min(24dvh, 50vw); }
+  .break-clock { font-size: min(37vw, 40vh); }
+  .handoff { grid-template: 1fr auto 1fr auto / minmax(0, 1fr); }
+  .handoff-shape { --size: min(24vh, 50vw); }
 
   .q-row { grid-template-columns: 44px 26px minmax(0, 1fr) 16px; gap: var(--s3); padding-right: 4px; }
   .q-answer { display: none; }
-  .filter { display: flex; flex-wrap: nowrap; }
-  .filter-btn { padding: 0 12px; flex: 1 1 auto; }
+  .filter { display: flex; flex-wrap: nowrap; width: 100%; }
+  .filter-btn { padding: 0 6px; flex: 1 1 auto; text-align: center; font-size: var(--t-xs); }
   .path-step { padding: var(--s3); }
-  .domain { padding: var(--s4) var(--s4) var(--s5); }
+  .domain { padding: var(--s4) var(--pad) var(--s5); }
 
   .skill-row { grid-template-columns: minmax(0, 1fr) 30% 2.8em; gap: 2px var(--s3); }
   .history-axis, .history-plot { height: 260px; }

@@ -1,0 +1,135 @@
+[
+ {
+  "id": "wic-05",
+  "hash": "17a28aec7ad6",
+  "answer": "D",
+  "also": []
+ },
+ {
+  "id": "inf-10",
+  "hash": "fcbaac547a58",
+  "answer": "C",
+  "also": []
+ },
+ {
+  "id": "tsp-12",
+  "hash": "e2e3d4576d61",
+  "answer": "A",
+  "also": []
+ },
+ {
+  "id": "wic-10",
+  "hash": "1a23947bbb73",
+  "answer": "A",
+  "also": []
+ },
+ {
+  "id": "inf-08",
+  "hash": "d83c05313797",
+  "answer": "A",
+  "also": []
+ },
+ {
+  "id": "wic-09",
+  "hash": "8749a280e9e5",
+  "answer": "B",
+  "also": []
+ },
+ {
+  "id": "fss-07",
+  "hash": "1e86d2d8f572",
+  "answer": "D",
+  "also": []
+ },
+ {
+  "id": "fss-05",
+  "hash": "94cfd64c78a7",
+  "answer": "D",
+  "also": []
+ },
+ {
+  "id": "trn-17",
+  "hash": "b60c79252857",
+  "answer": "C",
+  "also": []
+ },
+ {
+  "id": "trn-11",
+  "hash": "8007709f93cc",
+  "answer": "A",
+  "also": []
+ },
+ {
+  "id": "rhs-06",
+  "hash": "f59e29e7ab10",
+  "answer": "A",
+  "also": []
+ },
+ {
+  "id": "tsp-03",
+  "hash": "d29e6cc2bafa",
+  "answer": "C",
+  "also": [],
+  "note": "Minor factual issue, answer unaffected: the wasps'-nest paper experiments are associated with the naturalist Schäffer in the 1760s, not with manufacturers during the 1800s rag shortage as the passage implies."
+ },
+ {
+  "id": "fss-01",
+  "hash": "d212606a1cd7",
+  "answer": "B",
+  "also": []
+ },
+ {
+  "id": "inf-05",
+  "hash": "bd0d48761545",
+  "answer": "D",
+  "also": []
+ },
+ {
+  "id": "tsp-15",
+  "hash": "83cd03934b9f",
+  "answer": "C",
+  "also": []
+ },
+ {
+  "id": "cet-12",
+  "hash": "bea58f40483f",
+  "answer": "C",
+  "also": []
+ },
+ {
+  "id": "rhs-01",
+  "hash": "74c65c85ad0f",
+  "answer": "B",
+  "also": []
+ },
+ {
+  "id": "trn-10",
+  "hash": "ca39a1ea9b08",
+  "answer": "A",
+  "also": []
+ },
+ {
+  "id": "bnd-26",
+  "hash": "0f117b7084c7",
+  "answer": "C",
+  "also": []
+ },
+ {
+  "id": "wic-13",
+  "hash": "482c0ce7fa67",
+  "answer": "C",
+  "also": []
+ },
+ {
+  "id": "cid-03",
+  "hash": "09f868abdc7f",
+  "answer": "C",
+  "also": []
+ },
+ {
+  "id": "wic-26",
+  "hash": "566918de0ba9",
+  "answer": "B",
+  "also": []
+ }
+]

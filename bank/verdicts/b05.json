@@ -1,0 +1,158 @@
+[
+ {
+  "id": "tsp-10",
+  "hash": "6fa925c91c17",
+  "answer": "C",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "bnd-06",
+  "hash": "794163deb638",
+  "answer": "C",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "ceq-01",
+  "hash": "7f108b53acd4",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "bnd-19",
+  "hash": "ddda9b505ec4",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "ctc-04",
+  "hash": "6454f75cd064",
+  "answer": "C",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "trn-08",
+  "hash": "05d60c160857",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "wic-03",
+  "hash": "0e3c2daf392d",
+  "answer": "A",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "inf-09",
+  "hash": "be809c4a1179",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "cid-07",
+  "hash": "77792332e11f",
+  "answer": "A",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "fss-11",
+  "hash": "4d2a31436b51",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "fss-06",
+  "hash": "b30b00acc886",
+  "answer": "C",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "ceq-05",
+  "hash": "2eff0194b248",
+  "answer": "A",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "trn-05",
+  "hash": "3b03d32c31b5",
+  "answer": "A",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "ceq-06",
+  "hash": "e1c6ccb9b66b",
+  "answer": "A",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "fss-15",
+  "hash": "64bfad175f20",
+  "answer": "A",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "cid-09",
+  "hash": "76e4e3fc7e80",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "ceq-02",
+  "hash": "82dabb484836",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "rhs-12",
+  "hash": "95f50d9fe0f4",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "trn-02",
+  "hash": "70d0283629a2",
+  "answer": "C",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "wic-15",
+  "hash": "e247a0c3bca1",
+  "answer": "A",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "trn-12",
+  "hash": "2e23b6104d14",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "trn-19",
+  "hash": "696f5daf6620",
+  "answer": "B",
+  "also": [
+   "D"
+  ],
+  "note": "'Conversely' is arguable because non-thief ravens rarely doing the trick contrasts with ravens often doing it; also, the thief-experience finding is, to my knowledge, from scrub-jays rather than ravens, so the fact should be checked."
+ }
+]

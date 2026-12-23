@@ -30,6 +30,7 @@
   --field-blue: #1a3fe0;
   --field-red: #db2b17;
   --field-ink: #000000;
+  --sun: #ffc512;
 
   /* Шрифты */
   --font-ui: "Jost Variable", "Jost", "Futura PT", "Century Gothic", sans-serif;
@@ -42,7 +43,6 @@
   --t-l: clamp(1.5rem, 1.32rem + 0.75vw, 2rem);
   --t-xl: clamp(2rem, 1.5rem + 2vw, 3.25rem);
   --t-2xl: clamp(2.75rem, 1.6rem + 4.8vw, 6rem);
-  --t-range: clamp(4rem, 13.2vw, 12rem);
   --t-read: 1.125rem;  /* 18, текст задания */
 
   /* Отступы */
@@ -94,6 +94,7 @@
   --field-blue: #2747d8;
   --field-red: #b92615;
   --field-ink: #050a1a;
+  --sun: #ff604a;
 }
 
 @media (prefers-reduced-motion: reduce) {
