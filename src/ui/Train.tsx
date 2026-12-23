@@ -4,7 +4,7 @@ import { bank } from '../lib/bank.ts';
 import { nQuestions, pct } from '../lib/format.ts';
 import { skillStats, weakSkills } from '../lib/stats.ts';
 import type { State } from '../lib/store.ts';
-import { Shape, Sheet } from './parts.tsx';
+import { Icon, Shape, Sheet } from './parts.tsx';
 import { drill } from './start.ts';
 
 export function Train({ s, preset }: { s: State; preset: string[] }) {
@@ -41,7 +41,7 @@ export function Train({ s, preset }: { s: State; preset: string[] }) {
                     return (
                       <button key={k.id} type="button" className="pick" aria-pressed={picked.includes(k.id)} disabled={left === 0} onClick={() => toggle(k.id)}>
                         <span>{k.ru}<small lang="en">{k.en}</small></span>
-                        <span className="pick-side num">{st.all.n ? pct(st.share) : ''}{left !== null && <small>{left ? `новых ${left}` : 'всё решено'}</small>}</span>
+                        <span className="pick-side num">{st.all.n > 0 && <span>{pct(st.share)}</span>}{left !== null && <small>{left ? `новых ${left}` : 'всё решено'}</small>}{picked.includes(k.id) && <Icon name="check" />}</span>
                       </button>
                     );
                   })}

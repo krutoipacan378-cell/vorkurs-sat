@@ -57,7 +57,7 @@ function Chart({ items }: { items: Item[] }) {
   const lastRun = pts.findLastIndex((p) => p.run);
   return (
     <>
-      <div className="key"><span className="key-item"><i className="key-bar" />Диапазон в Vorkurs</span><span className="key-item"><i className="history-dot" />Балл в Bluebook</span></div>
+      <div className="key"><span className="key-item"><i className="key-bar" />Диапазон в Vorkurs</span><span className="key-item"><i className="key-bar" style={{ background: 'var(--red)' }} />Последний мок</span><span className="key-item"><i className="history-dot" />Балл в Bluebook</span></div>
       <div className="history">
         <div className="history-axis num">{Array.from({ length: steps + 1 }, (_, i) => i).filter((i) => i % skip === 0).map((i) => <span key={i} style={css({ '--at': i / steps })}>{lo + i * 100}</span>)}</div>
         <div className="history-plot" style={css({ '--steps': steps })}>
@@ -103,7 +103,7 @@ export function Stats({ s }: { s: State }) {
         <h1 className="h-page">Статистика</h1>
         <div className="actions actions-split">
           {blank ? <p className="text">Пока пусто. Реши мок или добавь отчёт из Bluebook, и у каждой темы появится доля верных ответов.</p>
-            : <div className="key"><span className="key-item"><i className="meter" />Vorkurs</span><span className="key-item"><i className="meter meter-bb" />Bluebook</span><span>Процент справа считает оба источника</span></div>}
+            : <div className="key"><span className="key-item"><i className="meter" />Vorkurs</span><span className="key-item"><i className="meter meter-bb" />Bluebook</span><span>Процент справа: Vorkurs и Bluebook вместе</span></div>}
           <a className="btn btn-go" href={`#/train/${weak.map((w) => w.id).join(',')}`}>{weak.length ? 'Тренировать слабые темы' : 'Выбрать тему'}</a>
         </div>
       </section>
@@ -144,7 +144,7 @@ export function Stats({ s }: { s: State }) {
         <Sheet title={ask.kind === 'all' ? 'Стереть всё?' : ask.kind === 'load' ? 'Заменить прогресс копией?' : ask.kind === 'bb' ? 'Удалить отчёт?' : 'Удалить попытку?'} onClose={() => setAsk(null)}>
           <p>{ask.kind === 'all' ? 'Пропадут история, статистика, отчёты Bluebook и начатый тест. Вернуть их можно будет только из скачанной копии.'
             : ask.kind === 'load' ? `В копии ${count(ask.data!.runs.length, 'попытка', 'попытки', 'попыток')} и ${count(ask.data!.bb.length, 'отчёт', 'отчёта', 'отчётов')} Bluebook. То, что есть в браузере сейчас, будет заменено.`
-            : 'Она исчезнет из истории и статистики. Вернуть нельзя.'}</p>
+            : `${ask.kind === 'bb' ? 'Он' : 'Она'} исчезнет из истории и статистики. Вернуть нельзя.`}</p>
           <div className="actions"><button className="btn" type="button" onClick={() => setAsk(null)}>Отмена</button><button className="btn" type="button" onClick={remove}>{ask.kind === 'load' ? 'Заменить' : ask.kind === 'all' ? 'Стереть' : 'Удалить'}</button></div>
         </Sheet>
       )}

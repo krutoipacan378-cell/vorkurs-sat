@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { DOMAINS, domainById } from '../engine/skills.ts';
 import { fromWrongs, parseReport, pdfText, type Parsed, type Wrong } from '../lib/bluebook.ts';
 import { count, dayOf, nQuestions } from '../lib/format.ts';
@@ -12,7 +12,7 @@ const MODS = [['rw1', 'R&W, модуль 1'], ['rw2', 'R&W, модуль 2'], ['
 
 export function Bluebook({ s, id }: { s: State; id: string }) {
   const saved = s.bb.find((b) => b.id === id);
-  const [draft, setDraft] = useState<Parsed | null>(saved ?? null), [text, setText] = useState(''), [err, setErr] = useState(''), [busy, setBusy] = useState(false), [over, setOver] = useState(false);
+  const [draft, setDraft] = useState<Parsed | null>(saved ?? null), [text, setText] = useState(''), [err, setErr] = useState(''), [mErr, setMErr] = useState(''), [badMods, setBadMods] = useState<string[]>([]), [busy, setBusy] = useState(false), [over, setOver] = useState(false);
   const [wrong, setWrong] = useState<Wrong>({ rw1: '', rw2: '', math1: '', math2: '' });
 
   const take = (t: string, from: string) => {
@@ -29,9 +29,11 @@ export function Bluebook({ s, id }: { s: State; id: string }) {
   };
   const manual = () => {
     const { items, bad } = fromWrongs(wrong);
-    if (bad.length) { setErr(`Не понял номера: ${bad.join(', ')}. В R&W вопросы с 1 по 27, в Math с 1 по 22.`); return; }
-    if (!items.length) { setErr('Все модули отмечены прочерком, сохранять нечего.'); return; }
-    setErr(''); setDraft({ name: 'Practice', date: Date.now(), items });
+    setErr('');
+    setBadMods(MODS.filter(([k]) => fromWrongs({ rw1: '', rw2: '', math1: '', math2: '', [k]: wrong[k] }).bad.length).map(([k]) => k));
+    if (bad.length) { setMErr(`Не понял номера: ${bad.join(', ')}. В R&W вопросы с 1 по 27, в Math с 1 по 22.`); return; }
+    if (!items.length) { setMErr('Все модули отмечены прочерком, сохранять нечего.'); return; }
+    setMErr(''); setDraft({ name: 'Practice', date: Date.now(), items });
   };
 
   return (
@@ -60,7 +62,8 @@ export function Bluebook({ s, id }: { s: State; id: string }) {
             </div>
             <fieldset className="stack">
               <legend className="legend-line">Или впиши только номера ошибок</legend>
-              <div className="wrongs">{MODS.map(([k, name]) => <label key={k}>{name}<input className="select" inputMode="text" autoComplete="off" placeholder="3, 7, 12" value={wrong[k]} onChange={(e) => setWrong({ ...wrong, [k]: e.target.value })} /></label>)}</div>
+              <div className="wrongs">{MODS.map(([k, name]) => <label key={k}>{name}<input className="select" inputMode="text" autoComplete="off" placeholder="3, 7, 12" aria-invalid={badMods.includes(k)} value={wrong[k]} onChange={(e) => setWrong({ ...wrong, [k]: e.target.value })} /></label>)}</div>
+              {mErr && <p className="error" role="alert">{mErr}</p>}
               <p className="note">Пустое поле значит «без ошибок». Если модуль не решал, поставь прочерк.</p>
               <div className="actions"><button className="btn" type="button" onClick={manual}>Собрать отчёт</button></div>
             </fieldset>
@@ -82,6 +85,9 @@ function Check({ s, draft, saved, onCancel }: { s: State; draft: Parsed; saved?:
   const [name, setName] = useState(draft.name), [date, setDate] = useState(isoDay(draft.date)), [items, setItems] = useState(draft.items), [all, setAll] = useState(false);
   const [total, setTotal] = useState(draft.total ? String(draft.total) : ''), [first] = useState(() => new Set(draft.items.filter((i) => !i.ok).map(keyOf)));
   const wrong = items.filter((i) => !i.ok), noTopic = wrong.filter((i) => !i.skill).length, guessed = wrong.filter((i) => i.guess).length;
+  const head = useRef<HTMLHeadingElement>(null);
+  // Отчёт появляется ниже края экрана: показываем его сами.
+  useEffect(() => { if (!saved) { document.getElementById('check')?.scrollIntoView(); head.current?.focus({ preventScroll: true }); } }, [saved]);
   const t = Number(total), badTotal = total !== '' && !(t >= 400 && t <= 1600 && t % 10 === 0);
   const set = (k: string, p: Partial<BbItem>) => setItems((xs) => xs.map((x) => (keyOf(x) === k ? { ...x, ...p } : x)));
   const report: BbReport = {
@@ -96,7 +102,7 @@ function Check({ s, draft, saved, onCancel }: { s: State; draft: Parsed; saved?:
     <div className="band" id="check">
       <section className="field field-paper col-8 stack stack-l">
         <div className="stack">
-          <h2 className="h-block">{saved ? 'Отчёт Bluebook' : 'Проверь отчёт'}</h2>
+          <h2 className="h-block" ref={head} tabIndex={-1}>{saved ? 'Отчёт Bluebook' : 'Проверь отчёт'}</h2>
           <p>{nQuestions(items.length)}, из них {count(wrong.length, 'ошибка', 'ошибки', 'ошибок')}.{noTopic > 0 && ` У ${count(noTopic, 'ошибки', 'ошибок', 'ошибок')} не указана тема, без неё они не попадут в слабые темы.`}{guessed > 0 && ` Темы R&W с пометкой «по номеру» угаданы: в модуле они идут в одном порядке. Поправь, если не так.`}</p>
           <div className="wrongs">
             <label>Название<input className="select" value={name} maxLength={40} onChange={(e) => setName(e.target.value)} /></label>

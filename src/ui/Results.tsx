@@ -26,6 +26,7 @@ function Path({ ms }: { ms: ModuleRun[] }) {
   );
 }
 
+const neg = (s: string) => s.replace('-', '−');
 const FILTERS = { wrong: 'Ошибки', marked: 'Помеченные', all: 'Все' } as const;
 
 export function Results({ run }: { run?: TestRun }) {
@@ -85,7 +86,7 @@ export function Results({ run }: { run?: TestRun }) {
                         <span className={`q-state num ${a.value ? (ok ? 'is-right' : 'is-wrong') : 'is-skipped'} ${a.marked ? 'is-marked' : ''}`}>{i + 1}</span>
                         <Shape domain={skillById[q.skill]!.domain} />
                         <span className="q-name">{skillById[q.skill]!.ru}<small>{state}{a.marked && ', помечен'}</small></span>
-                        <span className="q-answer num">{ok ? `Ответ ${a.value}` : a.value ? `${q.choices ? 'Ты выбрал' : 'Ты ввёл'} ${a.value}, верно ${key}` : `Верно ${key}`}</span>
+                        <span className="q-answer num">{ok ? `Ответ ${neg(a.value!)}` : a.value ? `${q.choices ? 'Ты выбрал' : 'Ты ввёл'} ${neg(a.value)}, верно ${neg(key)}` : `Верно ${neg(key)}`}</span>
                         <Icon name="up" />
                       </button>
                       {on && <Review q={q} a={a} m={m} />}
@@ -132,7 +133,7 @@ function Review({ q, a, m }: { q: Question; a: Answer; m: ModuleRun }) {
       ) : (
         <div className="stack">
           <p className="h-part">Верный ответ: <Tex>{answerText(q.answer as number).replace(/^(-?)(\d+)\/(\d+)$/, '$1\\tfrac{$2}{$3}')}</Tex></p>
-          {a.value && <p>{isCorrect(q, a.value) ? 'Ты ввёл то же число.' : `Ты ввёл ${a.value}.`}</p>}
+          {a.value && <p>{isCorrect(q, a.value) ? 'Ты ввёл то же число.' : `Ты ввёл ${neg(a.value)}.`}</p>}
           <div className="why-note"><Inline math>{q.explain}</Inline></div>
         </div>
       )}

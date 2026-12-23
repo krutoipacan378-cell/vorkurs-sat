@@ -44,7 +44,12 @@ export const WeakList = ({ items }: { items: SkillStat[] }) => (
 /** Окно с закрытием по Esc, фокус держит сам браузер. */
 export function Sheet({ title, onClose, children }: { title: string; onClose: () => void; children: ReactNode }) {
   const ref = useRef<HTMLDialogElement>(null);
-  useEffect(() => { const d = ref.current; if (d && !d.open) d.showModal(); return () => d?.close(); }, []);
+  useEffect(() => {
+    const d = ref.current, back = document.activeElement;
+    if (d && !d.open) d.showModal();
+    // Окно убирает React, поэтому фокус на прежнее место возвращаем сами.
+    return () => { d?.close(); if (back instanceof HTMLElement && back.isConnected) back.focus({ preventScroll: true }); };
+  }, []);
   return (
     <dialog className="sheet" ref={ref} aria-label={title} onCancel={(e) => { e.preventDefault(); onClose(); }} onClick={(e) => { if (e.target === ref.current) onClose(); }}>
       <div className="sheet-head"><h2 className="h-item">{title}</h2><button className="calc-close" type="button" onClick={onClose} aria-label="Закрыть"><Icon name="close" /></button></div>

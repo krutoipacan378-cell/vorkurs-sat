@@ -52,8 +52,8 @@ const wrap = (s: string, w: number) => s.split(' ').reduce<string[]>((ls, x) => 
 
 function Bar({ fig }: { fig: Extract<Fig, { type: 'bar' }> }) {
   const all = fig.series.flatMap((s) => s.values), step = nice(Math.max(...all)), top = Math.ceil((Math.max(...all) + step * 0.02) / step) * step;
-  const W = 420, L = 54, R = 4, cw = (W - L - R) / fig.labels.length, names = fig.labels.map((l) => wrap(l, Math.max(8, Math.floor(cw / 8))));
-  const B = 14 + 17 * Math.max(...names.map((n) => n.length)), H = 236 + B, y = (v: number) => 14 + (H - B - 14) * (1 - v / top);
+  const W = 420, L = 62, R = 4, cw = (W - L - R) / fig.labels.length, names = fig.labels.map((l) => wrap(l, Math.max(8, Math.floor(cw / 9))));
+  const B = 14 + 19 * Math.max(...names.map((n) => n.length)), H = 236 + B, y = (v: number) => 14 + (H - B - 14) * (1 - v / top);
   const bw = Math.min(54, (cw * 0.72) / fig.series.length);
   return (
     <figure className="fig" style={{ maxWidth: 540 }}>
@@ -65,7 +65,7 @@ function Bar({ fig }: { fig: Extract<Fig, { type: 'bar' }> }) {
         {fig.labels.map((l, i) => (
           <g key={l}>
             {fig.series.map((s, k) => { const v = s.values[i] ?? 0; return <rect key={k} className={`bar-${k}`} x={L + cw * (i + 0.5) + bw * (k - fig.series.length / 2) + 1} width={bw - 2} y={y(v)} height={y(0) - y(v)} />; })}
-            {names[i]!.map((t, j) => <text key={j} x={L + cw * (i + 0.5)} y={y(0) + 20 + j * 17} textAnchor="middle">{t}</text>)}
+            {names[i]!.map((t, j) => <text key={j} x={L + cw * (i + 0.5)} y={y(0) + 20 + j * 19} textAnchor="middle">{t}</text>)}
           </g>
         ))}
       </svg>

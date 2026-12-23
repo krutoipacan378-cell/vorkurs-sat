@@ -8,7 +8,8 @@ import { serve } from './serve.mjs';
 
 const SHOTS = process.argv.includes('--shots');
 if (SHOTS) mkdirSync('shots', { recursive: true });
-const srv = await serve();
+// E2E_URL=https://… проверяет уже опубликованный сайт.
+const srv = process.env.E2E_URL ? { url: process.env.E2E_URL, close() {} } : await serve();
 const browser = await puppeteer.launch({ executablePath: process.env.CHROME ?? 'C:/Program Files/Google/Chrome/Application/chrome.exe', headless: true });
 let failed = 0;
 

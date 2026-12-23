@@ -128,7 +128,7 @@ export function Home({ s }: { s: State }) {
       )}
       {ask === 'reset' && (
         <Sheet title="Начать банк R&W заново?" onClose={() => setAsk(null)}>
-          <p>Все {bank.length} вопросов снова станут доступны, и ты встретишь уже знакомые. История и статистика останутся.</p>
+          <p>Весь банк ({nQuestions(bank.length)}) снова станет доступен, и ты встретишь уже знакомые. История и статистика останутся.</p>
           <div className="actions"><button className="btn" type="button" onClick={() => setAsk(null)}>Отмена</button><button className="btn" type="button" onClick={() => { setData(() => ({ seen: [] })); setAsk(null); }}>Начать заново</button></div>
         </Sheet>
       )}

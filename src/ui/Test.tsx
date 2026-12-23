@@ -46,6 +46,7 @@ function Module({ run }: { run: TestRun }) {
   const [sheet, setSheet] = useState<'formulas' | 'review' | 'exit' | null>(null), [w, setW] = useState(44);
   const top = useRef<HTMLElement>(null), body = useRef<HTMLElement>(null);
 
+  const closeNav = () => { setNav(false); document.querySelector<HTMLElement>('.nav-open')?.focus(); };
   const jump = useCallback((i: number) => { setNav(false); mutate((m) => ({ ...m, at: Math.min(m.questions.length - 1, Math.max(0, i)) })); }, []);
   const answer = useCallback((f: (a: Answer) => Answer) => mutate((m) => ({ ...m, answers: m.answers.map((x, i) => (i === (m.at ?? 0) ? f(x) : x)) })), []);
   const pick = useCallback((k: Key) => answer((a) => ({ ...a, value: a.value === k ? undefined : k, crossed: a.crossed?.filter((c) => c !== k) })), [answer]);
@@ -83,13 +84,13 @@ function Module({ run }: { run: TestRun }) {
       if (i >= 0 && q.choices) pick(KEYS[i]!);
       else if (e.key === 'ArrowRight') { if (at < n - 1) jump(at + 1); else setSheet('review'); }
       else if (e.key === 'ArrowLeft') jump(at - 1);
-      else if (e.key === 'Escape') setNav(false);
+      else if (e.key === 'Escape') { if (!nav) return; closeNav(); }
       else return;
       e.preventDefault();
     };
     addEventListener('keydown', on);
     return () => removeEventListener('keydown', on);
-  }, [sheet, q, at, n, pick, jump]);
+  }, [sheet, q, at, n, nav, pick, jump]);
 
   const drag = (e: RPtr<HTMLDivElement>) => {
     if (!e.currentTarget.hasPointerCapture(e.pointerId) || !body.current) return;
@@ -153,13 +154,13 @@ function Module({ run }: { run: TestRun }) {
       <footer className="test-foot">
         <button className="btn btn-back" type="button" disabled={at === 0} onClick={() => jump(at - 1)}>Назад</button>
         <button className="nav-open num" type="button" aria-expanded={nav} aria-controls="navigator" onClick={() => setNav(!nav)}>{at + 1} из {n} <Icon name="up" /></button>
-        <button className="btn btn-go" type="button" onClick={() => (at < n - 1 ? jump(at + 1) : setSheet('review'))}>{at < n - 1 ? 'Дальше' : 'Проверить'}</button>
         <section className="navigator" id="navigator" aria-label="Вопросы модуля" hidden={!nav}>
-          <div className="navigator-head"><h2 className="h-item">{name}</h2><button className="btn btn-icon" type="button" onClick={() => setNav(false)} aria-label="Закрыть"><Icon name="close" /></button></div>
+          <div className="navigator-head"><h2 className="h-item">{name}</h2><button className="btn btn-icon" type="button" onClick={closeNav} aria-label="Закрыть"><Icon name="close" /></button></div>
           <Legend />
           <Cells m={m} at={at} onPick={jump} />
           <div><button className="btn" type="button" onClick={() => { setNav(false); setSheet('review'); }}>Проверить и сдать</button></div>
         </section>
+        <button className="btn btn-go" type="button" onClick={() => (at < n - 1 ? jump(at + 1) : setSheet('review'))}>{at < n - 1 ? 'Дальше' : 'Проверить'}</button>
       </footer>
       {sheet === 'formulas' && <Sheet title="Формулы" onClose={() => setSheet(null)}><Formulas /></Sheet>}
       {sheet === 'review' && <Review m={m} at={at} drill={run.kind === 'drill'} onPick={(i) => { setSheet(null); jump(i); }} onClose={() => setSheet(null)} />}
