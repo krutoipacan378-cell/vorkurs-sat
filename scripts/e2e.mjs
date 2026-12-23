@@ -18,7 +18,7 @@ async function check(name, w, run) {
   const ctx = await browser.createBrowserContext(), page = await ctx.newPage(), errors = [];
   await page.setViewport({ width: w, height: w < 600 ? 812 : 900, hasTouch: w < 600, isMobile: w < 600 });
   page.on('pageerror', (e) => errors.push(String(e)));
-  page.on('console', (m) => m.type() === 'error' && !m.location().url?.includes('desmos') && errors.push(`${m.text()} ${m.location().url ?? ''}`));
+  page.on('console', (m) => m.type() === 'error' && !/decode downloaded font|OTS parsing/.test(m.text()) && !m.location().url?.includes('desmos') && errors.push(`${m.text()} ${m.location().url ?? ''}`));
   const h = helpers(page);
   const t = Date.now();
   try { await h.open('#/'); await run(h, page); assert.deepEqual(errors, [], 'ошибки в консоли'); console.log(`ok   ${name} ${w}px, ${((Date.now() - t) / 1000).toFixed(1)} с`); }
@@ -200,6 +200,14 @@ jobs.push(check('копия и тёмная тема', 1440, async (h, page) => 
   await input.uploadFile(bad); await page.waitForSelector('[role=alert]'); await h.has('Это не копия');
   await input.uploadFile(good); await page.waitForSelector('dialog[open]'); await h.click('Заменить'); assert.equal((await h.data()).seen.length, 2);
   await h.go('#/нет'); await h.has('Такой страницы нет');
+}));
+// Пока шрифт грузится, текст шире: экран не должен разъезжаться
+for (const w of [320, 360]) jobs.push(check('узкий экран без шрифтов', w, async (h, page) => {
+  await page.setRequestInterception(true);
+  page.on('request', (r) => (/\/(jost|literata)[^/]*\.woff2/.test(r.url()) ? r.respond({ status: 200, contentType: 'font/woff2', body: '' }) : r.continue()));
+  await page.setCacheEnabled(false);
+  for (const x of ['', 'stats', 'bluebook', 'train', 'about']) { await page.goto('about:blank'); await h.open(`#/${x}`); await h.fits(`/${x}`); }
+  await h.go('#/'); await h.click('Только Math'); await h.fits('Math');
 }));
 jobs.push(check('банк кончился', 375, async (h, page) => {
   await page.evaluate(async () => { const d = JSON.parse(localStorage.getItem('vorkurs')) ?? { v: 1, theme: 'light', runs: [], bb: [] }; d.seen = Array.from({ length: 999 }, (_, i) => ['wic', 'tsp', 'ctc', 'cid', 'cet', 'ceq', 'inf', 'bnd', 'fss', 'trn', 'rhs'].map((s) => `${s}-${String(i).padStart(2, '0')}`)).flat(); localStorage.setItem('vorkurs', JSON.stringify(d)); });

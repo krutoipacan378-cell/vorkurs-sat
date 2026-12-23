@@ -681,7 +681,7 @@
   .top-tool { order: 1; margin-left: auto; width: 56px; }
   .brand { min-height: 56px; }
   .nav { order: 2; width: 100%; margin: 0; }
-  .nav-link { flex: 1 1 auto; justify-content: center; padding: 0 8px; min-height: 48px; }
+  .nav-link { flex: 1 1 auto; justify-content: center; padding: 0 4px; min-height: 48px; font-size: clamp(0.875rem, 4.3vw, var(--t-s)); }
 
   /* На телефоне карта работает как одна ссылка */
   .plot { pointer-events: none; }
