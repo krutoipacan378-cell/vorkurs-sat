@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reading and Writing | Vorkurs</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/jost@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/literata@5/index.css">
+<link rel="stylesheet" href="../tokens.css">
+<link rel="stylesheet" href="../components.css">
+<script defer src="mock.js"></script>
+</head>
+<body>
+<div class="test">
+  <header class="test-bar">
+    <h1 class="test-title">Reading and Writing<small>Модуль 1</small></h1>
+    <div class="timer" role="timer"><span class="timer-time num">17:42</span><button class="timer-toggle" type="button" data-timer-toggle>Скрыть</button></div>
+    <div class="tools">
+      <button class="tool" type="button" ><i class="icon icon-exit" aria-hidden="true"></i><span>Выйти</span></button>
+    </div>
+  </header>
+  <main class="test-body is-split">
+    <section class="pane" aria-label="Текст" lang="en"><div class="pane-in">
+      <p class="passage">Biologist Amara Osei and her team tracked 64 tagged bumblebees across two meadows: one that was mown every week and one that was left uncut. Bees in the uncut meadow made noticeably shorter foraging trips, yet they returned with about as much pollen per trip as bees in the mown meadow did. The team also observed that wildflowers in the uncut meadow grew in dense clusters, whereas those in the mown meadow were few and widely scattered. Osei and her team therefore suggested that the difference in trip length likely <span class="blank" role="img" aria-label="blank"></span></p>
+    </div></section>
+    <section class="pane" aria-label="Вопрос"><div class="pane-in">
+      <div class="q-head"><span class="q-number num">14</span><button class="mark" type="button" aria-pressed="true"><i class="icon icon-flag" aria-hidden="true"></i><span>Помечен</span></button></div>
+      <div lang="en">
+        <p class="stem">Which choice most logically completes the text?</p>
+        <ul class="choices">
+          <li class="choice is-selected">
+            <button class="choice-pick" type="button" aria-pressed="true"><span class="choice-letter">A</span><span>reflects how far the bees had to travel to gather a similar amount of pollen.</span></button>
+            <button class="choice-cross" type="button" aria-label="Вычеркнуть вариант A">A</button>
+          </li>
+          <li class="choice">
+            <button class="choice-pick" type="button" aria-pressed="false"><span class="choice-letter">B</span><span>shows that bees in the uncut meadow were less efficient at carrying pollen.</span></button>
+            <button class="choice-cross" type="button" aria-label="Вычеркнуть вариант B">B</button>
+          </li>
+          <li class="choice is-crossed">
+            <button class="choice-pick" type="button" aria-pressed="false"><span class="choice-letter">C</span><span>was caused by a difference in the number of bees tagged in each meadow.</span></button>
+            <button class="choice-cross" type="button" aria-label="Вернуть вариант C">Верни</button>
+          </li>
+          <li class="choice">
+            <button class="choice-pick" type="button" aria-pressed="false"><span class="choice-letter">D</span><span>indicates that frequent mowing increases the amount of pollen each flower produces.</span></button>
+            <button class="choice-cross" type="button" aria-label="Вычеркнуть вариант D">D</button>
+          </li>
+        </ul>
+      </div>
+    </div></section>
+  </main>
+  <footer class="test-foot">
+    <button class="btn btn-back" type="button">Назад</button>
+    <button class="nav-open num" type="button" data-nav-toggle aria-expanded="false" aria-controls="navigator">14 из 27 <i class="icon icon-up" aria-hidden="true"></i></button>
+    <button class="btn btn-go" type="button">Дальше</button>
+    <section class="navigator" id="navigator" aria-label="Вопросы модуля" hidden>
+      <div class="navigator-head"><h2 class="h-item">Reading and Writing, модуль 1</h2><button class="btn btn-icon" type="button" data-nav-toggle aria-label="Закрыть"><i class="icon icon-close" aria-hidden="true"></i></button></div>
+      <div class="legend">
+        <span class="legend-item"><i class="nav-cell is-current"></i>Сейчас</span>
+        <span class="legend-item"><i class="nav-cell is-answered"></i>Есть ответ</span>
+        <span class="legend-item"><i class="nav-cell"></i>Нет ответа</span>
+        <span class="legend-item"><i class="nav-cell is-marked"></i>Помечен</span>
+      </div>
+      <div class="nav-grid">
+        <button type="button" class="nav-cell num is-answered" aria-label="Вопрос 1, есть ответ">1</button>
+        <button type="button" class="nav-cell num is-answered" aria-label="Вопрос 2, есть ответ">2</button>
+        <button type="button" class="nav-cell num is-answered" aria-label="Вопрос 3, есть ответ">3</button>
+        <button type="button" class="nav-cell num is-answered" aria-label="Вопрос 4, есть ответ">4</button>
+        <button type="button" class="nav-cell num is-answered" aria-label="Вопрос 5, есть ответ">5</button>
+        <button type="button" class="nav-cell num is-marked" aria-label="Вопрос 6, нет ответа, помечен">6</button>
+        <button type="button" class="nav-cell num is-answered" aria-label="Вопрос 7, есть ответ">7</button>
+        <button type="button" class="nav-cell num is-answered" aria-label="Вопрос 8, есть ответ">8</button>
+        <button type="button" class="nav-cell num is-answered is-marked" aria-label="Вопрос 9, есть ответ, помечен">9</button>
+        <button type="button" class="nav-cell num is-answered" aria-label="Вопрос 10, есть ответ">10</button>
+        <button type="button" class="nav-cell num" aria-label="Вопрос 11, нет ответа">11</button>
+        <button type="button" class="nav-cell num is-answered" aria-label="Вопрос 12, есть ответ">12</button>
+        <button type="button" class="nav-cell num is-answered" aria-label="Вопрос 13, есть ответ">13</button>
+        <button type="button" class="nav-cell num is-answered is-marked is-current" aria-current="step" aria-label="Вопрос 14, есть ответ, помечен">14</button>
+        <button type="button" class="nav-cell num" aria-label="Вопрос 15, нет ответа">15</button>
+        <button type="button" class="nav-cell num" aria-label="Вопрос 16, нет ответа">16</button>
+        <button type="button" class="nav-cell num" aria-label="Вопрос 17, нет ответа">17</button>
+        <button type="button" class="nav-cell num" aria-label="Вопрос 18, нет ответа">18</button>
+        <button type="button" class="nav-cell num" aria-label="Вопрос 19, нет ответа">19</button>
+        <button type="button" class="nav-cell num" aria-label="Вопрос 20, нет ответа">20</button>
+        <button type="button" class="nav-cell num" aria-label="Вопрос 21, нет ответа">21</button>
+        <button type="button" class="nav-cell num" aria-label="Вопрос 22, нет ответа">22</button>
+        <button type="button" class="nav-cell num" aria-label="Вопрос 23, нет ответа">23</button>
+        <button type="button" class="nav-cell num" aria-label="Вопрос 24, нет ответа">24</button>
+        <button type="button" class="nav-cell num" aria-label="Вопрос 25, нет ответа">25</button>
+        <button type="button" class="nav-cell num" aria-label="Вопрос 26, нет ответа">26</button>
+        <button type="button" class="nav-cell num" aria-label="Вопрос 27, нет ответа">27</button>
+      </div>
+      <div><button class="btn" type="button">Проверить и сдать модуль</button></div>
+    </section>
+  </footer>
+</div>
+</body>
+</html>

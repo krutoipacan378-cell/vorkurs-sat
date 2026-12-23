@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Math, свой ответ | Vorkurs</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/jost@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/literata@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16/dist/katex.min.js"></script>
+<link rel="stylesheet" href="../tokens.css">
+<link rel="stylesheet" href="../components.css">
+<script defer src="mock.js"></script>
+</head>
+<body>
+<div class="test">
+  <header class="test-bar">
+    <h1 class="test-title">Math<small>Модуль 1</small></h1>
+    <div class="timer" role="timer"><span class="timer-time num">18:20</span><button class="timer-toggle" type="button" data-timer-toggle>Скрыть</button></div>
+    <div class="tools">
+      <button class="tool" type="button" data-calc-toggle aria-pressed="false"><i class="icon icon-calc" aria-hidden="true"></i><span>Desmos</span></button>
+      <button class="tool" type="button" data-sheet><i class="icon icon-sheet" aria-hidden="true"></i><span>Формулы</span></button>
+      <button class="tool" type="button" ><i class="icon icon-exit" aria-hidden="true"></i><span>Выйти</span></button>
+    </div>
+  </header>
+  <main class="test-body">
+    <section class="pane" aria-label="Вопрос"><div class="pane-in">
+      <div class="q-head"><span class="q-number num">14</span><button class="mark" type="button" aria-pressed="false"><i class="icon icon-flag" aria-hidden="true"></i><span>Пометить</span></button></div>
+      <p class="stem" lang="en">In the equation <span data-tex="5x^2-kx+20=0"></span>, <span data-tex="k"></span> is a positive constant. If the equation has exactly one real solution, what is the value of <span data-tex="k"></span>?</p>
+      <div class="spr">
+        <label for="spr">Твой ответ</label>
+        <input class="spr-input" id="spr" inputmode="text" maxlength="6" autocomplete="off" value="20" aria-describedby="spr-help">
+        <p class="spr-preview">Так ответ прочитает проверка: <span data-tex="20" data-spr-preview></span></p>
+        <p class="note" id="spr-help">До 5 знаков, с минусом до 6. Дробь пиши через косую черту: 7/3. Смешанные числа переводи в неправильную дробь.</p>
+      </div>
+    </div></section>
+  </main>
+  <footer class="test-foot">
+    <button class="btn btn-back" type="button">Назад</button>
+    <button class="nav-open num" type="button" data-nav-toggle aria-expanded="false" aria-controls="navigator">14 из 22 <i class="icon icon-up" aria-hidden="true"></i></button>
+    <button class="btn btn-go" type="button">Дальше</button>
+    <section class="navigator" id="navigator" aria-label="Вопросы модуля" hidden>
+      <div class="navigator-head"><h2 class="h-item">Math, модуль 1</h2><button class="btn btn-icon" type="button" data-nav-toggle aria-label="Закрыть"><i class="icon icon-close" aria-hidden="true"></i></button></div>
+      <div class="legend">
+        <span class="legend-item"><i class="nav-cell is-current"></i>Сейчас</span>
+        <span class="legend-item"><i class="nav-cell is-answered"></i>Есть ответ</span>
+        <span class="legend-item"><i class="nav-cell"></i>Нет ответа</span>
+        <span class="legend-item"><i class="nav-cell is-marked"></i>Помечен</span>
+      </div>
+      <div class="nav-grid">
+        <button type="button" class="nav-cell num is-answered" aria-label="Вопрос 1, есть ответ">1</button>
+        <button type="button" class="nav-cell num is-answered" aria-label="Вопрос 2, есть ответ">2</button>
+        <button type="button" class="nav-cell num is-answered" aria-label="Вопрос 3, есть ответ">3</button>
+        <button type="button" class="nav-cell num is-answered" aria-label="Вопрос 4, есть ответ">4</button>
+        <button type="button" class="nav-cell num is-answered" aria-label="Вопрос 5, есть ответ">5</button>
+        <button type="button" class="nav-cell num is-answered" aria-label="Вопрос 6, есть ответ">6</button>
+        <button type="button" class="nav-cell num is-answered" aria-label="Вопрос 7, есть ответ">7</button>
+        <button type="button" class="nav-cell num is-marked" aria-label="Вопрос 8, нет ответа, помечен">8</button>
+        <button type="button" class="nav-cell num is-answered" aria-label="Вопрос 9, есть ответ">9</button>
+        <button type="button" class="nav-cell num is-answered" aria-label="Вопрос 10, есть ответ">10</button>
+        <button type="button" class="nav-cell num is-answered" aria-label="Вопрос 11, есть ответ">11</button>
+        <button type="button" class="nav-cell num is-answered is-marked" aria-label="Вопрос 12, есть ответ, помечен">12</button>
+        <button type="button" class="nav-cell num is-answered" aria-label="Вопрос 13, есть ответ">13</button>
+        <button type="button" class="nav-cell num is-current" aria-current="step" aria-label="Вопрос 14, нет ответа">14</button>
+        <button type="button" class="nav-cell num" aria-label="Вопрос 15, нет ответа">15</button>
+        <button type="button" class="nav-cell num" aria-label="Вопрос 16, нет ответа">16</button>
+        <button type="button" class="nav-cell num" aria-label="Вопрос 17, нет ответа">17</button>
+        <button type="button" class="nav-cell num" aria-label="Вопрос 18, нет ответа">18</button>
+        <button type="button" class="nav-cell num" aria-label="Вопрос 19, нет ответа">19</button>
+        <button type="button" class="nav-cell num" aria-label="Вопрос 20, нет ответа">20</button>
+        <button type="button" class="nav-cell num" aria-label="Вопрос 21, нет ответа">21</button>
+        <button type="button" class="nav-cell num" aria-label="Вопрос 22, нет ответа">22</button>
+      </div>
+      <div><button class="btn" type="button">Проверить и сдать модуль</button></div>
+    </section>
+  </footer>
+</div>
+<dialog class="sheet" id="sheet" aria-labelledby="sheet-title">
+  <div class="sheet-head"><h2 class="h-item" id="sheet-title">Формулы</h2><button class="calc-close" type="button" data-sheet aria-label="Закрыть"><i class="icon icon-close" aria-hidden="true"></i></button></div>
+  <div class="sheet-body"><ul class="stack">
+    <li><span data-tex="A=\pi r^2,\quad C=2\pi r"></span></li><li><span data-tex="A=\tfrac12 bh"></span></li><li><span data-tex="c^2=a^2+b^2"></span></li><li><span data-tex="V=\tfrac43\pi r^3"></span></li><li><span data-tex="V=\tfrac13\pi r^2h"></span></li>
+  </ul><p class="note">В окружности 360 градусов, или 2π радиан. Сумма углов треугольника 180 градусов.</p></div>
+</dialog>
+</body>
+</html>

@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.log
+.playwright-mcp/
+.claude/settings.local.json
+# тексты чужих плагинов, в публичный репозиторий не идут
+.claude/agents/
+bank/work/
+shots/
+shots.txt

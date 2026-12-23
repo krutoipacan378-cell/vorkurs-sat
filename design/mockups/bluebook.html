@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bluebook | Vorkurs</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/jost@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/literata@5/index.css">
+<link rel="stylesheet" href="../tokens.css">
+<link rel="stylesheet" href="../components.css">
+<script defer src="mock.js"></script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="home.html"><span class="brand-mark" aria-hidden="true"></span>Vorkurs</a>
+  <nav class="nav" aria-label="Разделы">
+    <a class="nav-link" href="home.html">Главная</a>
+    <a class="nav-link" href="stats.html">Статистика</a>
+    <a class="nav-link" href="stats.html#history">История</a>
+    <a class="nav-link" href="bluebook.html" aria-current="page">Bluebook</a>
+  </nav>
+  <button class="top-tool" type="button" data-theme-toggle aria-label="Сменить тему"><i class="icon icon-theme" aria-hidden="true"></i></button>
+</header>
+<main>
+  <div class="band">
+    <section class="field field-red col-5 stack stack-l">
+      <h1 class="h-page">Отчёт из Bluebook</h1>
+      <ol class="steps">
+        <li class="step"><p>Открой My Practice на сайте College Board и выбери свой тест.</p></li>
+        <li class="step"><p>В Score Details скачай отчёт в PDF или скопируй страницу целиком.</p></li>
+        <li class="step"><p>Отдай его сюда. Файл разбирается в браузере и никуда не отправляется.</p></li>
+      </ol>
+    </section>
+    <section class="field field-paper col-7 stack">
+      <label class="drop"><input class="sr-only" type="file" accept="application/pdf"><i class="icon icon-file" aria-hidden="true"></i><span class="h-part">Перетащи PDF сюда</span><span class="note">или нажми, чтобы выбрать файл</span></label>
+      <label for="paste">Или вставь скопированный текст</label>
+      <textarea class="paste" id="paste" placeholder="Reading and Writing, Module 1, Question 1…"></textarea>
+      <div class="actions"><button class="btn btn-go" type="button">Разобрать текст</button></div>
+    </section>
+  </div>
+  <div class="band">
+    <section class="field field-paper col-8 stack stack-l" aria-labelledby="parsed">
+      <div class="stack"><h2 class="h-block" id="parsed">Practice 5, 14 декабря</h2><p>Нашёл 98 вопросов, из них 27 ошибок. У одного вопроса не понял тему, проверь его.</p></div>
+      <div class="table-wrap"><table class="table table-stack">
+        <thead><tr><th>№</th><th>Где</th><th>Тема</th><th>Ответ</th></tr></thead>
+        <tbody>
+          <tr class="is-unsure"><td class="num"><b>31</b></td><td>Math, модуль 1<br><span class="error">Тема не распознана</span></td><td class="cell-skill"><select class="select" aria-label="Тема"><option>Линейные уравнения</option><option>Прямые на плоскости</option><option>Линейные функции</option><option>Системы уравнений</option><option>Линейные неравенства</option><option>Равносильные выражения</option><option>Нелинейные уравнения</option><option>Нелинейные функции</option><option>Отношения и единицы</option><option>Проценты</option><option>Среднее, медиана, разброс</option><option>Диаграммы рассеяния</option><option>Вероятность</option><option>Выборки и погрешность</option><option>Опросы и эксперименты</option><option>Площадь и объём</option><option>Углы и треугольники</option><option>Прямоугольные треугольники</option><option>Окружности</option><option selected>Выбери тему</option></select></td><td><span class="switch" role="group" aria-label="Ответ"><button class="is-right" type="button" aria-pressed="false" aria-label="Верно"><i class="icon icon-check" aria-hidden="true"></i></button><button class="is-wrong" type="button" aria-pressed="true" aria-label="Ошибка"><i class="icon icon-close" aria-hidden="true"></i></button></span></td></tr>
+          <tr><td class="num"><b>7</b></td><td>R&amp;W, модуль 1</td><td class="cell-skill"><select class="select" aria-label="Тема"><option>Слова в контексте</option><option>Структура и цель текста</option><option>Связь двух текстов</option><option>Главная мысль и детали</option><option selected>Доказательства в тексте</option><option>Доказательства в данных</option><option>Выводы</option><option>Границы предложений</option><option>Форма и согласование</option><option>Связки</option><option>Сборка из заметок</option></select></td><td><span class="switch" role="group" aria-label="Ответ"><button class="is-right" type="button" aria-pressed="false" aria-label="Верно"><i class="icon icon-check" aria-hidden="true"></i></button><button class="is-wrong" type="button" aria-pressed="true" aria-label="Ошибка"><i class="icon icon-close" aria-hidden="true"></i></button></span></td></tr>
+          <tr><td class="num"><b>16</b></td><td>R&amp;W, модуль 1</td><td class="cell-skill"><select class="select" aria-label="Тема"><option>Слова в контексте</option><option>Структура и цель текста</option><option>Связь двух текстов</option><option>Главная мысль и детали</option><option>Доказательства в тексте</option><option>Доказательства в данных</option><option>Выводы</option><option selected>Границы предложений</option><option>Форма и согласование</option><option>Связки</option><option>Сборка из заметок</option></select></td><td><span class="switch" role="group" aria-label="Ответ"><button class="is-right" type="button" aria-pressed="false" aria-label="Верно"><i class="icon icon-check" aria-hidden="true"></i></button><button class="is-wrong" type="button" aria-pressed="true" aria-label="Ошибка"><i class="icon icon-close" aria-hidden="true"></i></button></span></td></tr>
+          <tr><td class="num"><b>18</b></td><td>R&amp;W, модуль 1</td><td class="cell-skill"><select class="select" aria-label="Тема"><option>Слова в контексте</option><option>Структура и цель текста</option><option>Связь двух текстов</option><option>Главная мысль и детали</option><option>Доказательства в тексте</option><option>Доказательства в данных</option><option>Выводы</option><option selected>Границы предложений</option><option>Форма и согласование</option><option>Связки</option><option>Сборка из заметок</option></select></td><td><span class="switch" role="group" aria-label="Ответ"><button class="is-right" type="button" aria-pressed="true" aria-label="Верно"><i class="icon icon-check" aria-hidden="true"></i></button><button class="is-wrong" type="button" aria-pressed="false" aria-label="Ошибка"><i class="icon icon-close" aria-hidden="true"></i></button></span></td></tr>
+          <tr><td class="num"><b>12</b></td><td>Math, модуль 2</td><td class="cell-skill"><select class="select" aria-label="Тема"><option>Линейные уравнения</option><option>Прямые на плоскости</option><option>Линейные функции</option><option>Системы уравнений</option><option>Линейные неравенства</option><option>Равносильные выражения</option><option selected>Нелинейные уравнения</option><option>Нелинейные функции</option><option>Отношения и единицы</option><option>Проценты</option><option>Среднее, медиана, разброс</option><option>Диаграммы рассеяния</option><option>Вероятность</option><option>Выборки и погрешность</option><option>Опросы и эксперименты</option><option>Площадь и объём</option><option>Углы и треугольники</option><option>Прямоугольные треугольники</option><option>Окружности</option></select></td><td><span class="switch" role="group" aria-label="Ответ"><button class="is-right" type="button" aria-pressed="false" aria-label="Верно"><i class="icon icon-check" aria-hidden="true"></i></button><button class="is-wrong" type="button" aria-pressed="true" aria-label="Ошибка"><i class="icon icon-close" aria-hidden="true"></i></button></span></td></tr>
+        </tbody>
+      </table></div>
+      <div class="actions"><button class="btn btn-go" type="button">Сохранить 98 ответов</button><button class="btn" type="button">Показать все вопросы</button></div>
+    </section>
+    <section class="field field-ink col-4 stack stack-l">
+      <h2 class="h-block">Станет слабыми темами</h2>
+      <ul class="weak">
+      <li class="weak-row"><i class="shape shape-sec" style="--fill:0.44" aria-hidden="true"></i><span><b>Границы предложений</b><small>Boundaries</small></span><span class="weak-pct num">44%</span></li>
+      <li class="weak-row"><i class="shape shape-adv" style="--fill:0.38" aria-hidden="true"></i><span><b>Нелинейные уравнения</b><small>Nonlinear equations and systems</small></span><span class="weak-pct num">38%</span></li>
+      <li class="weak-row"><i class="shape shape-geo" style="--fill:0.4" aria-hidden="true"></i><span><b>Углы и треугольники</b><small>Lines, angles, and triangles</small></span><span class="weak-pct num">40%</span></li>
+      </ul>
+      <p class="note">Проценты по отчёту вместе с моками Vorkurs.</p>
+      <div class="actions"><button class="btn btn-go" type="button">Тренировать</button></div>
+    </section>
+  </div>
+</main>
+</body>
+</html>

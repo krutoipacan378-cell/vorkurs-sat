@@ -1,0 +1,105 @@
+/* Vorkurs: токены. Светлая тема по умолчанию, тёмная: :root[data-theme="dark"]. */
+:root {
+  color-scheme: light;
+
+  /* Пигменты: ими закрашены фигуры, графики, состояния */
+  --blue: #1a3fe0;
+  --red: #db2b17;
+  --yellow: #ffc512;
+  --on-blue: #ffffff;
+  --on-red: #ffffff;
+  --on-yellow: #000000;
+
+  /* Основа */
+  --ground: #ffffff;
+  --plaster: #e9ecf0;
+  --ink: #000000;
+  --ink-2: #4b4f58;
+  --on-ink: #ffffff;
+  --line-soft: #c5cad3;
+  --focus: #1a3fe0;
+  --good: #1a3fe0;      /* верно */
+  --bad: #c92512;       /* неверно, годится для текста */
+  --wash-good: #e6ecff;
+  --wash-bad: #ffe5e1;
+
+  /* Поля: большие плоскости цвета */
+  --field-pink: #ffc2cc;   /* всегда Reading and Writing */
+  --field-sky: #c6d8ff;    /* всегда Math */
+  --field-yellow: #ffc512;
+  --field-blue: #1a3fe0;
+  --field-red: #db2b17;
+  --field-ink: #000000;
+
+  /* Шрифты */
+  --font-ui: "Jost Variable", "Jost", "Futura PT", "Century Gothic", sans-serif;
+  --font-read: "Literata Variable", "Literata", Georgia, serif;
+
+  /* Кегли */
+  --t-xs: 0.9375rem;   /* 15 */
+  --t-s: 1.0625rem;    /* 17, основной текст интерфейса */
+  --t-m: 1.25rem;      /* 20 */
+  --t-l: clamp(1.5rem, 1.32rem + 0.75vw, 2rem);
+  --t-xl: clamp(2rem, 1.5rem + 2vw, 3.25rem);
+  --t-2xl: clamp(2.75rem, 1.6rem + 4.8vw, 6rem);
+  --t-range: clamp(4rem, 13.2vw, 12rem);
+  --t-read: 1.125rem;  /* 18, текст задания */
+
+  /* Отступы */
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 12px;
+  --s4: 16px;
+  --s5: 24px;
+  --s6: 32px;
+  --s7: 48px;
+  --s8: 72px;
+  --pad: clamp(20px, 2.8vw, 40px);
+  --tap: 44px;
+  --stroke: 2px;
+
+  /* Движение */
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-build: cubic-bezier(0.65, 0, 0.15, 1);
+  --fast: 140ms;
+  --mid: 280ms;
+  --build: 900ms;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --blue: #6b92ff;
+  --red: #ff604a;
+  --yellow: #ffcb33;
+  --on-blue: #000000;
+  --on-red: #000000;
+  --on-yellow: #000000;
+
+  --ground: #101a38;
+  --plaster: #1b274b;
+  --ink: #f5f7ff;
+  --ink-2: #b7c1de;
+  --on-ink: #101a38;
+  --line-soft: #414f7c;
+  --focus: #ffcb33;
+  --good: #8fadff;
+  --bad: #ff8573;
+  --wash-good: #22356f;
+  --wash-bad: #4a2338;
+
+  --field-pink: #4b2850;
+  --field-sky: #22397a;
+  --field-yellow: #ffcb33;
+  --field-blue: #2747d8;
+  --field-red: #b92615;
+  --field-ink: #050a1a;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --fast: 0.01ms;
+    --mid: 0.01ms;
+    --build: 0.01ms;
+  }
+}
