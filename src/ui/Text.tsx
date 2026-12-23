@@ -14,13 +14,20 @@ export function Tex({ children: src, block = false }: { children: string; block?
 }
 
 const MATH = /(\$\$[\s\S]+?\$\$|\$(?:\\.|[^$\\])+\$|\\\$|<u>[\s\S]*?<\/u>|_{4,})/, PLAIN = /(<u>[\s\S]*?<\/u>|_{4,})/;
+const isTex = (p: string) => p.length > 1 && p.startsWith('$') && !p.startsWith('$$');
+const tail = (p: string) => p.match(/^(?:-[a-z]+)?[.,;:?!)]*/i)![0];
 /** Строка с формулами, подчёркиванием и пропуском. В текстах R&W знак доллара — просто доллар. */
 export function Inline({ children, math = false }: { children: string; math?: boolean }): ReactNode {
-  return children.split(math ? MATH : PLAIN).map((p, i) => {
-    if (i % 2 === 0) return p;
+  const parts = children.split(math ? MATH : PLAIN);
+  return parts.map((p, i) => {
+    // «$xy$-plane» и знак после формулы держим вместе с ней.
+    if (i % 2 === 0) return i > 0 && isTex(parts[i - 1]!) ? p.slice(tail(p).length) : p;
     if (p === '\\$') return '$';
     if (p.startsWith('$$')) return <Tex key={i} block>{p.slice(2, -2)}</Tex>;
-    if (p.startsWith('$')) return <Tex key={i}>{p.slice(1, -1)}</Tex>;
+    if (p.startsWith('$')) {
+      const t = tail(parts[i + 1] ?? '');
+      return t ? <span key={i} className="keep"><Tex>{p.slice(1, -1)}</Tex>{t}</span> : <Tex key={i}>{p.slice(1, -1)}</Tex>;
+    }
     if (p.startsWith('<u>')) return <u key={i}><Inline math={math}>{p.slice(3, -4)}</Inline></u>;
     return <span key={i} className="blank" role="img" aria-label="blank" />;
   });

@@ -16,6 +16,7 @@ import { Inline, Passage, Tex } from './Text.tsx';
 
 const DESMOS = 'https://www.desmos.com/testing/collegeboard/graphing';
 const LOW = 300;
+const NOTES = 'While researching a topic, a student has taken the following notes:';
 
 const patch = (run: TestRun, f: (m: ModuleRun) => ModuleRun): TestRun => ({ ...run, modules: run.modules.map((m, i) => (i === run.current ? f(m) : m)) });
 const mutate = (f: (m: ModuleRun) => ModuleRun, save = true) => { const r = get().active; if (r) setActive(patch(r, f), save); };
@@ -176,7 +177,7 @@ export function Source({ q }: { q: Question }) {
   return (
     <>
       {q.figure && <Figure fig={q.figure} math={q.section === 'math'} />}
-      {q.passage2 ? <><h3 className="passage-name">Text 1</h3><Passage>{q.passage!}</Passage><h3 className="passage-name passage-name-2">Text 2</h3><Passage>{q.passage2}</Passage></> : q.passage && <Passage>{q.passage}</Passage>}
+      {q.passage2 ? <><h3 className="passage-name">Text 1</h3><Passage>{q.passage!}</Passage><h3 className="passage-name passage-name-2">Text 2</h3><Passage>{q.passage2}</Passage></> : q.passage && <Passage>{q.skill === 'rhs' && q.passage.startsWith('•') ? `${NOTES}\n${q.passage}` : q.passage}</Passage>}
     </>
   );
 }

@@ -26,7 +26,8 @@ export function Figure({ fig, math }: { fig: Fig; math: boolean }) {
   if (fig.type === 'plot') return <Plot fig={fig} />;
   return (
     <figure className="fig fig-geo" style={{ maxWidth: fig.w * 1.35 }}>
-      <svg viewBox={`0 0 ${fig.w} ${fig.h}`} role="img" aria-label="Figure">
+      <div className="fig-box">
+      <svg className="draw" viewBox={`0 0 ${fig.w} ${fig.h}`} role="img" aria-label="Figure">
         {fig.polys?.map((p, i) => <polygon key={i} points={p.map((q) => q.join()).join(' ')} />)}
         {fig.circles?.map(([x, y, r], i) => <circle key={i} cx={x} cy={y} r={r} />)}
         {fig.segs?.map(([a, b, c, d], i) => <line key={i} x1={a} y1={b} x2={c} y2={d} />)}
@@ -37,6 +38,7 @@ export function Figure({ fig, math }: { fig: Fig; math: boolean }) {
         {fig.dots?.map(([x, y], i) => <circle key={i} className="dot" cx={x} cy={y} r={3} />)}
       </svg>
       {fig.labels?.map(([x, y, t], i) => <span key={i} className="fig-label" style={{ left: `${(x / fig.w) * 100}%`, top: `${(y / fig.h) * 100}%` }}><Inline math>{t}</Inline></span>)}
+      </div>
       <figcaption className="fig-note">Note: Figure not drawn to scale.</figcaption>
     </figure>
   );
@@ -50,19 +52,20 @@ const wrap = (s: string, w: number) => s.split(' ').reduce<string[]>((ls, x) => 
 
 function Bar({ fig }: { fig: Extract<Fig, { type: 'bar' }> }) {
   const all = fig.series.flatMap((s) => s.values), step = nice(Math.max(...all)), top = Math.ceil((Math.max(...all) + step * 0.02) / step) * step;
-  const W = 520, L = 58, R = 8, B = 58, H = 300, cw = (W - L - R) / fig.labels.length, y = (v: number) => 14 + (H - B - 14) * (1 - v / top);
+  const W = 420, L = 54, R = 4, cw = (W - L - R) / fig.labels.length, names = fig.labels.map((l) => wrap(l, Math.max(8, Math.floor(cw / 8))));
+  const B = 14 + 17 * Math.max(...names.map((n) => n.length)), H = 236 + B, y = (v: number) => 14 + (H - B - 14) * (1 - v / top);
   const bw = Math.min(54, (cw * 0.72) / fig.series.length);
   return (
-    <figure className="fig">
+    <figure className="fig" style={{ maxWidth: 540 }}>
       {fig.title && <figcaption>{fig.title}</figcaption>}
       {fig.series.length > 1 && <ul className="fig-key">{fig.series.map((s, i) => <li key={i}><i className={`bar-${i}`} />{s.name}</li>)}</ul>}
-      <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={`${fig.title ?? 'Bar graph'}. ${fig.labels.map((l, i) => `${l}: ${fig.series.map((s) => `${s.name ? `${s.name} ` : ''}${s.values[i]}`).join(', ')}`).join('; ')}`}>
+      <svg className="draw" viewBox={`0 0 ${W} ${H}`} role="img" aria-label={`${fig.title ?? 'Bar graph'}. ${fig.labels.map((l, i) => `${l}: ${fig.series.map((s) => `${s.name ? `${s.name} ` : ''}${s.values[i]}`).join(', ')}`).join('; ')}`}>
         {ticks(0, top, step).map((t) => <g key={t}><line className={t ? 'grid' : 'axis'} x1={L} x2={W - R} y1={y(t)} y2={y(t)} /><text x={L - 8} y={y(t) + 5} textAnchor="end">{num(t)}</text></g>)}
         {fig.yLabel && <text className="axis-name" transform={`translate(14 ${(H - B + 14) / 2}) rotate(-90)`} textAnchor="middle">{fig.yLabel}</text>}
         {fig.labels.map((l, i) => (
           <g key={l}>
             {fig.series.map((s, k) => { const v = s.values[i] ?? 0; return <rect key={k} className={`bar-${k}`} x={L + cw * (i + 0.5) + bw * (k - fig.series.length / 2) + 1} width={bw - 2} y={y(v)} height={y(0) - y(v)} />; })}
-            {wrap(l, Math.max(8, Math.floor(cw / 8))).map((t, j) => <text key={j} x={L + cw * (i + 0.5)} y={y(0) + 20 + j * 17} textAnchor="middle">{t}</text>)}
+            {names[i]!.map((t, j) => <text key={j} x={L + cw * (i + 0.5)} y={y(0) + 20 + j * 17} textAnchor="middle">{t}</text>)}
           </g>
         ))}
       </svg>
@@ -78,7 +81,8 @@ function Plot({ fig }: { fig: Extract<Fig, { type: 'plot' }> }) {
   return (
     <figure className="fig" style={{ maxWidth: 460 }}>
       {fig.title && <figcaption>{fig.title}</figcaption>}
-      <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label="Graph">
+      <div className="fig-box">
+      <svg className="draw" viewBox={`0 0 ${W} ${H}`} role="img" aria-label="Graph">
         <clipPath id="plot-area"><rect x={L} y={T} width={W - L - R} height={H - T - B} /></clipPath>
         {ticks(x0, x1, sx).map((t) => <g key={`x${t}`}><line className="grid" x1={X(t)} x2={X(t)} y1={T} y2={H - B} />{(t !== 0 || ay !== 0 || y0 === 0) && <text x={X(t)} y={Y(ay) + 19} textAnchor="middle">{num(t)}</text>}</g>)}
         {ticks(y0, y1, sy).map((t) => <g key={`y${t}`}><line className="grid" x1={L} x2={W - R} y1={Y(t)} y2={Y(t)} />{t !== ay && <text x={X(ax) - 8} y={Y(t) + 5} textAnchor="end">{num(t)}</text>}</g>)}
@@ -88,6 +92,7 @@ function Plot({ fig }: { fig: Extract<Fig, { type: 'plot' }> }) {
       </svg>
       {fig.xLabel && <span className="fig-label" style={{ left: `${((W - 8) / W) * 100}%`, top: `${(Y(ay) / H) * 100}%` }}><Inline math>{fig.xLabel}</Inline></span>}
       {fig.yLabel && <span className="fig-label" style={{ left: `${(X(ax) / W) * 100}%`, top: `${(9 / H) * 100}%` }}><Inline math>{fig.yLabel}</Inline></span>}
+      </div>
     </figure>
   );
 }
