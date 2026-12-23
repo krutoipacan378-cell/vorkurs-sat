@@ -145,7 +145,9 @@ export function startDrill(skills: string[], n: number, bank: Question[], seen: 
     }
   }
   if (!qs.length) throw new NotEnough();
+  // Сначала все тексты, потом вся математика: иначе экран скачет между двумя видами.
+  qs.sort((a, b) => (a.section === b.section ? 0 : a.section === 'rw' ? -1 : 1));
   const sec = qs.reduce((s, q) => s + (q.section === 'rw' ? 71 : 95), 0);
-  const section = skillById[skills[0]!]!.section;
+  const section = qs[0]!.section;
   return { id: `d${now.toString(36)}`, kind: 'drill', startedAt: now, modules: [newModule(section, 1, 'mixed', qs, sec)], current: 0, stage: 'module', skills };
 }

@@ -1,0 +1,62 @@
+import { useState } from 'react';
+import { DOMAINS, skillById } from '../engine/skills.ts';
+import { bank } from '../lib/bank.ts';
+import { nQuestions, pct } from '../lib/format.ts';
+import { skillStats, weakSkills } from '../lib/stats.ts';
+import type { State } from '../lib/store.ts';
+import { Shape, Sheet } from './parts.tsx';
+import { drill } from './start.ts';
+
+export function Train({ s, preset }: { s: State; preset: string[] }) {
+  const stats = skillStats(s), byId = Object.fromEntries(stats.map((x) => [x.id, x]));
+  const [picked, setPicked] = useState(() => { const ok = preset.filter((p) => skillById[p]); return ok.length ? ok : weakSkills(stats).map((x) => x.id); });
+  const [n, setN] = useState(10), [ask, setAsk] = useState(false);
+  const seen = new Set(s.seen), fresh = (id: string) => bank.filter((q) => q.skill === id && !seen.has(q.id)).length;
+  const hasMath = picked.some((p) => skillById[p]!.section === 'math'), rwLeft = picked.filter((p) => skillById[p]!.section === 'rw').reduce((a, p) => a + fresh(p), 0);
+  const real = hasMath ? n : Math.min(n, rwLeft);
+  const toggle = (id: string) => setPicked((p) => (p.includes(id) ? p.filter((x) => x !== id) : [...p, id]));
+  return (
+    <>
+      <section className="field field-ink train-top">
+        <div className="stack">
+          <h1 className="h-page">Тренировка</h1>
+          <p className="text">Вопросы только по выбранным темам. После них сразу разбор.</p>
+        </div>
+        <div className="stack">
+          <div className="filter" role="group" aria-label="Сколько вопросов">{[5, 10, 20, 30].map((k) => <button key={k} type="button" className="filter-btn num" aria-pressed={n === k} onClick={() => setN(k)}>{k}</button>)}</div>
+          <div className="actions"><button className="btn btn-go btn-lg" type="button" disabled={!real} onClick={() => (s.active ? setAsk(true) : drill(picked, n))}>{real ? `Начать, ${nQuestions(real)}` : picked.length ? 'Новых вопросов нет' : 'Выбери тему'}</button></div>
+          {real > 0 && real < n && <p className="note">По этим темам осталось только {nQuestions(real)}, которых ты ещё не видел.</p>}
+        </div>
+      </section>
+      <div className="skills">
+        {(['rw', 'math'] as const).map((sec) => (
+          <div key={sec} className={`field field-${sec === 'rw' ? 'pink' : 'sky'}`}>
+            <h2 className="h-block skills-name">{sec === 'rw' ? 'Reading and Writing' : 'Math'}</h2>
+            {DOMAINS.filter((d) => d.section === sec).map((d) => (
+              <section key={d.id} className="skill-group">
+                <div className="skill-group-head"><Shape domain={d.id} /><h3 className="h-item">{d.ru}</h3></div>
+                <div className="picks">
+                  {d.skills.map((k) => {
+                    const st = byId[k.id]!, left = sec === 'rw' ? fresh(k.id) : null;
+                    return (
+                      <button key={k.id} type="button" className="pick" aria-pressed={picked.includes(k.id)} disabled={left === 0} onClick={() => toggle(k.id)}>
+                        <span>{k.ru}<small lang="en">{k.en}</small></span>
+                        <span className="pick-side num">{st.all.n ? pct(st.share) : ''}{left !== null && <small>{left ? `новых ${left}` : 'всё решено'}</small>}</span>
+                      </button>
+                    );
+                  })}
+                </div>
+              </section>
+            ))}
+          </div>
+        ))}
+      </div>
+      {ask && (
+        <Sheet title="Один тест уже начат" onClose={() => setAsk(false)}>
+          <p>Если начать тренировку, ответы в незаконченном тесте пропадут.</p>
+          <div className="actions"><a className="btn btn-go" href="#/test">Продолжить начатый</a><button className="btn" type="button" onClick={() => drill(picked, n)}>Начать тренировку</button></div>
+        </Sheet>
+      )}
+    </>
+  );
+}

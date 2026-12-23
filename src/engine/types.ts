@@ -80,6 +80,8 @@ export interface ModuleRun {
   left: number;
   limit: number;
   done: boolean;
+  /** На каком вопросе остановились. */
+  at?: number;
 }
 
 export interface Range {

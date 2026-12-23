@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ru" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Vorkurs</title>
+    <meta name="description" content="Пробные Digital SAT с адаптивными модулями, разбором ошибок и тренировкой слабых тем. Бесплатно, прямо в браузере." />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <script>
+      // Тема до первой отрисовки, чтобы экран не мигал.
+      try { if (JSON.parse(localStorage.getItem('vorkurs') || '{}').theme === 'dark') document.documentElement.dataset.theme = 'dark'; } catch {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>Vorkurs работает в браузере и требует JavaScript.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

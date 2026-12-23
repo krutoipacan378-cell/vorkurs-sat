@@ -1,0 +1,9 @@
+[
+  {"id": "wic-24", "hash": "ca0ba26cc09e", "answer": "B", "also": [], "note": ""},
+  {"id": "inf-03", "hash": "de819de3b653", "answer": "A", "also": [], "note": "Factual problem: the famous comet of 1066 is Halley's Comet, which returns about every 76 years, so 'appeared in the sky only once, in the year 1066' reads as false. Use a different or unspecified year, or a non-periodic event such as the supernova of 1054."},
+  {"id": "cet-13", "hash": "fcf77540084e", "answer": "A", "also": [], "note": ""},
+  {"id": "fss-04", "hash": "2c43b4fb6dbc", "answer": "B", "also": ["C"], "note": "'the two stork's nests' is grammatical as a descriptive genitive (like 'two bird's nests'), with 'two' counting the nests. Context favors the plural possessive but does not rule C out. Moving the numeral, 'the ______ two nests', would remove the ambiguity."},
+  {"id": "trn-19", "hash": "3fa80efc5be1", "answer": "C", "also": [], "note": ""},
+  {"id": "tsp-03", "hash": "f0bda7296206", "answer": "C", "also": [], "note": ""},
+  {"id": "cid-04", "hash": "aa00e5b8ed76", "answer": "A", "also": [], "note": ""}
+]
