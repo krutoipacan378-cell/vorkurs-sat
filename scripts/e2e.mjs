@@ -111,6 +111,9 @@ for (const w of [1440, 768, 375]) {
     run = await h.active(); assert.equal(run.modules[1].route, 'hard');
     await h.module((i) => i % 3 !== 0);
     await h.has('Перерыв'); await h.shot(`break-${W(w)}`, false); await h.fits('перерыв');
+    // «10:00» шире, чем «9:59», и видно её всего секунду
+    await page.$eval('.break-clock', (e) => { e.textContent = '10:00'; }); await h.fits('перерыв, 10:00');
+    assert.ok(await page.$eval('.break-clock', (e) => e.scrollWidth <= e.clientWidth + 1), 'часы перерыва шире экрана');
     assert.ok((await h.active()).breakLeft > 590);
     await h.click('Начать Math');
     run = await h.active(); assert.equal(run.modules[2].questions.length, 22); assert.ok(run.modules[2].left > 2095);
