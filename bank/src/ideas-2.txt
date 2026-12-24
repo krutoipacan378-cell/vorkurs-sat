@@ -1,0 +1,354 @@
+=== ctc-08 | 1
+P1: School should start later in the morning. Teenagers' bodies naturally fall asleep and wake up later than those of adults, so an early first class forces students to learn while they are half asleep.
+P2: When our district moved the first bell from 7:30 to 8:30, students did report sleeping more. But buses now run into evening traffic, sports practices end after dark, and many students who work after school have lost hours of pay.
+Q: Based on the texts, how would the author of Text 2 most likely respond to the argument in Text 1?
++ By pointing out that a later start can have costs as well as benefits || Спать стали больше, но появились пробки, поздние тренировки и потерянный заработок.
+- By denying that a later start allows students to sleep more || Автор 2 прямо пишет, что сна прибавилось.
+- By claiming that teenagers and adults need the same amount of sleep || О потребности во сне автор 2 не говорит.
+- By suggesting that students should give up sports and jobs || Он сожалеет, что им это мешает.
+
+=== ctc-09 | 1
+P1: Zoos teach people to care about wild animals. A child who has stood in front of a living elephant will remember it longer than any picture in a book.
+P2: Researchers interviewed zoo visitors as they left and again a year later. Most remembered enjoying the day, but few could name one new fact about an animal, and their donations to wildlife groups had not changed.
+Q: Based on the texts, the findings in Text 2 most directly challenge which claim in Text 1?
++ That zoo visits lead people to care more about wild animals || Знаний и пожертвований не прибавилось, значит забота о животных не выросла.
+- That children enjoy seeing living animals more than they enjoy looking at books || Большинство помнит удовольствие, это не опровергнуто.
+- That books contain pictures of elephants || Об этом исследование не говорит.
+- That zoos keep elephants || Какие животные в зоопарке, не проверяли.
+
+=== ctc-10 | 1
+P1: Handwritten letters are more personal than e-mail. A letter carries the writer's own hand, and it takes time, which tells the reader that he or she matters.
+P2: My grandmother types because her hands shake. Her messages arrive every morning, full of misspelled jokes and news of the garden, and I have never felt that they were anything but personal.
+Q: Based on the texts, how would the author of Text 2 most likely respond to the claim in Text 1 that letters are "more personal than e-mail"?
++ By arguing that a typed message can be just as personal as a handwritten one || Печатные письма бабушки для автора очень личные.
+- By arguing that handwritten letters take less time than e-mail || О времени автор 2 не спорит.
+- By agreeing that typed messages show little care for the reader || Он чувствует заботу в каждом сообщении.
+- By suggesting that older people should be encouraged to write their letters by hand || У бабушки дрожат руки, такого совета нет.
+
+=== ctc-11 | 1
+P1: Biologists long believed that adult birds could not grow new brain cells. A bird, they assumed, had to live its whole life with the cells it had when it left the nest.
+P2: In the 1980s, researchers studying canaries found new cells in a part of the brain used for singing. The cells appeared each year, around the time when the males learned new songs.
+Q: Based on the texts, how would the researchers in Text 2 most likely describe the belief presented in Text 1?
++ As mistaken, since new cells can form in the brains of adult birds || У взрослых канареек каждый год появлялись новые клетки.
+- As correct, since canaries learn all their songs in the nest || Самцы учили новые песни каждый год.
+- As correct for most birds but impossible to test in canaries || Именно на канарейках и проверили.
+- As mistaken, since young birds have no brain cells used for singing || О птенцах исследование не говорит.
+
+=== ctc-12 | 2
+P1: Tourism is often blamed for spoiling traditional crafts. Once weavers begin to sell to visitors, critics say, they abandon difficult patterns for quick, simple ones, and the old skills die.
+P2: In the mountain town of Quilca, weaving had nearly ended by 1970, when young people left to find work. The arrival of visitors willing to pay for complex cloth brought several of them home, and patterns that only two women remembered are now taught to dozens.
+Q: Based on the texts, how would the author of Text 2 most likely respond to the critics in Text 1?
++ By offering a case in which tourism helped preserve a craft rather than weaken it || В Килке ткачество почти исчезло, а покупатели-туристы его вернули.
+- By conceding that visitors prefer simple patterns but praising their generosity || Там платили именно за сложную ткань.
+- By arguing that the decline of traditional crafts is caused by a lack of teachers || Причиной был отъезд молодёжи на заработки.
+- By questioning whether the patterns woven in Quilca are truly traditional || Узоры помнили две женщины, их подлинность под сомнение не ставится.
+
+=== ctc-13 | 2
+P1: Multitasking is a myth. The brain does not do two things at once; it switches between them, and each switch costs time. People who believe that they work well while answering messages are simply wrong.
+P2: Psychologists asked volunteers to solve problems while answering messages. As expected, nearly all slowed down. About one in forty, however, performed as well as when they worked without interruption, and did so again when retested a month later.
+Q: Based on the texts, the researchers in Text 2 would most likely say that the argument in Text 1
++ holds for most people but overlooks a small number of exceptions. || Почти все замедлились, но один из сорока справлялся без потерь.
+- is based on experiments that cannot be repeated. || Повторная проверка дала тот же результат.
+- underestimates how much time most people lose when they switch tasks. || О величине потерь спора нет.
+- applies to solving problems but not to answering messages. || Опыт не разделял эти занятия.
+
+=== ctc-14 | 2
+P1: The painter's late canvases, with their blurred edges and muddy reds, are usually explained by his failing eyes. Doctors have even matched particular paintings to stages of cataract.
+P2: While he was making the blurred canvases, the painter was also drawing in pencil for his grandchildren: tiny, exact beetles, each leg in place. Whatever he had lost, it was not the ability to see an edge.
+Q: Based on the texts, the author of Text 2 mentions the beetles mainly to suggest that the painter
++ may have blurred his late canvases by choice. || Он видел и рисовал мелкие детали, значит размытость — решение, а не болезнь.
+- cared more about his grandchildren than about his career. || Рисунки для внуков нужны как улика о зрении.
+- made his best work in pencil rather than in paint. || Качество работ не сравнивается.
+- had recovered from cataracts before he painted the late canvases. || О выздоровлении не сказано, рисунки сделаны в то же время.
+
+=== ctc-15 | 2
+P1: Planting trees is the simplest answer to rising temperatures. Trees draw carbon dioxide out of the air and store it for decades; a billion more of them would do more good than any machine yet invented.
+P2: Where trees are planted matters as much as how many. In snowy regions, dark forests can cover bright ground that would have reflected sunlight, and the added warmth may cancel much of the benefit of the carbon they store.
+Q: Based on the texts, how would the author of Text 2 most likely view the proposal in Text 1?
++ As incomplete, because it ignores the effect of location || Важно и где сажать: в снежных краях лес может даже греть.
+- As unnecessary, because machines store carbon more effectively || О машинах автор 2 не говорит.
+- As mistaken, because trees do not store carbon for long || Хранение углерода он признаёт.
+- As practical only if the trees are planted in snowy regions || Именно там выгода меньше всего.
+
+=== ctc-16 | 2
+P1: Critic Alma Reyes holds that a translated poem is a new poem. Sound, rhythm, and wordplay cannot be carried across; what readers admire in a fine translation is the translator's own art.
+P2: Poet and translator Jun Ito compares his work to playing another composer's score. "The hands are mine," he says, "and so are the mistakes. But no one leaves the hall thinking I wrote the sonata."
+Q: Based on the texts, Reyes and Ito would most likely disagree about whether
++ a translated poem should be regarded chiefly as the translator's creation. || Для Рейес перевод — новое стихотворение, для Ито соната остаётся чужой.
+- translation requires artistic skill. || Оба считают, что требует.
+- translators ever make mistakes. || Рейес об ошибках не говорит.
+- poems are more difficult to translate than other kinds of writing. || Другие жанры не упоминаются.
+
+=== ctc-17 | 2
+P1: Archaeologists found hundreds of small stone balls at sites across the region. Because the balls fit easily in the hand, they were long described as weapons, thrown at animals or enemies.
+P2: Under a microscope, the stone balls show wear on every side, along with traces of fat from inside animal bones. Throwing would chip a ball in one or two places. Pounding would wear it evenly.
+Q: Based on the texts, what would the author of Text 2 most likely say about the description of the stone balls in Text 1?
++ It is less consistent with the physical evidence than another explanation is. || Ровный износ и костный жир говорят, что шарами дробили кости, а не бросали их.
+- It is accurate for the balls used against animals but not for those used against enemies. || Таких групп автор 2 не выделяет.
+- It could be confirmed if more stone balls were found. || Дело в следах износа, а не в количестве.
+- It relies on microscopes that were not available to earlier archaeologists. || Описание как раз сделано без микроскопа.
+
+=== ctc-18 | 3
+P1: Reading fiction, many psychologists believe, improves our understanding of other people. In one well-known study, volunteers who read a short literary story for a few minutes were better at naming the emotions shown in photographs of eyes.
+P2: Three laboratories repeated the photograph study with larger groups and found no effect of a single story. They did find that people who had read many novels over their lives scored higher, though whether novels sharpen such skill or attract those who already possess it, the authors decline to say.
+Q: Based on the texts, the authors of the research in Text 2 would most likely agree with which statement about the belief described in Text 1?
++ It has not been established, although a link between fiction and understanding others may exist. || Разовый эффект не повторился, связь есть, но что причина, неясно.
+- It has been confirmed by studies of people who read novels throughout their lives. || Авторы не берутся сказать, что роман — причина.
+- It is false, because people who read fiction are no better than others at naming emotions. || Давние читатели набрали больше.
+- It applies to short stories but cannot be extended to novels. || Как раз для одного рассказа эффекта не нашли.
+
+=== ctc-19 | 3
+P1: Historian Edith Crane attributes the rebellion of 1837 to hunger. Harvests had failed for two years, and the districts that rose first were, she notes, among the poorest in the province.
+P2: Poverty was nothing new in those districts; they had been poor for a century without rebelling. What was new in 1837 was a road. It brought newspapers, traveling speakers, and the discovery that people two valleys away had the same complaints.
+Q: Based on the texts, the author of Text 2 would most likely argue that Crane's explanation
++ fails to account for the timing of the rebellion. || Бедность была всегда, а восстание случилось, когда появилась дорога.
+- exaggerates how poor the rebellious districts were. || Бедность автор 2 признаёт.
+- relies on newspapers that were hostile to the rebels. || Об источниках Крейн этого не сказано.
+- confuses the districts that rebelled first with those that rebelled later. || Порядок восставших округов не оспаривается.
+
+=== ctc-20 | 3
+P1: A language with no word for "blue," it used to be said, belongs to people who cannot see blue. The claim is absurd: eyes do not wait for dictionaries.
+P2: Shown a row of green squares and one blue one, speakers of a language that uses a single word for both colors take slightly longer to find the odd square than English speakers do. They find it, however, every time.
+Q: Based on the texts, the finding in Text 2 suggests that the author of Text 1 is
++ right that such speakers can see the color, though language may still affect how quickly they notice it. || Квадрат находят всегда, но чуть медленнее.
+- right that such speakers can see the color, and right that language has no influence of any kind on what people see. || Разница во времени показывает некоторое влияние языка.
+- wrong, because such speakers often fail to find the blue square. || Они находят его каждый раз.
+- wrong, because English speakers also have trouble telling blue from green. || Английские носители справляются быстрее.
+
+=== ctc-21 | 3
+P1: The novelist's habit of leaving her endings unresolved has been praised as a tribute to the reader, who is trusted to finish the story. It is a flattering theory, and readers have naturally been fond of it.
+P2: Her notebooks contain finished endings for all six novels: weddings, a trial, a drowning. Each has been crossed out, and beside the last she has written, "True, but they will stop thinking about her."
+Q: Based on the texts, the evidence in Text 2 bears on the theory described in Text 1 by
++ indicating that the novelist did want her endings to keep readers thinking. || Она вычёркивала концовки, чтобы читатели продолжали думать, и это поддерживает теорию.
+- demonstrating that she left her novels unresolved because she could not decide how to end them. || Концовки были написаны, но вычеркнуты.
+- revealing that the theory was first proposed by the novelist herself. || Она не выдвигала теорию для критиков.
+- showing that readers have misunderstood which of the novels are unresolved. || Все шесть концовок вычеркнуты, путаницы нет.
+
+=== cid-14 | 1
+P: Earthworms have no lungs. Instead, they breathe through their skin, which must stay damp for oxygen to pass through it. This is why worms live in moist soil and come to the surface mostly at night or after rain. A worm left on a dry sidewalk in the sun will soon be unable to breathe.
+Q: According to the text, why must an earthworm's skin stay damp?
++ Because oxygen can pass only through damp skin || Прямо сказано: кожа должна быть влажной, чтобы проходил кислород.
+- Because damp skin helps the worm to move through soil || О движении в почве не говорится.
+- Because damp skin protects the worm from animals that hunt at night || Хищники не упомянуты.
+- Because the worm drinks water through its skin || Речь о кислороде, а не о питье.
+
+=== cid-15 | 1
+P: The first public library on wheels in the United States was a wagon. In 1905, librarian Mary Titcomb of Washington County, Maryland, noticed that farm families rarely came into town to borrow books. She had shelves built on the outside of a horse-drawn wagon and sent it from farm to farm, so that readers could choose books at their own front gates.
+Q: According to the text, why did Titcomb send out the wagon?
++ Farm families seldom traveled to town to borrow books. || Семьи с ферм редко приезжали, поэтому книги поехали к ним.
+- The library in town had run out of room for its books. || О нехватке места не сказано.
+- Farmers had asked her to buy books about horses. || Просьб фермеров в тексте нет.
+- She wanted to sell books that the library no longer needed. || Книги давали читать, а не продавали.
+
+=== cid-16 | 1
+P: Popcorn pops because of water. Each kernel holds a tiny drop inside a hard shell. When the kernel is heated, the water turns to steam and presses outward until the shell bursts. Kernels that have dried out, or whose shells are cracked, do not pop, because the steam never builds up enough pressure.
+Q: Which choice best states the main idea of the text?
++ Popcorn pops when steam from the water in a kernel breaks its shell. || Вода превращается в пар, пар разрывает оболочку.
+- Popcorn should be stored in a dry place before it is heated. || Высохшие зёрна как раз не лопаются.
+- Kernels with cracked shells pop faster than other kernels do. || Они не лопаются совсем.
+- Popcorn kernels have harder shells than those of other kinds of corn. || Сравнения с другими сортами нет.
+
+=== cid-17 | 1
+P: The following text is from a novel. Tomasz has been hired to paint a fence.
+
+The fence was longer than it had looked from the road. By noon Tomasz had finished the part that people could see, and he sat down to consider the part that they could not. Nobody would ever know. He ate his sandwich slowly. Then he sighed, picked up the brush, and went around to the back.
+Q: Based on the text, what does Tomasz decide to do?
++ Paint the section of the fence that is out of sight || Он вздыхает, берёт кисть и идёт красить заднюю сторону.
+- Leave the job unfinished because no one will notice || Он думал об этом, но взялся за кисть.
+- Ask to be paid more because the fence is so long || Об оплате не сказано.
+- Repaint the section that people can see || Видимая часть уже готова.
+
+=== cid-18 | 1
+P: Many flowers open and close at the same time each day. In the 1700s, the botanist Carl Linnaeus suggested planting a "flower clock": a round garden in which a different kind of flower would open every hour. A person could tell the time simply by looking at which flowers were awake. Such gardens are hard to keep accurate, though, because clouds and cold can delay a flower's opening.
+Q: According to the text, what makes a flower clock difficult to keep accurate?
++ Weather can change the time at which flowers open. || Облака и холод задерживают раскрытие.
+- The flowers must be planted again every hour. || Каждый час раскрывается другой вид, пересаживать не нужно.
+- Few kinds of flowers open and close each day. || Таких цветов, по тексту, много.
+- Visitors tend to pick the flowers before they open. || О посетителях не сказано.
+
+=== cid-19 | 1
+P: Goats are often used to clear land before the fire season. They eat dry weeds and low branches that would otherwise feed a wildfire, and they can climb slopes too steep for machines. A herd of two hundred can clear an acre in about a day. The goats leave no smoke, make little noise, and seem to enjoy the work.
+Q: Which choice best states the main idea of the text?
++ Goats offer an effective way to reduce the material that feeds wildfires. || Козы съедают сухую растительность там, где не пройдёт техника.
+- Goats are the only animals able to live on steep slopes. || Сказано лишь, что там не проходят машины.
+- Machines have made it unnecessary to use goats on most farms. || Наоборот, козы кое-где лучше машин.
+- Wildfires have become more common because goats have eaten too many branches. || Козы помогают предотвращать пожары.
+
+=== cid-20 | 1
+P: The following text is from a short story. Mina's father drives a taxi.
+
+Mina's father collected words the way other people collect stamps. A passenger from Lisbon had given him one for the sadness of missing someone; a sailor had given him nine for wind. He wrote each in a green notebook, with the date and the street. "People leave umbrellas too," he told Mina, "but those I have to give back."
+Q: According to the text, how does Mina's father get his words?
++ He learns them from passengers in his taxi. || Слова ему «дарят» пассажиры, он записывает их с датой и улицей.
+- He copies them from books that passengers leave behind. || Забывают зонты, о книгах не сказано.
+- He finds them printed on stamps from other countries. || Марки — лишь сравнение.
+- He asks Mina to look them up at school. || Мина только слушает его.
+
+=== cid-21 | 2
+P: Seeds of the calvaria tree, found only on the island of Mauritius, have an unusually thick shell. In the 1970s a biologist proposed that the seeds could sprout only after passing through the stomach of a dodo, and that the trees had therefore stopped reproducing when the bird died out. The story was widely repeated. But botanists later counted many calvaria trees less than a century old, and the dodo has been gone for more than three hundred years.
+Q: Which choice best states the main idea of the text?
++ A popular claim that calvaria trees depended on the dodo is contradicted by the ages of living trees. || Дереву меньше ста лет, а додо нет триста: без птицы оно размножается.
+- The dodo died out because calvaria trees stopped producing seeds. || Причина вымирания додо не названа.
+- Calvaria seeds have gradually developed thicker shells in the three hundred years since the dodo disappeared from Mauritius. || Об изменении скорлупы не сказано.
+- Botanists have been unable to determine the ages of the calvaria trees on Mauritius. || Они нашли много молодых деревьев.
+
+=== cid-22 | 2
+P: Composers of film music work under a strange condition: if the audience notices them, something may have gone wrong. A melody that would earn applause in a concert hall can pull viewers out of a scene. Composer Irene Vasko says that her favorite review described a film's long silence during a storm. There had been no silence; an orchestra had played for eleven minutes.
+Q: What does the review mentioned in the text suggest about Vasko's music for the film?
++ It served the scene so well that the reviewer was not aware of it. || Критик принял одиннадцать минут оркестра за тишину: музыка не отвлекала.
+- It was removed from the film before the reviewer saw it. || Оркестр звучал одиннадцать минут.
+- It was better suited to a concert hall than to a film. || Концертная мелодия отвлекала бы, а эта осталась незаметной.
+- It imitated the sounds of a storm so closely that the reviewer was confused. || Критик услышал тишину, а не гром.
+
+=== cid-23 | 2
+P: Between 1910 and 1970, some six million African Americans left the rural South for cities elsewhere in the country. The Great Migration is often told as a story of factories and wages. Letters written by the migrants mention wages, but they return more often to other things: schools that stayed open all year, streetcars where one could sit anywhere, a vote.
+Q: Which choice best states the main idea of the text?
++ Letters suggest that migrants were drawn by freedoms and opportunities as well as by better pay. || В письмах чаще школы, трамваи и право голоса, чем зарплата.
+- Migrants were often disappointed to find that wages in cities were low. || О разочаровании письма не говорят.
+- Factories in the South closed because so many workers had moved away. || О закрытии фабрик не сказано.
+- Letters written by migrants are the only source of information about the Great Migration. || Такого утверждения нет.
+
+=== cid-24 | 2
+P: The following text is from a novel. Ines is waiting for the results of an exam.
+
+The envelope had been on the table since eleven. Ines washed the cups. She washed them again. She explained to the cat, at some length, that a piece of paper could not change what had already happened, that the marks were the marks whether one looked or not. The cat, who had no exams, went to sleep on the envelope, and Ines found that she was grateful.
+Q: Based on the text, why is Ines most likely grateful to the cat?
++ The cat has given her a reason to put off opening the envelope. || Кот улёгся на конверт, и открывать его пока «нельзя».
+- The cat has listened patiently to her explanation. || Кот просто уснул.
+- The cat has reminded her that exams are unimportant. || Кот ничего не напоминал, у него нет экзаменов.
+- The cat has kept her from washing the cups a third time. || Чашкам кот не мешал.
+
+=== cid-25 | 2
+P: Deserts are spreading in some places, but the fight against them has produced an unexpected ally: the half-moon. Farmers in the Sahel dig shallow, curved pits across bare slopes, with the open side facing uphill. When rain comes, each pit catches water that would have run off the hard ground. Grass returns first, then shrubs, and within a few years millet can be grown where nothing grew before.
+Q: According to the text, how do the pits help plants grow?
++ They hold rainwater that would otherwise flow away. || Ямы ловят воду, которая стекла бы по твёрдой земле.
+- They bring water up from deep underground. || Речь о дожде, а не о грунтовых водах.
+- They protect seeds from animals that graze on the slopes. || Животные не упомянуты.
+- They provide shade during the hottest part of the day. || Ямы неглубокие, о тени не сказано.
+
+=== cid-26 | 2
+P: The following text is from a poem.
+
+They've paved the field where we played ball
+and named the street for grass.
+A sign says Meadow. That is all
+the meadow left to pass.
+But every spring, along the curb,
+one crack the width of thread
+lets up a green, unlettered herb
+that hasn't heard it's dead.
+Q: Which choice best states the main idea of the text?
++ Although a meadow has been paved over, a trace of it stubbornly survives. || Поле заасфальтировано, но из трещины каждую весну пробивается трава.
+- Although the speaker misses playing ball, the new street is an improvement. || Улицу говорящий улучшением не считает.
+- The names given to streets help people to remember the past accurately. || О названии сказано с горькой иронией.
+- The speaker plans to plant a new meadow where the old one used to be. || Трава растёт сама, планов нет.
+
+=== cid-27 | 2
+P: Before 1883, nearly every American town kept its own time, set by the sun. Noon in Boston came about twelve minutes before noon in New York. This troubled no one until the railroads joined the towns together. A traveler might pass through a dozen local times in a day, and trains running by different clocks sometimes met on the same track. It was the railroads, not the government, that divided the country into time zones.
+Q: According to the text, why did local times become a problem?
++ Railroads linked places that kept different times. || Пока поезда не связали города, разница никому не мешала.
+- The government required every town to use the same time. || Зоны ввели железные дороги, а не власть.
+- Clocks of the period were too inaccurate to follow the sun. || О точности часов не сказано.
+- Travelers refused to ride on trains that ran according to local time. || Отказов пассажиров в тексте нет.
+
+=== cid-28 | 2
+P: In a famous series of paintings, Jacob Lawrence told the story of the Great Migration in sixty panels. He worked on all of them at once. First he laid every panel out in his studio and applied a single color wherever it was needed across the whole series; then he moved on to the next. As a result, the yellow in the first panel is exactly the yellow in the last, and sixty separate scenes hold together as one work.
+Q: According to the text, what was the effect of Lawrence's method?
++ The colors were consistent throughout the series. || Один цвет он наносил сразу на все панели, поэтому жёлтый везде одинаковый.
+- Each panel could be sold as a separate work. || О продаже речи нет, серия держится как целое.
+- He was able to use more colors than other painters did. || Число цветов не сравнивается.
+- The scenes were painted in the order in which the events happened. || Он писал все панели одновременно.
+
+=== cid-29 | 2
+P: We tend to think of forgetting as a failure. Neuroscientists increasingly describe it as a skill. The brain, they have found, spends energy to clear away details it no longer needs: last month's parking space, an old phone number. Mice in which this process was blocked remembered the first maze they had learned very well and had great trouble learning the second.
+Q: Which choice best states the main idea of the text?
++ Forgetting may be an active process that makes new learning easier. || Мозг тратит силы на забывание, а без него мыши плохо учат новый лабиринт.
+- Mice forget what they have learned more quickly than people do. || Мышей и людей не сравнивают.
+- People should train themselves to remember details such as phone numbers. || Текст защищает забывание.
+- Neuroscientists disagree about whether the brain uses energy when it forgets. || О разногласиях не сказано.
+
+=== cid-30 | 2
+P: The following text is from a novel. Mr. Laurent owns a clock shop.
+
+Mr. Laurent never sold a clock on a customer's first visit. He would show it, wind it, and let it speak; then he would discover that it needed a small repair. "Thursday," he would say. Customers who returned on Thursday, he had learned, wanted the clock. Those who did not had only wanted to buy something.
+Q: Based on the text, why does Mr. Laurent claim that a clock needs a repair?
++ To find out which customers truly want the clock || Кто вернулся в четверг, тому нужны именно часы.
+- To persuade customers to pay a higher price || О цене он не говорит.
+- To gain time to finish making the clock || Часы готовы, починка — предлог.
+- To avoid admitting that his clocks do not work properly || Он сам заводит часы, и они идут.
+
+=== cid-31 | 3
+P: Critics who call the essayist inconsistent have not noticed what she is consistent about. She defends small farms in one book and attacks them in the next; she praises solitude and then founds a choir. But in every case she takes the side that her readers, by that year, had stopped considering. Her loyalty is to the neglected argument, and arguments, unlike farms, do not stay neglected for long.
+Q: Based on the text, how does the author explain the changes in the essayist's positions?
++ The essayist favors whichever view is being overlooked at the time. || Она верна «забытому доводу», а забытые доводы меняются.
+- The essayist adopts the views that her readers already hold. || Она берёт сторону, о которой читатели перестали думать.
+- The essayist has gradually lost interest in farming. || Фермы — лишь один пример.
+- The essayist writes before she has made up her mind. || Автор находит в ней последовательность.
+
+=== cid-32 | 3
+P: The following text is from a novel. Mrs. Pruett is speaking of her late husband.
+
+"He was the most honest man in the county," said Mrs. Pruett, "and I will thank you not to look at me like that, because it is no compliment. An honest man tells you the soup is cold. He tells the minister the sermon was long. Forty years I went about behind him with a broom, sweeping up the truth." She looked at his empty chair. "It is very tidy now," she said.
+Q: Which choice best describes what Mrs. Pruett conveys in the text?
++ Her husband's bluntness was a burden to her, yet she misses him. || Сорок лет она «подметала правду», но взгляд на пустое кресло выдаёт тоску.
+- Her husband was admired for a quality that he only pretended to have. || Он вправду был честен, даже слишком.
+- She is relieved that she no longer has to clean the house so often. || Метла — метафора, а «tidy» сказано с грустью.
+- She regrets that she was not as honest with her husband as he was with her. || О своей нечестности она не говорит.
+
+=== cid-33 | 3
+P: It is sometimes argued that the invention of the elevator made the skyscraper possible. It would be as true to say that the skyscraper made the elevator necessary. Hoists had lifted freight for centuries, and a safe passenger elevator was demonstrated in the 1850s, a generation before anyone put up a tower. Steel frames, rising land prices, and the telephone all had to arrive before a tall building was worth the climb.
+Q: Which choice best states the main idea of the text?
++ Skyscrapers resulted from several developments, not from the elevator alone. || Нужны были ещё сталь, дорогая земля и телефон, а лифт появился на поколение раньше.
+- Elevators were invented in response to the construction of the first skyscrapers. || Безопасный лифт появился раньше башен.
+- Freight hoists were more important to the history of building than passenger elevators were. || Такого сравнения нет.
+- Early skyscrapers were built without elevators because passengers considered elevators unsafe. || Башен без лифтов текст не описывает.
+
+=== cid-34 | 3
+P: Naturalists of the nineteenth century reported that the forest fell silent when they entered it, and they wrote with feeling of nature's reserve. It took a recorder left running overnight to correct them. The forest is loud: frogs, insects, and birds divide the hours among them like tenants sharing a hall. What the naturalists had so carefully described was the sound of their own arrival.
+Q: What does the author suggest about the silence that the naturalists reported?
++ It was caused by the presence of the naturalists themselves. || Лес замолкал из-за их прихода, а без людей он шумный.
+- It was invented to make their writing more moving. || Тишина была настоящей, ошиблись они в её причине.
+- It occurred only at night, when the animals were asleep. || Ночная запись показала как раз шум.
+- It has disappeared as forests have grown louder over time. || О росте шума со временем не сказано.
+
+=== cid-35 | 3
+P: In the 1920s, researchers set out to learn how lighting affected work at a factory near Chicago. Output rose when the lights were made brighter. It also rose when they were dimmed, and rose again when nothing was changed except that the researchers said something had been. The workers, it seemed, were responding less to the lamps than to the unfamiliar experience of being watched with interest.
+Q: Which choice best states the main idea of the text?
++ A study of lighting appeared to show that attention itself affected how people worked. || Выработка росла при любом свете, потому что на рабочих обратили внимание.
+- A study of lighting showed that workers prefer dim lamps to bright ones. || Рост был в обоих случаях.
+- Researchers falsified a study of lighting in order to please a factory's owners. || Они проверяли реакцию рабочих, а не подделывали итог.
+- Researchers concluded that the brightness of lamps has a lasting effect on output. || Дело было не в лампах.
+
+=== cid-36 | 3
+P: The following text is from a novel. Adela has returned to her childhood home.
+
+She had expected the house to be smaller; everyone had warned her of that. No one had warned her that it would be so busy. There was a bicycle in the hall, and a stranger's soup on the stove, and in the garden two children were conducting a war from her tree. Adela, who had come prepared to forgive the past, found that it had not waited for her.
+Q: Based on the text, what does Adela realize?
++ The house has gone on to a life in which she plays no part. || Чужой велосипед, чужой суп, чужие дети на «её» дереве: прошлое её не дождалось.
+- The house is much smaller than she remembered. || Этого она ждала, удивило её другое.
+- The new residents have been expecting her visit. || О встрече с жильцами не сказано.
+- The people who hurt her in the past still live in the house. || Там живут незнакомые люди.
+
+=== cid-37 | 3
+P: Museums label a bowl "ritual object" when they do not know what it was for. The habit is older than the museums. Nineteenth-century collectors, buying from middlemen, were told whatever would raise the price, and a sacred bowl cost more than a soup bowl. Some of the labels have since been confirmed. Many more have simply been copied, from ledger to card to wall, gaining authority with each move and evidence with none.
+Q: Which choice best states the main idea of the text?
++ Many museum labels repeat claims that were doubtful from the start and have never been verified. || Ярлыки переписывали из книги в карточку, а доказательств не прибавлялось.
+- Museums should return ritual objects to the communities that made them. || О возврате речи нет.
+- Collectors of the nineteenth century were more knowledgeable than the museums that bought from them. || Коллекционерам говорили то, что поднимало цену.
+- Most of the bowls displayed in museums have been shown to be ordinary soup bowls. || Такого доказательства в тексте нет.
+
+=== cid-38 | 3
+P: The mathematician Emmy Noether was invited to Göttingen in 1915, but the university would not pay her or let her lecture under her own name. For four years her courses were announced as those of David Hilbert, "with the assistance of Dr. E. Noether." Students who came for Hilbert stayed for the assistant. The theorem that physicists now consider among the most important ever proved was completed during this period, when, officially, she did not teach there at all.
+Q: Which choice best states the main idea of the text?
++ Noether did work of great importance while her position went unrecognized. || Официально она не преподавала, а в эти годы доказала важнейшую теорему.
+- Noether's theorem was at first believed to have been proved by Hilbert. || Под его именем шли лекции, о теореме такого не сказано.
+- Hilbert opposed the decision to invite Noether to Göttingen. || Его имя помогало ей читать курсы.
+- Noether preferred research to teaching and rarely met with students. || Студенты приходили именно к ней.
+
+=== cid-39 | 2
+P: Some birds build nests, and some birds borrow. The cuckoo lays its egg in the nest of a smaller bird and leaves. The host usually raises the chick as its own, even when the chick has grown to twice the size of its foster parent. In places where cuckoos are common, however, small birds have become suspicious: they inspect their eggs and push out any that look unfamiliar.
+Q: According to the text, how do small birds in some places protect themselves from cuckoos?
++ They remove eggs that do not look like their own. || Они осматривают яйца и выбрасывают незнакомые.
+- They build their nests in areas that cuckoos avoid. || О выборе места не сказано.
+- They stop feeding chicks that grow too large. || Большого птенца обычно выкармливают.
+- They lay their own eggs in the nests of cuckoos. || Кукушки гнёзд не строят, такого в тексте нет.

@@ -1,0 +1,551 @@
+=== trn-20 | 1
+P: The bakery opens at six in the morning. ______ the bakers begin work at two, so that the first loaves are ready when the doors open.
++ However, || Открывается в шесть, но работа начинается гораздо раньше.
+- For example, || Работа в два часа — не пример открытия в шесть.
+- Similarly, || Сходства нет, есть контраст.
+- In conclusion, || Это не итог.
+
+=== trn-21 | 1
+P: Peat bogs contain very little oxygen. ______ objects buried in them, even cloth and butter, can last for thousands of years.
++ As a result, || Мало кислорода — поэтому вещи сохраняются.
+- Nevertheless, || Второе следует из первого, а не противоречит ему.
+- For instance, || Это следствие, а не пример нехватки кислорода.
+- Meanwhile, || Речь не об одновременности.
+
+=== trn-22 | 1
+P: Many words in English come from other languages. ______ "ketchup" can be traced to a word used in southern China for a kind of fish sauce.
++ For example, || «Ketchup» — пример заимствования.
+- Instead, || Ничто не заменяется.
+- Therefore, || Происхождение одного слова не следует из общего правила.
+- Even so, || Противопоставления нет.
+
+=== trn-23 | 1
+P: To make paper by hand, first soak the plant fibers until they are soft. ______ beat them into a pulp and spread the pulp on a screen to dry.
++ Next, || Следующий шаг инструкции.
+- In contrast, || Шаги не противопоставлены.
+- For this reason, || Это не следствие, а порядок действий.
+- In other words, || Второй шаг не пересказ первого.
+
+=== trn-24 | 1
+P: The actor had never sung in public before. ______ she accepted the leading role in the musical and practiced for six hours a day.
++ Nevertheless, || Опыта не было, но роль она взяла.
+- Accordingly, || Отсутствие опыта — не причина взять роль.
+- For instance, || Это не пример отсутствия опыта.
+- Likewise, || Сходства нет.
+
+=== trn-25 | 1
+P: Bats help farmers by eating insects that damage crops. ______ some bats carry pollen from flower to flower, which helps fruit trees produce fruit.
++ In addition, || Ещё одна польза летучих мышей.
+- As a result, || Опыление не следует из поедания насекомых.
+- On the contrary, || Обе вещи говорят о пользе.
+- In short, || Это новое, а не итог.
+
+=== trn-26 | 1
+P: At the beginning of the twentieth century, most homes in the town were lit by gas. ______ by 1940, nearly every house had electric lights.
++ By contrast, || Газ в начале века и электричество к 1940 году противопоставлены.
+- For example, || Это не пример газового освещения.
+- In other words, || Смысл другой, это не пересказ.
+- Similarly, || Положение изменилось, а не повторилось.
+
+=== trn-27 | 1
+P: The bridge was closed for repairs in March. ______ drivers had to take a longer route through the hills until June.
++ Consequently, || Мост закрыли — пришлось ехать в объезд.
+- Otherwise, || Это не то, что случилось бы в ином случае.
+- For example, || Это следствие, а не пример.
+- Similarly, || Сходства нет.
+
+=== trn-28 | 1
+P: Whales look like fish and spend their whole lives in the sea. They breathe air, ______ and they feed their young with milk, as all mammals do.
++ however, || Похожи на рыб, но дышат воздухом.
+- therefore, || Дыхание воздухом не следует из сходства с рыбами.
+- for instance, || Это не пример сходства.
+- likewise, || Это отличие, а не сходство.
+
+=== trn-29 | 1
+P: Scientists wanted to know whether plants grow faster with music. ______ they placed speakers in one greenhouse and left a second greenhouse silent.
++ To find out, || Опыт поставили, чтобы ответить на вопрос.
+- Even so, || Опыт не противоречит вопросу.
+- In summary, || Это начало, а не итог.
+- By comparison, || Сравниваются теплицы, а не вопрос и опыт.
+
+=== trn-30 | 2
+P: Early bicycles had no chains; the pedals were attached directly to the front wheel. ______ the only way to make a bicycle faster was to make that wheel bigger, and some grew taller than the riders themselves.
++ Thus, || Педали прямо на колесе — поэтому скорость зависела от его размера.
+- Still, || Противопоставления нет.
+- Similarly, || Это следствие, а не сходство.
+- For instance, || Это вывод из устройства, а не пример.
+
+=== trn-31 | 2
+P: Critics expected the novel to sell poorly because it was long, difficult, and written in verse. ______ it went through nine printings in a single year.
++ Instead, || Ждали провала, а вышло наоборот.
+- Accordingly, || Успех не следует из ожидания провала.
+- Moreover, || Это не добавка к тому же мнению.
+- Specifically, || Это не уточнение ожиданий.
+
+=== trn-32 | 2
+P: The museum could not afford to buy the entire collection. ______ it purchased the twelve letters that historians considered most important.
++ Instead, || Вместо всей коллекции — двенадцать писем.
+- In other words, || Покупка писем не пересказывает нехватку денег.
+- Similarly, || Сходства нет.
+- For example, || Это не пример того, чего музей не смог.
+
+=== trn-33 | 2
+P: Not every bright light in the night sky is a star. ______ the brightest of all, after the Moon, is a planet: Venus.
++ In fact, || Второе усиливает первое: самый яркий огонь — планета.
+- By contrast, || Венера подтверждает мысль, а не спорит с ней.
+- As a result, || Это не следствие.
+- Meanwhile, || Одновременность ни при чём.
+
+=== trn-34 | 2
+P: The two composers were born in the same year, in the same city, and studied with the same teacher. ______ their music could hardly be less alike.
++ Even so, || Столько общего, а музыка разная.
+- For this reason, || Общее детство не причина различия.
+- Likewise, || Речь о различии.
+- To that end, || Цели здесь нет.
+
+=== trn-35 | 2
+P: Some deep-sea fish produce their own light in order to attract prey. ______ others use light to hide, matching the faint glow from above so that their shadows disappear.
++ Conversely, || Одни светятся, чтобы приманить, другие, чтобы спрятаться.
+- As a consequence, || Второе не вытекает из первого.
+- That is, || Это не пояснение, а противоположное применение.
+- In conclusion, || Итога нет.
+
+=== trn-36 | 2
+P: The town had been warned about the flood two days in advance. ______ everyone had time to move to higher ground, and no one was hurt.
++ Fortunately, || Предупредили заранее, и, к счастью, все успели уйти.
+- Nonetheless, || Спасение не противоречит предупреждению.
+- By contrast, || Контраста нет.
+- For example, || Это итог, а не пример.
+
+=== trn-37 | 2
+P: Many people think that camels store water in their humps. The humps ______ are made of fat, which the animals use for energy when food is scarce.
++ actually || Исправляется распространённая ошибка.
+- therefore || Состав горба не следует из заблуждения.
+- also || «Также» подтвердило бы, что в горбах вода.
+- similarly || Сходства нет.
+
+=== trn-38 | 2
+P: In 1960, only a few hundred people lived on the island. A daily ferry began to run in 1965, and a school opened two years later. ______ the population had passed five thousand.
++ By 1975, || Дальше в хронологии: рост к определённому году.
+- For instance, || Это не пример.
+- In 1955, || Раньше 1960 года пяти тысяч быть не могло.
+- On the other hand, || Рост согласуется с паромом и школой.
+
+=== trn-39 | 2
+P: Solar panels produce the most electricity at midday, when many people are at work and need little of it. ______ demand is highest in the evening, just as the panels stop producing.
++ Unfortunately, || Больше всего тока нужно тогда, когда панели его не дают.
+- Consequently, || Вечерний спрос не вызван дневной выработкой.
+- For example, || Это не пример, а вторая половина проблемы.
+- In other words, || Это не пересказ.
+
+=== trn-40 | 2
+P: The archaeologists had expected to find coins, since the site lay on a busy trade route. They found none. ______ they did uncover hundreds of small clay tokens that may have served the same purpose.
++ However, || Монет нет, но нашлись жетоны.
+- Therefore, || Жетоны не следствие отсутствия монет.
+- For example, || Это не пример.
+- In short, || Это не итог.
+
+=== trn-41 | 2
+P: A violin's sound depends on the wood from which it is made. ______ it depends on the varnish, the glue, and the hands of the person playing it.
++ Just as important, || К дереву добавлены столь же важные вещи.
+- As a result, || Лак не зависит от дерева как следствие.
+- For this reason, || Причины здесь нет.
+- In contrast, || Это дополнение, а не противопоставление.
+
+=== trn-42 | 2
+P: The first printed cookbooks gave few measurements, telling readers to add "enough" flour or to bake a cake "until done." ______ they assumed that their readers already knew how to cook.
++ In other words, || «Enough» и «until done» значат, что читатель и так умеет готовить.
+- Nevertheless, || Противоречия нет.
+- Next, || Это не следующий шаг.
+- By contrast, || Вторая фраза объясняет первую.
+
+=== trn-43 | 2
+P: Coffee plants need shade, steady rain, and cool nights. ______ they grow well on the slopes of tropical mountains, where all three can be found.
++ For this reason, || Условия есть в горах — поэтому кофе там и растёт.
+- In spite of this, || Горы подходят именно благодаря этим условиям.
+- Alternatively, || Другого варианта не предлагают.
+- Afterward, || Порядок во времени ни при чём.
+
+=== trn-44 | 3
+P: The sculptor claimed to have no interest in fame. ______ he kept every newspaper article that mentioned him, pasted in order into eleven leather albums.
++ Tellingly, || Альбомы вырезок выдают то, что он отрицал.
+- Accordingly, || Альбомы не вытекают из равнодушия к славе.
+- Likewise, || Слова и дела расходятся.
+- For example, || Собирание вырезок не пример равнодушия.
+
+=== trn-45 | 3
+P: Supporters of the dam said that it would bring jobs, and it did: four thousand people were hired to build it. ______ when the work was finished, fewer than sixty of them were needed to run it.
++ That said, || Признаётся польза и тут же оговорка: рабочих мест осталось мало.
+- To that end, || Цели здесь нет.
+- In other words, || Это не пересказ.
+- By the same token, || Второе не подтверждает первое, а ограничивает его.
+
+=== trn-46 | 3
+P: It would be a mistake to credit the city's cleaner air to the new law alone. Several factories had closed before the law took effect. ______ the winters of those years were unusually mild, so that residents burned less coal.
++ Moreover, || Ещё одна причина в поддержку той же мысли.
+- Nevertheless, || Мягкие зимы согласуются с доводом, а не спорят с ним.
+- In particular, || Это другая причина, а не уточнение про заводы.
+- As a result, || Мягкие зимы не следствие закрытия заводов.
+
+=== trn-47 | 3
+P: The manuscript cannot have been written by the monk whose name it bears; the ink alone is two centuries too young. ______ scholars continue to use his name, simply because no better one has been found.
++ All the same, || Автор не он, но имя по привычке осталось.
+- Hence, || Из ошибки не следует сохранять имя.
+- In particular, || Это не уточнение.
+- Similarly, || Сходства нет.
+
+=== trn-48 | 3
+P: An animal that eats only one plant, and one that no other animal can digest, faces no competition for its food. ______ it has no alternative when that plant disappears.
++ By the same token, || Из той же узкой диеты следует и слабость.
+- For example, || Это не пример отсутствия соперников.
+- In summary, || Это вторая сторона дела, а не итог.
+- Afterward, || Порядок во времени ни при чём.
+
+=== trn-49 | 3
+P: The committee did not reject the proposal. ______ it praised the design, thanked the engineers, and asked them to return in a year with a budget half the size.
++ Rather, || Не отказ, а похвала и просьба удешевить.
+- Therefore, || Похвала не следствие того, что проект не отклонили.
+- Besides, || Это не ещё один довод.
+- Meanwhile, || Речь не о другом событии в то же время.
+
+=== trn-50 | 3
+P: We know almost nothing about how the ancient melody sounded. The notes survive, scratched into stone. The speed, the instruments, and the manner of singing, ______ have all been lost.
++ on the other hand, || Ноты сохранились, а остальное утрачено.
+- as a result, || Утрата не следствие того, что ноты уцелели.
+- for example, || Это не примеры сохранившегося.
+- in other words, || Это не пересказ.
+
+=== trn-51 | 3
+P: Laws against the plant's sale were strict but seldom enforced. ______ in the whole of the 1890s, the records show just two arrests, one of them of a man who had confessed by mistake.
++ Indeed, || Два ареста за десятилетие усиливают мысль, что закон не применяли.
+- Even so, || Цифры подтверждают сказанное, а не спорят с ним.
+- Consequently, || Записи — доказательство, а не следствие.
+- Alternatively, || Другого варианта нет.
+
+=== trn-52 | 3
+P: If the bones had been carried to the cave by a river, they would be worn smooth and mixed with gravel. They are neither. ______ a predator must have brought them, or the animals must have died there.
++ It follows that || Река исключена, значит остаются два других объяснения.
+- It is unlikely, however, that || Это отвергло бы именно оставшиеся объяснения.
+- For example, || Это вывод, а не пример.
+- In the meantime, || Время ни при чём.
+
+=== trn-53 | 3
+P: Economists once treated housework as if it had no value, since no one was paid for it. ______ when a family hires someone to do the same tasks, the cost appears in the nation's accounts at once.
++ Yet || Работа та же, но, когда за неё платят, ценность вдруг появляется.
+- Thus || Второе показывает нелепость первого, а не следует из него.
+- Similarly, || Отношение к работе разное.
+- In short, || Это возражение, а не итог.
+
+=== trn-54 | 3
+P: Granted, the diaries were edited by the explorer's widow, who is known to have removed several pages. ______ they remain the only eyewitness account of the voyage, and no historian can afford to ignore them.
++ Still, || После уступки «granted» — главное: дневники незаменимы.
+- Accordingly, || Важность дневников не следует из вырванных страниц.
+- For instance, || Это не пример правки.
+- In the same way, || Сходства нет.
+
+=== trn-55 | 3
+P: The engineers tested the material at temperatures far lower than any it would meet on Earth. ______ they were not thinking of Earth: the material was meant for a lander bound for one of Saturn's moons.
++ Of course, || Странность испытаний сразу объясняется: речь не о Земле.
+- Conversely, || Вторая фраза объясняет первую, а не противопоставлена ей.
+- Likewise, || Сходства нет.
+- As a result, || Замысел был раньше испытаний, это не следствие.
+
+=== rhs-14 | 1
+P: • Honey badgers live in Africa and parts of Asia.
+• They eat snakes, insects, honey, and roots.
+• Their skin is thick and loose.
+• The loose skin lets a badger twist around and bite an animal that has grabbed it.
+Q: The student wants to explain how the honey badger's skin helps it. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Because its skin is loose, a honey badger can twist around and bite an animal that has grabbed it. || Названы и свойство кожи, и польза от него.
+- The honey badger, which lives in Africa and parts of Asia and eats snakes, insects, honey, and roots, has thick, loose skin. || Пользы от кожи не названо.
+- Honey badgers eat snakes, insects, honey, and roots. || Это о питании.
+- An animal that grabs a honey badger may be bitten by it. || О коже ни слова.
+
+=== rhs-15 | 1
+P: • The Great Wall Marathon is held in China.
+• Runners climb more than 5,000 steps.
+• The Marathon du Médoc is held in France.
+• Runners dress in costumes and are offered food along the route.
+Q: The student wants to contrast the two marathons. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ While the Great Wall Marathon challenges runners with more than 5,000 steps, the Marathon du Médoc has them run in costume and offers them food. || Два марафона противопоставлены: тяжёлый подъём и праздник.
+- The Great Wall Marathon, a race that is held in China, is a challenging one, since over the course of the marathon its runners climb more than 5,000 steps. || Второго марафона нет.
+- Marathons are held in many countries, including China and France. || Различий не названо.
+- Runners in the Marathon du Médoc dress in costumes and are offered food along the route in France. || Первого марафона нет.
+
+=== rhs-16 | 1
+P: • The baobab is a tree found in Africa.
+• Its trunk can store thousands of liters of water.
+• Its fruit is rich in vitamin C.
+• Some baobabs are more than 1,000 years old.
+Q: The student wants to emphasize how long baobabs can live. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The baobab, a tree found in Africa, can live for more than 1,000 years. || Возраст назван прямо.
+- The baobab's trunk can store thousands of liters of water. || Это о воде.
+- The baobab is an African tree whose fruit is rich in vitamin C. || Это о плодах.
+- Baobabs store water in their trunks and produce fruit that is rich in vitamins. || О возрасте не сказано.
+
+=== rhs-17 | 1
+P: • In 1912, Garrett Morgan designed a hood that let people breathe in smoke.
+• In 1916, an explosion trapped workers in a tunnel under Lake Erie.
+• Morgan and his brother put on the hoods and entered the tunnel.
+• They brought two workers out alive.
+Q: The student wants to show that Morgan's invention saved lives. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Wearing hoods that Morgan had designed for breathing in smoke, he and his brother rescued two workers trapped in a tunnel in 1916. || Есть и изобретение, и спасённые люди.
+- In 1912, four years before an explosion trapped workers in a tunnel under Lake Erie, Garrett Morgan designed a hood that let people breathe in smoke. || О спасении не сказано.
+- In 1916, an explosion trapped workers in a tunnel under Lake Erie. || Изобретения нет.
+- Garrett Morgan had a brother who entered a tunnel under Lake Erie with him after an explosion there in 1916. || Не сказано ни об изобретении, ни о спасённых.
+
+=== rhs-18 | 1
+P: • Haiku is a form of Japanese poetry.
+• A traditional haiku has seventeen sounds.
+• Tanka is an older form of Japanese poetry.
+• A traditional tanka has thirty-one sounds.
+Q: The student wants to emphasize a similarity between haiku and tanka. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Haiku and tanka are both forms of Japanese poetry with a set number of sounds. || Общее: японская поэзия с заданным числом звуков.
+- A haiku has seventeen sounds, but a tanka has thirty-one. || Это различие.
+- Tanka is an older form of poetry than haiku is. || Это тоже различие.
+- Haiku, a form of Japanese poetry, traditionally has seventeen sounds. || Танка не упомянута.
+
+=== rhs-19 | 1
+P: • The Svalbard Global Seed Vault is on an island in Norway.
+• It opened in 2008.
+• It stores copies of seeds from around the world.
+• If a country loses its seeds to war or disaster, it can get copies back.
+Q: The student wants to explain the purpose of the vault. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The vault stores copies of the world's seeds so that countries can replace those lost to war or disaster. || Прямо названо, зачем хранилище нужно.
+- The Svalbard Global Seed Vault, which opened in 2008, is located on an island in Norway and holds seeds from around the world. || Место и дата, а не цель.
+- The Svalbard Global Seed Vault is one of the places in Norway where seeds are stored. || О цели не сказано.
+- Some countries have lost their seeds because of war or disaster. || О хранилище ни слова.
+
+=== rhs-20 | 1
+P: • Researchers wanted to know whether chewing gum helps people concentrate.
+• They asked 60 students to listen to a list of numbers for 30 minutes.
+• Half of the students chewed gum.
+• The students who chewed gum noticed more of the target numbers near the end.
+Q: The student wants to present the study's finding. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Students who chewed gum noticed more target numbers near the end of a 30-minute task than those who did not. || Назван результат сравнения.
+- Researchers wanted to know whether chewing gum helps people concentrate. || Это вопрос, а не результат.
+- To learn about concentration, researchers asked 60 students to listen to a list of numbers for 30 minutes while half of them chewed gum. || Это метод.
+- Concentrating on a list of numbers for 30 minutes is difficult for many students. || Такого в заметках нет.
+
+=== rhs-21 | 1
+P: • Lake Baikal is in Russia.
+• It is the deepest lake in the world.
+• It holds about one-fifth of the world's unfrozen fresh surface water.
+• Lake Superior is in North America.
+• It has a larger surface area than Lake Baikal.
+Q: The student wants to indicate which lake covers a larger area. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Lake Superior has a larger surface area than Lake Baikal does. || Прямое сравнение площадей.
+- Lake Baikal, in Russia, is the deepest lake in the world. || Это о глубине.
+- Lake Baikal holds about one-fifth of the world's unfrozen fresh surface water. || Это об объёме воды.
+- Lake Superior is in North America, while Lake Baikal is in Russia. || Это о местоположении.
+
+=== rhs-22 | 2
+P: • Augusta Savage was an American sculptor.
+• In 1939, she created a sixteen-foot sculpture for the New York World's Fair.
+• It was inspired by the song "Lift Every Voice and Sing."
+• There was no money to store it after the fair, and it was destroyed.
+• Small copies survive.
+Q: The student wants to emphasize the loss of Savage's sculpture. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Savage's sixteen-foot sculpture for the 1939 World's Fair was destroyed because there was no money to store it; only small copies survive. || Подчёркнуто, что большой скульптуры больше нет.
+- Augusta Savage created a sixteen-foot sculpture for the 1939 New York World's Fair, inspired by the song "Lift Every Voice and Sing." || О потере не сказано.
+- Small copies of a sculpture that Savage created for the 1939 World's Fair can still be seen. || Упор на уцелевшее.
+- Augusta Savage was an American sculptor whose work was often inspired by music. || В заметках названа одна песня, а о потере ни слова.
+
+=== rhs-23 | 2
+P: • Some bird species use tools.
+• New Caledonian crows bend twigs into hooks.
+• They use the hooks to pull insects out of holes.
+• Egyptian vultures drop stones on ostrich eggs.
+• The stones break the shells.
+Q: The student wants to make a generalization about birds and support it with an example. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Some birds use tools: New Caledonian crows, for instance, bend twigs into hooks to pull insects out of holes. || Обобщение и пример к нему.
+- New Caledonian crows bend twigs into hooks to pull insects out of holes, and Egyptian vultures drop stones on ostrich eggs. || Два примера без обобщения.
+- Some bird species are known to use tools of more than one kind in order to obtain food. || Обобщение без примера.
+- Egyptian vultures drop stones on ostrich eggs in order to break the shells. || Один пример без обобщения.
+
+=== rhs-24 | 2
+P: • In the 1960s, engineers in Japan built the first high-speed railway.
+• The trains made a loud boom when they left tunnels.
+• Engineer Eiji Nakatsu was a bird-watcher.
+• He noticed that kingfishers dive into water with almost no splash.
+• He redesigned the train's nose to resemble a kingfisher's beak, and the boom disappeared.
+Q: The student wants to explain how an observation of nature solved an engineering problem. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ After noticing how smoothly kingfishers enter water, Nakatsu shaped a train's nose like the bird's beak, ending the boom that trains made on leaving tunnels. || Есть наблюдение, решение и исчезнувшая проблема.
+- Engineers in Japan built the first high-speed railway in the 1960s, but its trains made a loud boom when they left tunnels, a problem that the engineer Eiji Nakatsu solved. || Проблема без решения.
+- Nakatsu, an engineer who enjoyed watching birds, noticed that kingfishers dive into water with almost no splash. || Наблюдение без инженерной части.
+- Nakatsu redesigned the nose of a high-speed train so that it would no longer make a loud boom. || Не сказано о птице.
+
+=== rhs-25 | 2
+P: • Emily Dickinson wrote nearly 1,800 poems.
+• About ten were published during her lifetime.
+• Editors changed her punctuation to make the poems look more ordinary.
+• A 1955 edition by Thomas H. Johnson restored her original dashes.
+Q: The student wants to emphasize the significance of Johnson's edition. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Johnson's 1955 edition restored the dashes that earlier editors had removed from Dickinson's poems to make them look more ordinary. || Видно, что именно вернуло издание и почему это важно.
+- Thomas H. Johnson published an edition of Emily Dickinson's poems in 1955. || Значение издания не показано.
+- Emily Dickinson wrote nearly 1,800 poems, but only about ten were published during her lifetime, and editors changed the punctuation of her work. || Об издании ни слова.
+- Early editors of Dickinson's poems changed her punctuation in order to make the poems look more ordinary. || Издание Джонсона не упомянуто.
+
+=== rhs-26 | 2
+P: • Tardigrades are animals less than one millimeter long.
+• They can survive extreme cold, heat, and dryness.
+• In 2007, scientists sent tardigrades into space for ten days.
+• Some of them survived and later laid eggs.
+Q: The student wants to introduce tardigrades to readers who have never heard of them. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Tardigrades are animals less than one millimeter long that can survive extreme cold, heat, and dryness. || Сказано, кто это и чем они примечательны.
+- In 2007, some of the tardigrades that scientists sent into space survived for ten days, and a number of them later laid eggs. || Новичок не поймёт, кто такие тихоходки.
+- Some tardigrades laid eggs after they had returned from a trip into space. || Кто это, не объяснено.
+- Scientists once sent tardigrades into space to learn whether they could survive there. || Кто это, не объяснено.
+
+=== rhs-27 | 2
+P: • A 2020 survey asked 2,000 adults how they learned to cook.
+• 51 percent said that a family member had taught them.
+• 28 percent said that they had learned from videos.
+• Among adults under 25, 54 percent said that they had learned from videos.
+Q: The student wants to show how younger adults differ from adults as a whole. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Among adults under 25, 54 percent learned to cook from videos, compared with 28 percent of all adults surveyed. || Одна и та же цифра для молодых и для всех.
+- Most adults under 25 learned to cook from videos rather than from a family member. || Сравнения со всеми взрослыми нет.
+- In a 2020 survey, 51 percent of adults said that a family member had taught them to cook. || О молодых ни слова.
+- Among the 2,000 adults surveyed in 2020, more had learned to cook from a family member (51 percent) than from videos (28 percent). || Молодые не выделены.
+
+=== rhs-28 | 2
+P: • The Library of Alexandria was one of the largest libraries of the ancient world.
+• It is often said to have been destroyed in a single fire.
+• Many historians now think that it declined over centuries.
+• Funding was cut, and scholars left the city.
+Q: The student wants to correct a common misconception about the library. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Although it is often said to have burned in a single fire, the Library of Alexandria probably declined over centuries as funding was cut and scholars left. || Названы и заблуждение, и поправка к нему.
+- The Library of Alexandria, which was one of the largest libraries of the ancient world and attracted many scholars to the city, is often said to have been destroyed in a single fire. || Заблуждение повторено без поправки.
+- The Library of Alexandria was one of the largest libraries of the ancient world, but its funding was cut. || Заблуждение не названо.
+- Many historians have studied the reasons why scholars left the city of Alexandria. || Нет ни заблуждения, ни поправки.
+
+=== rhs-29 | 2
+P: • Ghost nets are fishing nets that have been lost or left in the ocean.
+• They continue to trap fish, turtles, and seals.
+• Some companies collect the nets.
+• The nets are melted and made into thread for carpets and swimsuits.
+Q: The student wants to describe a solution to the problem of ghost nets. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Some companies collect ghost nets, which trap sea animals, and turn them into thread for carpets and swimsuits. || Есть и проблема, и что с ней делают.
+- Ghost nets, which are fishing nets that have been lost or left in the ocean, continue to trap fish, turtles, and seals. || Только проблема.
+- Some carpets and swimsuits are made from thread that was once used for other purposes. || О сетях в море не сказано.
+- Fishing nets that are lost in the ocean are known as ghost nets. || Только определение.
+
+=== rhs-30 | 2
+P: • Architect Diébédo Francis Kéré was born in Gando, a village in Burkina Faso.
+• He designed a primary school for the village, which was completed in 2001.
+• Its walls are made of local clay bricks.
+• A raised metal roof lets hot air escape.
+• Villagers helped to build it.
+Q: The student wants to explain how the school's design suits a hot climate. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Kéré's school in Gando has a raised metal roof that allows hot air to escape. || Деталь проекта прямо связана с жарой.
+- Kéré designed a primary school for Gando, the village in Burkina Faso where he was born. || О климате и устройстве не сказано.
+- Villagers helped to build Kéré's school, whose walls are made of local clay bricks. || Связи с жарой не названо.
+- Kéré's primary school in Gando, which was completed in 2001, has a metal roof and clay walls. || Детали есть, но не сказано, чем они помогают в жару.
+
+=== rhs-31 | 2
+P: • Leafcutter ants cut pieces of leaves and carry them to their nests.
+• They do not eat the leaves.
+• They use the leaves to grow a fungus.
+• The fungus is their main food.
+• Humans began farming about 12,000 years ago.
+• Ants have been growing fungus for about 50 million years.
+Q: The student wants to emphasize how long ago ants began to farm compared with humans. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Ants have been growing fungus for about 50 million years, whereas humans began farming only about 12,000 years ago. || Два срока сопоставлены напрямую.
+- Leafcutter ants do not eat the leaves they collect but use them to grow a fungus, which is their main food. || О времени не сказано.
+- Humans, who began farming about 12,000 years ago, are not the only animals that grow their own food. || Срок для муравьёв не назван.
+- Ants have been growing fungus, their main food, for about 50 million years. || Сравнения с людьми нет.
+
+=== rhs-32 | 3
+P: • Some economists argue that raising the minimum wage reduces employment.
+• In 1992, New Jersey raised its minimum wage, but neighboring Pennsylvania did not.
+• David Card and Alan Krueger surveyed fast-food restaurants in both states.
+• They found no drop in employment in New Jersey relative to Pennsylvania.
+• Later researchers using different data reached mixed conclusions.
+Q: The student wants to present Card and Krueger's finding while acknowledging that the question remains open. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Card and Krueger found that employment in New Jersey did not drop relative to Pennsylvania after a 1992 wage increase, though later studies have reached mixed conclusions. || Есть и результат, и оговорка о спорности.
+- Card and Krueger surveyed restaurants in New Jersey, which raised its minimum wage in 1992, and in Pennsylvania, which did not. || Метод без результата и без оговорки.
+- Some economists argue that raising the minimum wage reduces employment, but Card and Krueger's survey of fast-food restaurants in New Jersey and in neighboring Pennsylvania found no such effect. || Нет указания, что вопрос открыт и после них.
+- Researchers have reached mixed conclusions about whether raising the minimum wage reduces employment. || Находка Карда и Крюгера не названа.
+
+=== rhs-33 | 3
+P: • Fado is a style of Portuguese song.
+• Its lyrics often express longing.
+• Singer Amália Rodrigues (1920–1999) brought fado to audiences around the world.
+• She set works by major Portuguese poets to music.
+• Some traditional fans objected to this practice.
+Q: The student wants to explain why Rodrigues was a controversial figure as well as a celebrated one. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Rodrigues brought fado to the world, but her settings of works by major poets drew objections from some traditional fans. || Есть и слава, и причина споров.
+- Rodrigues, who brought fado to audiences around the world, set works by major Portuguese poets to music. || О недовольстве не сказано.
+- Some traditional fans of fado objected when singers set works by major poets to music. || О славе Родригеш ни слова.
+- Fado, a style of Portuguese song whose lyrics often express longing, became known around the world through Rodrigues. || Причины споров нет.
+
+=== rhs-34 | 3
+P: • Vera Rubin was an American astronomer.
+• In the 1970s, she measured how fast stars orbit the centers of galaxies.
+• She expected stars far from the center to move more slowly than those near it.
+• She found that they move just as fast.
+• The result suggested that galaxies contain a great deal of unseen matter.
+Q: The student wants to emphasize that Rubin's result was unexpected and explain why it mattered. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Contrary to Rubin's expectations, distant stars orbit as fast as those near a galaxy's center, a sign that galaxies hold much unseen matter. || Есть и неожиданность, и значение.
+- Rubin expected stars far from a galaxy's center to orbit more slowly than those near it, but she found that they move just as fast. || Неожиданность есть, значения нет.
+- Rubin's measurements in the 1970s suggested that galaxies contain a great deal of unseen matter. || Значение есть, неожиданности нет.
+- In the 1970s, the American astronomer Vera Rubin measured how fast stars orbit the centers of galaxies. || Только метод.
+
+=== rhs-35 | 3
+P: • A team analyzed pots from a 7,000-year-old site in Poland.
+• The pots were full of small holes.
+• Some archaeologists had guessed that they were lamps or flame covers.
+• The team found traces of milk fat in the clay.
+• The pots were probably used to strain cheese.
+Q: The student wants to describe the evidence that led the team to its conclusion. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Traces of milk fat in the clay led the team to conclude that the pots had probably been used to strain cheese. || Названы и улика, и вывод из неё.
+- The team concluded that the pots, which are 7,000 years old, were probably used to strain cheese. || Вывод без улики.
+- The pots found in Poland, which some archaeologists had taken for lamps, were full of small holes. || Нет вывода команды.
+- The team analyzed 7,000-year-old pots that other archaeologists had guessed were lamps or flame covers. || Нет ни улики, ни вывода.
+
+=== rhs-36 | 3
+P: • Toni Morrison published her novel "Beloved" in 1987.
+• It was inspired by the life of Margaret Garner, who escaped slavery in 1856.
+• Morrison read a newspaper article about Garner while editing another book.
+• She chose not to research Garner's life further.
+• She said that she wanted to invent the character's thoughts freely.
+Q: The student wants to explain a decision that Morrison made in writing "Beloved." Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Wanting to invent her character's thoughts freely, Morrison chose not to research Garner's life beyond the article she had read. || Есть и решение, и его причина.
+- Morrison's novel "Beloved," published in 1987, was inspired by the life of Margaret Garner, who escaped slavery in 1856. || Источник, а не решение.
+- Morrison read a newspaper article about Margaret Garner while she was editing another book. || Случайная находка, а не решение.
+- Morrison did not know everything about the life of Margaret Garner, who inspired her novel "Beloved." || Не сказано, что это был выбор, и почему.
+
+=== rhs-37 | 3
+P: • Beavers build dams that turn streams into ponds.
+• Farmers often remove the dams because the ponds flood fields.
+• The ponds slow wildfires and store water during droughts.
+• In one valley, farmers installed pipes that lower the ponds without destroying the dams.
+Q: The student wants to argue that farmers and beavers can coexist. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ In one valley, pipes that lower the ponds protect farmers' fields from flooding while leaving the beavers' dams in place. || Поля не затоплены, плотины целы: это и есть сосуществование.
+- Beaver ponds slow wildfires and store water during droughts, but they also flood farmers' fields. || Польза и вред без решения.
+- Farmers often remove beaver dams because the ponds behind them flood fields, even though those ponds slow wildfires and store water during droughts. || Это конфликт, а не сосуществование.
+- Beavers build dams that turn streams into ponds, which can flood the fields of nearby farmers. || Только проблема.
+
+=== rhs-38 | 3
+P: • The Voynich manuscript dates from the early 1400s.
+• It is written in an unknown script.
+• Some researchers think that it is an elaborate hoax.
+• Others note that its words follow patterns found in real languages.
+• No one has been able to read it.
+Q: The student wants to present evidence against the view that the manuscript is a hoax. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Though some call it a hoax, the Voynich manuscript contains words that follow patterns found in real languages. || Закономерности настоящих языков — довод против подделки.
+- The Voynich manuscript is written in an unknown script, and no one has been able to read it. || Это скорее в пользу версии о подделке.
+- Some researchers think that the Voynich manuscript, which dates from the early 1400s, is an elaborate hoax. || Это сам взгляд, а не довод против.
+- Researchers disagree about whether the Voynich manuscript, which no one can read, is an elaborate hoax. || О споре сказано, а довода нет.
+
+=== rhs-39 | 3
+P: • Jazz musician Hazel Scott hosted a television program in 1950.
+• She was one of the first Black Americans to host her own national program.
+• She refused to perform for segregated audiences.
+• In 1950, she testified before Congress to deny accusations about her politics.
+• Her program was canceled a week later.
+Q: The student wants to suggest that Scott's testimony harmed her career. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Just one week after Scott testified before Congress in 1950, her national television program was canceled. || Близость двух событий намекает на связь.
+- In 1950, Scott both hosted a national television program and testified before Congress. || Последствий не видно.
+- Scott, who refused to perform for segregated audiences, was one of the first Black Americans to host a national program. || О показаниях не сказано.
+- Scott testified before Congress in 1950 in order to deny accusations about her politics. || О вреде карьере не сказано.

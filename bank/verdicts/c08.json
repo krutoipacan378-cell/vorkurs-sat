@@ -1,0 +1,160 @@
+[
+ {
+  "id": "fss-34",
+  "hash": "60dee730fb9f",
+  "answer": "B",
+  "also": [
+   "A"
+  ],
+  "note": "The leaves of a tree found only on one island are themselves found only there, so the opening modifier can logically describe 'the leaves' in A."
+ },
+ {
+  "id": "wic-52",
+  "hash": "cb5b9f8e541c",
+  "answer": "C",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "cet-15",
+  "hash": "e47a98dd143b",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "rhs-35",
+  "hash": "16bf97ef427e",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "fss-37",
+  "hash": "deeb2d98ee1a",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "tsp-42",
+  "hash": "14b692ec8021",
+  "answer": "C",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "bnd-52",
+  "hash": "c015c3a2022f",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "wic-73",
+  "hash": "fd5dbfc127ca",
+  "answer": "C",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "trn-20",
+  "hash": "ab55e49252a8",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "wic-57",
+  "hash": "cff655e404a6",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "rhs-26",
+  "hash": "17f9f5372654",
+  "answer": "C",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "cet-19",
+  "hash": "c83b7d6eeea3",
+  "answer": "C",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "bnd-59",
+  "hash": "cf1b3d5a531f",
+  "answer": "B",
+  "also": [
+   "D"
+  ],
+  "note": "'My family recipe for lentil soup' is fully grammatical, with 'family' as an attributive noun, so D also works."
+ },
+ {
+  "id": "bnd-45",
+  "hash": "86175d8eee06",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "bnd-64",
+  "hash": "90ac61cc2072",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "fss-29",
+  "hash": "3a7f099af4fd",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "ceq-11",
+  "hash": "7977b2bc7e13",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "trn-26",
+  "hash": "f01c9b7404dc",
+  "answer": "C",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "wic-69",
+  "hash": "5c415dbc089d",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "tsp-30",
+  "hash": "7a869adf1af5",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "inf-25",
+  "hash": "5094bdeb2032",
+  "answer": "C",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "tsp-26",
+  "hash": "5564b2363ec9",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ }
+]

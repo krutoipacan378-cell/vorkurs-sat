@@ -1,0 +1,158 @@
+[
+ {
+  "id": "fss-31",
+  "hash": "260df4c868be",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "bnd-65",
+  "hash": "dd28232cb0f1",
+  "answer": "C",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "tsp-33",
+  "hash": "f4b3224e0b1d",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "cet-26",
+  "hash": "bc38856933e2",
+  "answer": "A",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "wic-47",
+  "hash": "d5100c1f5923",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "wic-53",
+  "hash": "59ebcee38c7b",
+  "answer": "A",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "trn-49",
+  "hash": "5dba376ddc9c",
+  "answer": "C",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "cid-19",
+  "hash": "f4f797ec619d",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "trn-51",
+  "hash": "9d81d97d7ee9",
+  "answer": "C",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "trn-44",
+  "hash": "817ff3bd2301",
+  "answer": "C",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "wic-78",
+  "hash": "903b72081ce1",
+  "answer": "A",
+  "also": [
+   "B"
+  ],
+  "note": "'Lamented' is also defensible: the rest of the sentence says many new words once offended schoolteachers but now pass without notice, which fits new words being lamented in every generation."
+ },
+ {
+  "id": "rhs-22",
+  "hash": "a7ef6106a6c7",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "wic-65",
+  "hash": "9bfe22fb548a",
+  "answer": "C",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "trn-45",
+  "hash": "9f8a660e1d43",
+  "answer": "C",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "fss-42",
+  "hash": "79d54ce371d3",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "rhs-34",
+  "hash": "797119acf693",
+  "answer": "A",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "tsp-49",
+  "hash": "620a1638df03",
+  "answer": "A",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "tsp-27",
+  "hash": "415686c2b609",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "bnd-73",
+  "hash": "8dcac34af596",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "bnd-77",
+  "hash": "8097c328bb2f",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "wic-36",
+  "hash": "a45e0737c7d6",
+  "answer": "A",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "ctc-10",
+  "hash": "0feae7ed9a83",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ }
+]

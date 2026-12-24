@@ -1,0 +1,156 @@
+[
+ {
+  "id": "bnd-49",
+  "hash": "5cbe426ab520",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "tsp-38",
+  "hash": "706d11f053e3",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "wic-40",
+  "hash": "b829e31610ad",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "inf-35",
+  "hash": "038f60d42772",
+  "answer": "C",
+  "also": [],
+  "note": "The passage contradicts itself: the speakers are introduced as monolingual in Language A, yet the speakers of both languages are then tested in English."
+ },
+ {
+  "id": "fss-43",
+  "hash": "cb311f557833",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "fss-52",
+  "hash": "2f8a529611a6",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "inf-30",
+  "hash": "388aaef9a346",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "wic-37",
+  "hash": "3fe92753fd30",
+  "answer": "A",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "bnd-42",
+  "hash": "5db475319768",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "rhs-39",
+  "hash": "073bdf73964e",
+  "answer": "C",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "cet-30",
+  "hash": "6fce31c297cc",
+  "answer": "A",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "trn-39",
+  "hash": "37d59c9ad908",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "cet-31",
+  "hash": "9616aacf594a",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "inf-36",
+  "hash": "0caf41c1795b",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "ceq-16",
+  "hash": "d8850f76e9ce",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "bnd-40",
+  "hash": "13bc4d4b65e2",
+  "answer": "A",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "wic-34",
+  "hash": "6c8a5805cc05",
+  "answer": "A",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "ctc-15",
+  "hash": "81d85a97d3d5",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "inf-21",
+  "hash": "f74d7e6f0346",
+  "answer": "A",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "cet-32",
+  "hash": "5c2f0e317b43",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "tsp-39",
+  "hash": "a0d7641b1a78",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "rhs-16",
+  "hash": "c8a061b54f3c",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ }
+]

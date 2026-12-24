@@ -1,0 +1,156 @@
+[
+ {
+  "id": "inf-15",
+  "hash": "44e4cf5f8779",
+  "answer": "A",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "inf-29",
+  "hash": "40e489ef64fa",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "cid-20",
+  "hash": "b44f25596464",
+  "answer": "C",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "cet-14",
+  "hash": "00867284c945",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "tsp-32",
+  "hash": "5a1aeaae9e52",
+  "answer": "A",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "trn-54",
+  "hash": "f2e6c6fca2e7",
+  "answer": "C",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "bnd-28",
+  "hash": "1cd1afde80f0",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "tsp-48",
+  "hash": "bdfbb67d59a0",
+  "answer": "A",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "wic-50",
+  "hash": "d0f9dc989fb8",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "tsp-51",
+  "hash": "e99740e498b8",
+  "answer": "A",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "ceq-08",
+  "hash": "ae2388b4ec2d",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "trn-30",
+  "hash": "8f519c4ff877",
+  "answer": "A",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "fss-45",
+  "hash": "b4e9faf86c69",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "cid-17",
+  "hash": "e72789afd83c",
+  "answer": "A",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "cet-36",
+  "hash": "1d4bd9be440b",
+  "answer": "A",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "fss-49",
+  "hash": "1008b68d3636",
+  "answer": "C",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "rhs-14",
+  "hash": "3f7f2d68f1c5",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "inf-24",
+  "hash": "92fdcbc17cbd",
+  "answer": "C",
+  "also": [],
+  "note": "Factual error: 5,500 years is the age of the oldest known leather shoe (Areni-1), while plant-fiber sandals such as those from Fort Rock are about 9,000-10,000 years old, so 'oldest known shoes' is wrong; the answer is unaffected."
+ },
+ {
+  "id": "cid-36",
+  "hash": "48e78df846be",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "tsp-21",
+  "hash": "7df5b2bf116b",
+  "answer": "C",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "tsp-41",
+  "hash": "a67d35517b69",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "cet-20",
+  "hash": "7312d93ffdc7",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ }
+]

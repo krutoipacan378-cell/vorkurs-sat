@@ -1,0 +1,315 @@
+=== tsp-20 | 1
+P: Most people think of moss as a soft green carpet, but it is also a careful record keeper. Moss has no roots, so it takes in water and minerals directly from the air. By testing moss from city walls, scientists can learn which streets have the dirtiest air without installing a single machine.
+Q: Which choice best states the main purpose of the text?
++ To explain how a plant can be used to study pollution || Мох впитывает всё из воздуха, и по нему видно, где воздух грязнее.
+- To describe how moss spreads across city walls || Как мох растёт по стенам, не рассказано.
+- To argue that cities should plant more moss in order to clean the air || Мох измеряет загрязнение, о посадках и очистке речи нет.
+- To compare moss with plants that have roots || Корни упомянуты лишь для объяснения, сравнения нет.
+
+=== tsp-21 | 1
+P: The following text is from a short story about a boy named Kofi.
+
+Kofi practiced his speech for the mirror, then for the cat, then for the row of cabbages behind the house. The mirror looked worried. The cat left. <u>Only the cabbages stayed to the end, and he bowed to them.</u> Tomorrow there would be two hundred people, and he hoped that at least some of them would be like the cabbages.
+Q: Which choice best describes the function of the underlined sentence in the text as a whole?
++ It humorously presents the cabbages as Kofi's best audience so far. || Зеркало «тревожится», кот ушёл, а капуста «дослушала» — это шутка о лучших слушателях.
+- It shows that Kofi has forgotten part of his speech. || О забытых словах не сказано.
+- It explains why Kofi was asked to give a speech to two hundred people. || Почему он выступает, не объяснено.
+- It suggests that Kofi would rather work in the garden than speak. || Кофи хочет выступить хорошо, о работе в саду речи нет.
+
+=== tsp-22 | 1
+P: In 1900, a traveler crossing the plains might have seen no bison for weeks. A century earlier, herds had been so large that they took days to pass. Hunting had reduced tens of millions of animals to fewer than a thousand. Today, thanks to breeding programs and protected land, several hundred thousand bison live in North America.
+Q: Which choice best describes the overall structure of the text?
++ It describes the near disappearance of a species and then notes its partial recovery. || Сначала миллионы сократились до тысячи, затем сказано о нынешних сотнях тысяч.
+- It compares two methods of protecting a species and then recommends one. || Методы не сравниваются.
+- It presents a traveler's account of a species and then questions its accuracy. || Путешественник условный, его слова не проверяют.
+- It explains how a species hunts and then describes where it lives today. || Охотились на бизонов, а не они.
+
+=== tsp-23 | 1
+P: Why do flamingos stand on one leg? Some scientists have suggested that the birds do it to keep warm, since a leg tucked into feathers loses less heat. Others have found that a flamingo on one leg uses almost no muscle power to stay upright. The posture that looks so tiring to us may be the bird's way of resting.
+Q: Which choice best states the main purpose of the text?
++ To present possible explanations for an animal's behavior || Даны два объяснения позы: тепло и экономия сил.
+- To describe where flamingos build their nests || О гнёздах не сказано.
+- To show that scientists have misunderstood how flamingos stay warm || Версия о тепле не опровергнута.
+- To persuade readers that standing on one leg is good exercise || О людях и упражнениях речи нет.
+
+=== tsp-24 | 1
+P: The city of Venice stands on wood. More than a thousand years ago, builders drove millions of tree trunks deep into the mud of the lagoon and set stone foundations on top of them. <u>One might expect the trunks to have rotted long ago.</u> But the mud contains almost no oxygen, and without oxygen the organisms that cause rot cannot survive.
+Q: Which choice best describes the function of the underlined sentence in the text as a whole?
++ It states a reasonable assumption that the next sentence shows to be mistaken. || Ждёшь гниения, а следующая фраза объясняет, почему его нет.
+- It offers evidence that Venice is slowly sinking into the lagoon. || О погружении города не сказано.
+- It explains why builders chose wood instead of stone for the city's foundations. || Причина выбора дерева не названа.
+- It describes a problem that builders solved by adding oxygen to the mud. || Кислорода в иле, наоборот, почти нет.
+
+=== tsp-25 | 1
+P: The following text is from a novel. Hana has just moved to a new city.
+
+On the first evening Hana learned the names of the streets. On the second she learned which bakery threw out its bread at nine. By the end of the week a man at the bus stop had nodded to her, and she carried the nod home as carefully as if it had been made of glass.
+Q: Which choice best describes the main purpose of the text?
++ To show how a newcomer gradually begins to feel connected to a place || Улицы, пекарня, кивок незнакомца: она понемногу обживается.
+- To explain why a character decided to leave her hometown || О прежнем доме ничего не сказано.
+- To describe a disagreement between two strangers || Незнакомец просто кивнул.
+- To suggest that a character is unwilling to explore the place she has moved to || Она с первого вечера изучает город.
+
+=== tsp-26 | 1
+P: A sundial tells time only when the sun shines. For cloudy days and long nights, the ancient Egyptians used water clocks: stone bowls with a small hole near the bottom. As the water dripped out, its falling surface passed a series of lines carved inside the bowl, each marking an hour.
+Q: Which choice best describes the overall structure of the text?
++ It identifies a limitation of one device and then describes another that overcame it. || Солнечные часы не работают ночью, а водяные работают.
+- It tells the story of an inventor and then explains how the inventor became known. || Изобретатель не назван.
+- It lists several ancient devices and then argues that sundials were the most accurate. || Точность устройств не сравнивается.
+- It describes how a device was carved and then explains why the Egyptians stopped using it. || Об отказе от устройства не сказано.
+
+=== tsp-27 | 1
+P: Many hikers carry a whistle but do not know how to use it. The rule is simple: three short blasts, a pause, then three more. <u>Any signal repeated in threes is widely understood as a call for help.</u> A shout fades quickly and tires the voice, but a whistle can be heard far away for as long as a person can breathe.
+Q: Which choice best describes the function of the underlined sentence in the text as a whole?
++ It gives the reason for the instructions in the previous sentence. || Три свистка нужны потому, что тройной сигнал значит просьбу о помощи.
+- It warns hikers against relying on a whistle. || Текст советует свисток.
+- It describes a situation in which a whistle would be less useful than a shout. || Дальше сказано, что свисток лучше крика.
+- It introduces a debate about the best way to call for help. || Спора нет.
+
+=== tsp-28 | 1
+P: When the town of Greensburg, Kansas, was destroyed by a tornado in 2007, its residents faced a choice about how to rebuild. They decided to make the town a model of energy efficiency. New public buildings were designed to use as little power as possible, and wind turbines now supply the town with electricity.
+Q: Which choice best states the main purpose of the text?
++ To describe how a town responded to a disaster || После торнадо город отстроили энергоэффективным.
+- To explain what causes tornadoes to form || О причинах торнадо не сказано.
+- To argue that wind turbines should be able to survive tornadoes || О прочности турбин речи нет.
+- To compare the costs of several sources of electricity || Стоимость не сравнивается.
+
+=== tsp-29 | 1
+P: The following text is from a poem.
+
+The river has no time for me.
+It's late, it's late, it has to go.
+It takes the bridge's shadow, free,
+And yesterday's last bit of snow.
+I stand and wave. It doesn't mind.
+It never learned to look behind.
+Q: Which choice best describes the main purpose of the text?
++ To portray a river as a traveler too hurried to notice the speaker || Река спешит, не замечает говорящего и не оглядывается.
+- To warn readers about the dangers of melting snow || Опасности снега не упомянуты.
+- To explain how the speaker learned to cross a river safely by using a bridge || Говорящий только стоит и машет.
+- To express the speaker's anger that a bridge has fallen || Мост стоит, гнева нет.
+
+=== tsp-30 | 1
+P: Cooks have long salted eggplant before frying it, believing that salt draws out a bitter juice. Modern eggplants, however, have been bred to be far less bitter than those of the past. Salting is still useful, but for another reason: it collapses the vegetable's spongy flesh, so that it soaks up less oil.
+Q: Which choice best describes the overall structure of the text?
++ It presents a traditional reason for a practice and then offers a different reason for continuing it. || Раньше солили от горечи, теперь — чтобы впитывалось меньше масла.
+- It describes a traditional recipe and then lists several mistakes that modern cooks tend to make when following it. || Рецепта и списка ошибок нет.
+- It explains how a vegetable was bred and then criticizes the result. || Критики новых сортов нет.
+- It compares salted and unsalted dishes and then asks readers to choose between them. || Выбор читателю не предлагают.
+
+=== tsp-31 | 1
+P: Octopuses at one aquarium kept going missing at night and turning up in other tanks. Staff members set up a camera and found that the animals were lifting the lids, crossing the floor, and helping themselves to the crabs next door. <u>The lids now have locks.</u> So far, only one octopus has learned to open them.
+Q: Which choice best describes the function of the underlined sentence in the text as a whole?
++ It describes the staff's response to what the camera revealed. || Камера показала побеги, и на крышки поставили замки.
+- It explains how the staff first noticed the problem. || Сначала заметили пропажи, а замки появились потом.
+- It shows that the aquarium no longer keeps crabs. || О крабах после этого не сказано.
+- It suggests that the staff doubted what the camera had recorded about the octopuses. || Замки поставили именно потому, что записи поверили.
+
+=== tsp-32 | 2
+P: Dictionaries are often imagined as judges, ruling on which words are correct. The editors who write them describe their work differently. They read newspapers, novels, menus, and messages, collecting examples of how people actually use words, and they add a word when the examples pile up. <u>A dictionary, one editor has said, is less a courtroom than a mirror.</u>
+Q: Which choice best describes the function of the underlined sentence in the text as a whole?
++ It restates in figurative terms the contrast developed in the text. || Суд — это образ судьи из начала, зеркало — сбор реального употребления.
+- It introduces a criticism of the way in which editors collect examples. || Критики редакторов нет.
+- It gives an example of a word that was recently added to a dictionary. || Новых слов в тексте не названо.
+- It concedes that dictionaries sometimes rule on which words are correct. || Фраза отвергает эту роль, а не признаёт её.
+
+=== tsp-33 | 2
+P: The following text is from a novel. Mrs. Abara runs a small tailoring shop.
+
+A customer who asked Mrs. Abara for her opinion received it. A customer who did not ask received it also, but folded into a compliment, the way one hides a pill in jam. "With shoulders like yours, madam," she would say, holding up the yellow silk at arm's length, "why trouble with yellow?"
+Q: Which choice best states the main purpose of the text?
++ To illustrate how a character manages to be frank without giving offense || Своё мнение она прячет в комплимент, как таблетку в варенье.
+- To show that a character's customers have begun to distrust her advice || Реакция покупателей не описана.
+- To explain why a character prefers some fabrics to others || Жёлтый шёлк — лишь пример разговора.
+- To describe how a character learned the skills she needed to open a tailoring shop || О том, как она училась, не сказано.
+
+=== tsp-34 | 2
+P: To find out whether plants "hear," researchers played recordings of a caterpillar's chewing near one group of seedlings and left a second group in silence. When real caterpillars were later placed on both groups, the first produced more of the bitter chemicals that drive insects away. Recordings of wind and birdsong had no such effect.
+Q: Which choice best describes the overall structure of the text?
++ It poses a question and then describes an experiment that addresses it. || Вопрос: «слышат» ли растения. Дальше опыт и его результат.
+- It describes a common belief and then explains why scientists reject it. || Отвергнутого убеждения нет, опыт скорее подтверждает идею.
+- It introduces two theories and then shows that both of them are supported by the same experiment. || Двух теорий в тексте нет.
+- It reports an accidental discovery and then lists its practical uses. || Опыт спланирован, применения не названы.
+
+=== tsp-35 | 2
+P: We usually credit cities with producing new ideas, and for good reason: patents, theaters, and universities cluster there. But crowding alone does not make people inventive. <u>In the eighteenth century, some of Europe's largest cities produced almost nothing new, while small towns with busy markets and open guilds were full of experiment.</u> What matters, historians now suggest, is how easily strangers can talk to one another.
+Q: Which choice best describes the function of the underlined sentence in the text as a whole?
++ It provides historical evidence for the claim made in the previous sentence. || Большие города без нового и живые городки показывают, что дело не в тесноте.
+- It explains why patents and universities tend to cluster in cities. || Это сказано раньше и не объясняется.
+- It describes the methods that historians used to measure how inventive a town was. || Методы историков не описаны.
+- It presents an objection that the final sentence answers. || Последняя фраза развивает мысль, а не отвечает на возражение.
+
+=== tsp-36 | 2
+P: Salt was once so valuable that towns were built around it and wars were fought over it. Then, in the nineteenth century, refrigeration gave cooks another way to keep meat from spoiling, and deep mining made salt cheap. A substance that had shaped empires became something to leave in a shaker on the table.
+Q: Which choice best states the main purpose of the text?
++ To trace a change in the importance of a common substance || Соль прошла путь от причины войн до солонки на столе.
+- To argue that refrigeration was the most important invention of the nineteenth century || Изобретения не сравниваются по важности.
+- To explain how salt keeps meat from spoiling || Как соль сохраняет мясо, не объяснено.
+- To describe the lives of the people who worked in deep salt mines || О жизни шахтёров ничего нет.
+
+=== tsp-37 | 2
+P: The following text is from a short story. Julian has been asked to water his neighbor's plants.
+
+There were forty-one of them. Julian had said yes before he counted. They stood on the sills, the stairs, the piano; one hung in the shower like a guest who had misunderstood. Each had a card in a tiny, firm hand. "I drink on Tuesdays," said the fern. "Do not let the others tell you about me," said the cactus.
+Q: Which choice best describes the function of the quoted cards in the text as a whole?
++ They convey the neighbor's playful way of thinking about her plants. || Растения «говорят» от первого лица: соседка относится к ним с юмором.
+- They reveal that the neighbor does not trust Julian to care for her plants. || Карточки шутливые, недоверия в них нет.
+- They explain why Julian agreed to help his neighbor. || Он согласился раньше, чем увидел карточки.
+- They show that Julian has already made a mistake in watering the plants. || Поливать он ещё не начал.
+
+=== tsp-38 | 2
+P: Biologist Lena Voss wanted to know how ants find their way home across bare sand. She let foraging ants walk out from the nest, then lengthened the legs of some with tiny stilts and shortened those of others. The ants on stilts walked past the nest; those with short legs stopped too soon. The ants, it seems, had been counting their steps.
+Q: Which choice best describes the function of the final sentence in the text as a whole?
++ It offers an interpretation of the results just described. || Одни прошли дальше, другие остановились раньше: значит, муравьи считают шаги.
+- It identifies a flaw in the design of the experiment. || Ошибки в опыте не названы.
+- It states the question that the experiment was meant to answer. || Вопрос задан в первой фразе.
+- It describes a second experiment that produced different results. || Второго опыта нет.
+
+=== tsp-39 | 2
+P: A map of the London Underground is famously wrong. Stations that look evenly spaced may be a few hundred meters or several kilometers apart, and the river bends where the real river does not. When engineering draftsman Harry Beck drew the first version in 1931, he had realized that a passenger underground does not care about distance. She wants to know where to change trains.
+Q: Which choice best states the main purpose of the text?
++ To explain why a map's inaccuracies make sense for the people who use it || Расстояния искажены, но пассажиру нужны пересадки, а не километры.
+- To encourage passengers to use a more accurate map || Текст оправдывает карту, а не критикует.
+- To describe how engineers decided where to place the stations of the Underground || Речь о карте, а не о строительстве.
+- To suggest that Beck was unfamiliar with the geography of London || Неточности он сделал сознательно.
+
+=== tsp-40 | 2
+P: Some historians describe the medieval village as a place where nothing changed. The court rolls of one English manor suggest otherwise. Over sixty years they record land sold and resold, a mill built and burned, a widow who bought out three neighbors, and a man fined for letting his pigs wander through all of it.
+Q: Which choice best describes the overall structure of the text?
++ It presents a view of the past and then describes evidence that challenges it. || Взгляд «ничего не менялось» и записи, которые ему противоречат.
+- It summarizes a historical document and then doubts whether it is genuine. || В подлинности записей не сомневаются.
+- It introduces a historical figure and then recounts the main events of her life. || Вдова упомянута лишь в одном примере.
+- It describes a legal custom of the Middle Ages and then explains how that custom came to be abandoned. || Об отмене обычая не сказано.
+
+=== tsp-41 | 2
+P: Noise in the ocean has roughly doubled every ten years since the 1960s in some regions, largely because of shipping. For whales, which find food and mates by sound, the effect is something like fog. <u>A blue whale that could once be heard across a thousand kilometers may now be audible across only a hundred.</u> Slowing ships down, even slightly, makes them much quieter.
+Q: Which choice best describes the function of the underlined sentence in the text as a whole?
++ It illustrates the extent of a problem introduced earlier. || Тысяча и сто километров показывают, насколько шум мешает китам.
+- It proposes a way to reduce the harm caused by shipping. || Решение предлагает следующая фраза.
+- It explains how whales use sound to find food. || Как именно они ищут пищу, здесь не сказано.
+- It casts doubt on the comparison made in the previous sentence. || Она подтверждает сравнение с туманом.
+
+=== tsp-42 | 2
+P: The following text is from a poem about an old coat.
+
+It kept my father from the rain
+And now it keeps the rain from me.
+The left-hand pocket holds a train
+Ticket from nineteen fifty-three.
+I've never asked where he had gone.
+I put it back. I put it on.
+Q: Which choice best describes the main purpose of the text?
++ To suggest the speaker's quiet bond with a parent through an inherited object || Пальто отца греет говорящего, билет он бережно возвращает в карман.
+- To describe the speaker's plan to repeat a journey that a parent once made || Он даже не спросил, куда ездил отец.
+- To express frustration that a parent kept a secret || Раздражения нет, он просто кладёт билет обратно.
+- To explain how the speaker came to buy an old coat || Пальто досталось от отца.
+
+=== tsp-43 | 2
+P: In most hospitals, a patient's chart is written for other doctors, in terms the patient may not understand. Several hospitals have begun an experiment: patients can now read everything their doctors write. Doctors feared a flood of worried calls. Instead, many patients caught mistakes, remembered instructions, and took their medicine more regularly.
+Q: Which choice best describes the overall structure of the text?
++ It describes a usual practice, introduces a change to it, and reports the results. || Обычная карта, доступ для пациентов, итоги.
+- It presents a medical condition, lists its causes, and recommends a treatment. || Болезнь не описывается.
+- It introduces a debate among patients, explains each side, and takes a position. || Спора среди пациентов нет.
+- It tells the story of one patient, describes a mistake in her chart, and explains how doctors corrected it. || Отдельной пациентки в тексте нет.
+
+=== tsp-44 | 3
+P: It has become customary to say that the photograph freezes time. The phrase flatters the photographer and misleads everyone else. A shutter open for a sixtieth of a second does not stop the world; it lets a sixtieth of a second of it in. <u>What we call a frozen instant is a short pile of instants, pressed flat.</u> Look closely at any portrait from the 1850s, when an exposure could last for many seconds, and you can see the pile.
+Q: Which choice best describes the function of the underlined sentence in the text as a whole?
++ It replaces a familiar description with one the author considers more accurate. || Вместо «застывшего мига» — стопка мгновений, сжатая в плоскость.
+- It acknowledges the strongest evidence in favor of a familiar description. || Автор спорит с привычной фразой, доводов за неё не даёт.
+- It defines a technical term used by photographers in the 1850s. || Это образ автора, а не термин эпохи.
+- It explains why portraits from the 1850s required such long exposures. || Причина долгой выдержки не названа.
+
+=== tsp-45 | 3
+P: The following text is from a novel. Mr. Osterley is hosting a dinner.
+
+Mr. Osterley had the gift of agreeing with everyone at once. To the banker he sighed over taxes; to the reformer, turning only his chair, he sighed over the poor; and as it was the same sigh, and an excellent one, neither felt he had been given anything secondhand.
+Q: Which choice best states the main purpose of the text?
++ To satirize a host's skill at pleasing guests who hold opposing views || Один и тот же вздох на всех: насмешка над умением угождать обеим сторонам.
+- To convey a host's private distress about conditions in his society || Вздох — светский приём, а не настоящая боль.
+- To recount an argument between guests that a host is unable to settle || Спора между гостями нет.
+- To praise a host for persuading a banker to support a reformer's cause || Он никого не убеждает, а лишь поддакивает.
+
+=== tsp-46 | 3
+P: Ask why the dodo died out and you will usually be told that sailors ate it. Few did, to judge by the bones found in their camps; some complained that the meat was tough. The rats, pigs, and monkeys that came ashore with them were less particular. A bird that laid a single egg on open ground had no defense against animals that hunted by smell.
+Q: Which choice best describes the overall structure of the text?
++ It cites a common explanation, notes evidence against it, and offers another in its place. || Моряки съели — кости этому противоречат — виноваты завезённые звери.
+- It describes an extinct animal, explains how it lived, and suggests that it may have survived elsewhere. || О выживании додо речи нет.
+- It poses a question, considers two answers, and concludes that neither can be supported. || Второй ответ автор поддерживает.
+- It recounts a voyage, lists the animals carried on it, and describes how each of them affected the island's plants. || О растениях острова не сказано.
+
+=== tsp-47 | 3
+P: Economists like to say that a price is a signal. When frost ruins the orange crop, the price of juice rises, and shoppers who have never heard of the frost buy less, exactly as if they had. The metaphor is a good one, provided we remember that signals can be sent by accident, misread, or jammed. <u>A price tells us that something has changed; it does not tell us what.</u>
+Q: Which choice best describes the function of the underlined sentence in the text as a whole?
++ It specifies a limit on the usefulness of a comparison that the author accepts. || Метафору автор одобряет, но уточняет: цена не сообщает причину.
+- It rejects a comparison that the author introduced as widely accepted. || Автор называет метафору хорошей.
+- It summarizes how shoppers respond when the price of juice rises. || Поведение покупателей описано раньше.
+- It provides an example of a signal that was sent by accident. || Примера случайного сигнала здесь нет.
+
+=== tsp-48 | 3
+P: Translators of Homer have long been troubled by his repetitions. Dawn is rosy-fingered at every sunrise; the sea is wine-dark in calm and in storm. Many translators vary the phrases to spare the reader. But a phrase that returns unchanged is doing something: it gave the singer a moment to think, and it gave his listeners the pleasure of the expected. To vary it is to correct Homer for a fault he did not commit.
+Q: Which choice best states the main purpose of the text?
++ To defend a feature of Homer's poetry against a common practice among translators || Повторы имеют смысл, а переводчики напрасно их разнообразят.
+- To explain how Homer chose the phrases that he used to describe the sea and the dawn || Как выбирались эпитеты, не сказано.
+- To recommend that modern poets imitate the way ancient singers performed || О современных поэтах речи нет.
+- To suggest that translators have failed to notice the repetitions in Homer's poetry || Они заметили их и сознательно меняют.
+
+=== tsp-49 | 3
+P: The following text is from a novel. Clara is reading a letter from her brother.
+
+He was well; the weather was well; the horse, about which she had not asked, was extremely well. Clara read the page twice and then held it to the window, as though the trouble might be written on the back. Three sheets of good news from Edwin, who in twenty years had never filled one, could mean only that something had gone very wrong.
+Q: Which choice best describes the overall structure of the text?
++ It summarizes a message and then reveals why its reader finds it alarming. || Всё «хорошо», но три листа от молчуна Эдвина — верный знак беды.
+- It describes a character's relief at receiving news and then explains what she had feared. || Клара не успокоилась, а встревожилась.
+- It contrasts two letters and then indicates which of them the reader believes. || Письмо одно.
+- It recounts a misfortune that has befallen a character and then shows how his sister learns of it. || Что случилось, не сказано, она только догадывается.
+
+=== tsp-50 | 3
+P: Astronomers searching for life on distant planets look for oxygen, since on Earth it is made mainly by living things. The method has an awkward consequence. For the first two billion years that life existed here, the air held almost no oxygen at all. <u>An astronomer elsewhere, using our own test, would have looked at a planet full of microbes and moved on.</u>
+Q: Which choice best describes the function of the underlined sentence in the text as a whole?
++ It uses an imagined case to make a weakness in a method vivid. || Воображаемый астроном не заметил бы жизни на древней Земле — слабость метода видна сразу.
+- It proposes a new test that astronomers could use to detect microbes. || Новой проверки не предлагается.
+- It argues that life on distant planets is likely to have been overlooked by astronomers on Earth. || Речь о том, как пропустили бы нас, а не о вероятности ошибки сейчас.
+- It explains how microbes on the early Earth survived without oxygen. || О выживании микробов не говорится.
+
+=== tsp-51 | 3
+P: Nothing in the archive says who built the wall. There are receipts for the stone, a complaint about the noise, and a sketch of the gate by someone who could not draw gates. Of the masons there is one trace: on the north side, at the height of a man's knee, a line of small handprints, pressed into the mortar while it was wet, by children who must have been told not to.
+Q: Which choice best describes the function of the detail about the handprints in the text as a whole?
++ It offers an intimate glimpse of people whom the written record leaves out. || Бумаги молчат о строителях, а отпечатки детских рук живо о них напоминают.
+- It proves that the wall was constructed mainly by children. || Дети лишь оставили отпечатки, вопреки запрету.
+- It explains why someone complained about the noise of the construction. || Жалоба с отпечатками не связана.
+- It suggests that the receipts in the archive are inaccurate. || В квитанциях автор не сомневается.
+
+=== tsp-52 | 3
+P: Defenders of the open office say that it encourages conversation. In one sense they are right to be proud: when a large company removed its walls, sensors worn by employees recorded the change precisely. Face-to-face conversation fell by about seventy percent. People surrounded by listeners, it turned out, put on headphones and sent messages.
+Q: Which choice best describes the main purpose of the text?
++ To present evidence that undercuts a claim made in favor of a workplace design || Обещали больше разговоров, а их стало на 70% меньше.
+- To describe how sensors have made employees more productive || Датчики лишь измеряли, о производительности не сказано.
+- To argue that employees should be discouraged from sending messages at work || Совета автор не даёт.
+- To explain why a large company decided to remove the walls between its offices || Причина решения не названа.
+
+=== tsp-53 | 3
+P: The following text is from an essay about walking.
+
+I do not walk for my health, though I am told that it benefits. I do not walk to think, though I have been known to come home with a thought, as one comes home with a burr on one's sleeve. I walk because the road goes on, and it seems rude to let it go alone.
+Q: Which choice best describes the overall structure of the text?
++ The speaker sets aside practical reasons for an activity and then gives a whimsical one. || Здоровье и мысли отклонены, а причина шутливая: неловко отпускать дорогу одну.
+- The speaker describes the benefits of an activity and then urges others to take it up. || Призыва к другим нет.
+- The speaker recalls learning an activity and then explains why it became difficult. || О трудностях и обучении не сказано.
+- The speaker admits to disliking an activity and then lists the reasons for continuing it anyway. || Неприязни к ходьбе нет.
+
+=== tsp-54 | 3
+P: That the lute vanished because the guitar was louder is a tidy story, and a wrong one; the guitars of 1700 were hardly louder than lutes. A likelier culprit is the lute's own success. To please ever more demanding players, makers kept adding strings, until an instrument that had begun with a handful carried two dozen, and a gentleman might spend, one writer joked, most of his life in tuning it.
+Q: Which choice best states the main purpose of the text?
++ To replace a mistaken account of an instrument's decline with a more plausible one || Не громкость гитары, а лишние струны погубили лютню.
+- To describe how the lute gradually developed into the modern guitar || Лютня в гитару не превращалась, речь о её исчезновении.
+- To prove that the guitars of 1700 were better made than the lutes of the same period || Качество инструментов не сравнивается.
+- To criticize writers who made jokes about the difficulty of tuning a lute || Шутка приведена как подтверждение, а не для критики.
+
+=== tsp-55 | 2
+P: Urban foxes are bolder than their country cousins, and it is tempting to assume that the city has taught them to be. Ecologist Ravi Menon raised cubs from both places in identical pens, away from any street. <u>By six weeks of age, the cubs born to city parents already approached strange objects sooner.</u> Boldness, his results suggest, is at least partly inherited.
+Q: Which choice best describes the function of the underlined sentence in the text as a whole?
++ It reports a finding that challenges the assumption mentioned at the beginning of the text. || Лисята росли без города, но всё равно смелее: дело не только в обучении.
+- It explains why Menon decided to study foxes rather than any of the other animals that are found in cities. || Выбор животного не обсуждается.
+- It describes a difficulty that Menon encountered in raising the cubs. || Это результат, а не трудность.
+- It shows that country foxes become bolder as they grow older. || О взрослении сельских лис не сказано.
