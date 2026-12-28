@@ -20,8 +20,7 @@ const levels = (route: Route, n: number, r: Rng): Level[] => {
 
 function pickNear<T extends { level: Level }>(pool: T[], want: Level, r: Rng): T | undefined {
   if (!pool.length) return undefined;
-  const best = Math.min(...pool.map((p) => Math.abs(p.level - want)));
-  return r.pick(pool.filter((p) => Math.abs(p.level - want) === best));
+  return r.pick(nearest(pool, want));
 }
 
 export class NotEnough extends Error {}
@@ -50,7 +49,7 @@ export function rwModule(bank: Question[], used: ReadonlySet<string>, index: 1 |
 }
 
 /** Модуль Math: шаблоны не повторяются внутри теста, числа новые, трудные вопросы ближе к концу. */
-export function mathModule(route: Route, usedTpl: ReadonlySet<string>, r: Rng): Question[] {
+export function mathModule(route: Route, usedTpl: ReadonlySet<string>, r: Rng, avoid: ReadonlySet<string> = new Set()): Question[] {
   const n = LIMITS.math.n, taken = new Set<string>(), out: { t: (typeof TEMPLATES)[number]; seed: number }[] = [];
   const want = levels(route, n, r);
   let i = 0;
@@ -59,7 +58,7 @@ export function mathModule(route: Route, usedTpl: ReadonlySet<string>, r: Rng): 
     for (let k = 0; k < d.quota!; k++) {
       const lvl = want[i++]!, skill = skills[k % skills.length]!;
       const free = TEMPLATES.filter((t) => !taken.has(t.id) && !usedTpl.has(t.id) && skillById[t.skill]!.domain === d.id);
-      const exact = free.filter((t) => t.skill === skill && t.level === lvl);
+      const all = free.filter((t) => t.skill === skill && t.level === lvl), rare = all.filter((t) => !avoid.has(t.id)), exact = rare.length ? rare : all;
       const t = exact.length ? r.pick(exact) : pickNear(free.length ? free : TEMPLATES.filter((t) => !taken.has(t.id) && skillById[t.skill]!.domain === d.id), lvl, r)!;
       taken.add(t.id);
       out.push({ t, seed: newSeedFrom(r) });
@@ -93,7 +92,7 @@ export const routeAfter = (m: ModuleRun): Route =>
 /** План теста: какие секции по порядку. */
 export const sectionsOf = (kind: TestKind): Section[] => (kind === 'full' ? ['rw', 'math'] : kind === 'drill' ? [] : [kind]);
 
-function make(section: Section, index: 1 | 2, route: Route, bank: Question[], seen: ReadonlySet<string>, prev: ModuleRun[], r: Rng) {
+function make(section: Section, index: 1 | 2, route: Route, bank: Question[], seen: ReadonlySet<string>, prev: ModuleRun[], r: Rng, avoid?: string[]) {
   const lim = LIMITS[section];
   if (section === 'rw') {
     const used = new Set(seen);
@@ -101,45 +100,53 @@ function make(section: Section, index: 1 | 2, route: Route, bank: Question[], se
     return newModule('rw', index, route, rwModule(bank, used, index, route, r), lim.sec);
   }
   const usedTpl = new Set(prev.flatMap((m) => m.questions.map((q) => tplOf(q.id))));
-  return newModule('math', index, route, mathModule(route, usedTpl, r), lim.sec);
+  return newModule('math', index, route, mathModule(route, usedTpl, r, new Set(avoid)), lim.sec);
 }
 
-export function startTest(kind: 'full' | 'rw' | 'math', bank: Question[], seen: ReadonlySet<string>, now = Date.now(), seed = newSeed()): TestRun {
+export function startTest(kind: 'full' | 'rw' | 'math', bank: Question[], seen: ReadonlySet<string>, now = Date.now(), seed = newSeed(), avoid?: string[]): TestRun {
   const r = new Rng(seed), first = sectionsOf(kind)[0]!;
   // Второго модуля тоже должно хватить, иначе тест оборвётся на середине.
   if (first === 'rw' && bank.filter((q) => !seen.has(q.id)).length < LIMITS.rw.n * 2) throw new NotEnough();
-  return { id: `t${now.toString(36)}`, kind, startedAt: now, modules: [make(first, 1, 'mixed', bank, seen, [], r)], current: 0, stage: 'module' };
+  return { id: `t${now.toString(36)}`, kind, startedAt: now, modules: [make(first, 1, 'mixed', bank, seen, [], r, avoid)], current: 0, stage: 'module', ...(avoid?.length && { avoid }) };
 }
 
 /** Закрывает текущий модуль и готовит следующий шаг. */
 export function finishModule(run: TestRun, bank: Question[], seen: ReadonlySet<string>, now = Date.now(), seed = newSeed()): TestRun {
   const r = new Rng(seed), modules = run.modules.map((m, i) => (i === run.current ? { ...m, done: true } : m)), m = modules[run.current]!;
   const base = { ...run, modules };
-  const end = (): TestRun => ({ ...base, stage: 'done', finishedAt: now });
+  const end = (): TestRun => { const { avoid: _, ...rest } = base; return { ...rest, stage: 'done', finishedAt: now }; };
   if (run.kind === 'drill') return end();
   if (m.index === 1) {
-    const next = make(m.section, 2, routeAfter(m), bank, seen, modules, r);
+    const next = make(m.section, 2, routeAfter(m), bank, seen, modules, r, run.avoid);
     return { ...base, modules: [...modules, next], current: run.current + 1, stage: 'break', breakLeft: 0 };
   }
   const secs = sectionsOf(run.kind), nextSec = secs[secs.indexOf(m.section) + 1];
   if (!nextSec) return end();
-  const next = make(nextSec, 1, 'mixed', bank, seen, modules, r);
+  const next = make(nextSec, 1, 'mixed', bank, seen, modules, r, run.avoid);
   return { ...base, modules: [...modules, next], current: run.current + 1, stage: 'break', breakLeft: BREAK_SEC };
 }
 
+export interface DrillOptions { level?: Level; instant?: boolean }
+/** Самые близкие к нужной сложности; без пожелания годятся все. */
+const nearest = <T extends { level: Level }>(xs: T[], want?: Level) => {
+  if (!want || !xs.length) return xs;
+  const best = Math.min(...xs.map((x) => Math.abs(x.level - want)));
+  return xs.filter((x) => Math.abs(x.level - want) === best);
+};
+
 /** Тренировка слабых тем: поровну из каждого навыка, Math бесконечен, R&W — только новые вопросы. */
-export function startDrill(skills: string[], n: number, bank: Question[], seen: ReadonlySet<string>, now = Date.now(), seed = newSeed()): TestRun {
+export function startDrill(skills: string[], n: number, bank: Question[], seen: ReadonlySet<string>, now = Date.now(), seed = newSeed(), { level, instant }: DrillOptions = {}): TestRun {
   const r = new Rng(seed), qs: Question[] = [], taken = new Set<string>(), usedTpl = new Map<string, number>();
   for (let i = 0, miss = 0; qs.length < n && miss < skills.length; i++) {
     const skill = skills[i % skills.length]!;
     if (skillById[skill]!.section === 'math') {
-      const pool = TEMPLATES.filter((t) => t.skill === skill), least = Math.min(...pool.map((t) => usedTpl.get(t.id) ?? 0));
+      const pool = nearest(TEMPLATES.filter((t) => t.skill === skill), level), least = Math.min(...pool.map((t) => usedTpl.get(t.id) ?? 0));
       const t = r.pick(pool.filter((t) => (usedTpl.get(t.id) ?? 0) === least));
       usedTpl.set(t.id, least + 1);
       qs.push(makeMath(t.id, newSeedFrom(r), hasSpr(t.id) && r.next() < 0.25));
       miss = 0;
     } else {
-      const pool = bank.filter((q) => q.skill === skill && !seen.has(q.id) && !taken.has(q.id));
+      const pool = nearest(bank.filter((q) => q.skill === skill && !seen.has(q.id) && !taken.has(q.id)), level);
       if (!pool.length) { miss++; continue; }
       const q = r.pick(pool);
       taken.add(q.id); qs.push(q); miss = 0;
@@ -150,5 +157,5 @@ export function startDrill(skills: string[], n: number, bank: Question[], seen: 
   qs.sort((a, b) => (a.section === b.section ? 0 : a.section === 'rw' ? -1 : 1));
   const sec = qs.reduce((s, q) => s + (q.section === 'rw' ? 71 : 95), 0);
   const section = qs[0]!.section;
-  return { id: `d${now.toString(36)}`, kind: 'drill', startedAt: now, modules: [newModule(section, 1, 'mixed', qs, sec)], current: 0, stage: 'module', skills };
+  return { id: `d${now.toString(36)}`, kind: 'drill', startedAt: now, modules: [newModule(section, 1, 'mixed', qs, sec)], current: 0, stage: 'module', skills, ...(instant && { instant }) };
 }

@@ -4,10 +4,10 @@ import { fromWrongs, parseReport, pdfText, type Parsed, type Wrong } from '../li
 import { count, dayOf, nQuestions } from '../lib/format.ts';
 import { skillStats, weakSkills } from '../lib/stats.ts';
 import { setData, type BbItem, type BbReport, type State } from '../lib/store.ts';
+import { isoDay } from '../lib/today.ts';
 import { go } from './App.tsx';
 import { Icon, WeakList } from './parts.tsx';
 
-const isoDay = (t: number) => { const d = new Date(t); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
 const MODS = [['rw1', 'R&W, модуль 1'], ['rw2', 'R&W, модуль 2'], ['math1', 'Math, модуль 1'], ['math2', 'Math, модуль 2']] as const;
 
 export function Bluebook({ s, id }: { s: State; id: string }) {
@@ -91,7 +91,8 @@ function Check({ s, draft, saved, onCancel }: { s: State; draft: Parsed; saved?:
   const t = Number(total), badTotal = total !== '' && !(t >= 400 && t <= 1600 && t % 10 === 0);
   const set = (k: string, p: Partial<BbItem>) => setItems((xs) => xs.map((x) => (keyOf(x) === k ? { ...x, ...p } : x)));
   const report: BbReport = {
-    id: saved?.id ?? `b${draft.date.toString(36)}`, name: name.trim() || 'Bluebook', date: new Date(`${date || isoDay(draft.date)}T12:00`).getTime(), items,
+    // Два теста за один день не должны затирать друг друга, а повторная загрузка того же не создаёт копию.
+    id: saved?.id ?? `b${draft.date.toString(36)}-${draft.name.replace(/\D/g, '') || '0'}${draft.total ?? ''}`, name: name.trim() || 'Bluebook', date: new Date(`${date || isoDay(draft.date)}T12:00`).getTime(), items,
     ...(total !== '' && !badTotal && { total: t }), ...(t === draft.total && draft.rw !== undefined && { rw: draft.rw, math: draft.math }),
   };
   const weak = weakSkills(skillStats({ runs: s.runs, bb: [...s.bb.filter((b) => b.id !== report.id), report] }));

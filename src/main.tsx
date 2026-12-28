@@ -9,4 +9,7 @@ import '../design/components.css';
 import './app.css';
 import { App } from './ui/App.tsx';
 
+// Без сети сайт открывается из кэша. В разработке кэш только мешал бы.
+if (import.meta.env.PROD && 'serviceWorker' in navigator) addEventListener('load', () => { navigator.serviceWorker.register('./sw.js').catch(() => { /* закрытое окно или запрет: сайт работает и так */ }); });
+
 createRoot(document.getElementById('root')!).render(<StrictMode><App /></StrictMode>);

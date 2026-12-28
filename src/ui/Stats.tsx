@@ -28,7 +28,7 @@ function Skills({ stats }: { stats: SkillStat[] }) {
                     const s = by[k.id]!;
                     return (
                       <li key={k.id}>
-                        <a href={`#/train/${k.id}`} className={`skill-row ${s.all.n ? '' : 'is-new'}`}>
+                        <a href={`#/topic/${k.id}`} className={`skill-row ${s.all.n ? '' : 'is-new'}`}>
                           <span className="skill-name">{k.ru}<small className="num">{s.all.n ? nQuestions(s.all.n) : 'Ещё не решал'}</small></span>
                           <span className="meters">{s.all.n ? <><Meter t={s.app} /><Meter t={s.bb} bb /></> : <span className="meter" style={css({ '--fill': 0 })} />}</span>
                           <span className="skill-pct num">{s.all.n ? pct(s.share) : ''}</span>
@@ -92,8 +92,8 @@ export function Stats({ s }: { s: State }) {
     if (!ask) return;
     if (ask.kind === 'run') setData((d) => ({ runs: d.runs.filter((r) => r.id !== ask.id) }));
     else if (ask.kind === 'bb') setData((d) => ({ bb: d.bb.filter((b) => b.id !== ask.id) }));
-    else if (ask.kind === 'load') setData(() => ask.data!);
-    else { setActive(null); setData((d) => ({ ...empty(), theme: d.theme })); }
+    else if (ask.kind === 'load') setData(() => ({ exam: undefined, ...ask.data! }));
+    else { setActive(null); setData((d) => ({ ...empty(), exam: undefined, theme: d.theme })); }
     setAsk(null);
   };
 
@@ -142,7 +142,7 @@ export function Stats({ s }: { s: State }) {
       </section>
       {ask && (
         <Sheet title={ask.kind === 'all' ? 'Стереть всё?' : ask.kind === 'load' ? 'Заменить прогресс копией?' : ask.kind === 'bb' ? 'Удалить отчёт?' : 'Удалить попытку?'} onClose={() => setAsk(null)}>
-          <p>{ask.kind === 'all' ? 'Пропадут история, статистика, отчёты Bluebook и начатый тест. Вернуть их можно будет только из скачанной копии.'
+          <p>{ask.kind === 'all' ? 'Пропадут история, статистика, слова, отчёты Bluebook и начатый тест. Вернуть их можно будет только из скачанной копии.'
             : ask.kind === 'load' ? `В копии ${count(ask.data!.runs.length, 'попытка', 'попытки', 'попыток')} и ${count(ask.data!.bb.length, 'отчёт', 'отчёта', 'отчётов')} Bluebook. То, что есть в браузере сейчас, будет заменено.`
             : `${ask.kind === 'bb' ? 'Он' : 'Она'} исчезнет из истории и статистики. Вернуть нельзя.`}</p>
           <div className="actions"><button className="btn" type="button" onClick={() => setAsk(null)}>Отмена</button><button className="btn" type="button" onClick={remove}>{ask.kind === 'load' ? 'Заменить' : ask.kind === 'all' ? 'Стереть' : 'Удалить'}</button></div>

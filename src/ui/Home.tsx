@@ -8,13 +8,14 @@ import { freshRw, setActive, setData, type State } from '../lib/store.ts';
 import { RangeNumber, Scale, Shape, Sheet, WeakList, css, domainOfSkill } from './parts.tsx';
 import { wrongCount } from './Results.tsx';
 import { begin } from './start.ts';
+import { Today } from './Today.tsx';
 
 /** Повороты фигур на карте: только композиция, смысла не несут. */
 const TURN: Record<string, number> = { cid: 1, ceq: 2, fss: 1, trn: 1, pct: 3, two: 1, prob: 2, ang: 1, trig: 2, circ: 3 };
 export const secName = (s: 'rw' | 'math') => (s === 'rw' ? 'Reading and Writing' : 'Math');
 
 function Resume({ run, onDrop }: { run: TestRun; onDrop: () => void }) {
-  const m = run.modules[run.current]!, done = m.answers.filter((a) => a.value).length, name = run.kind === 'drill' ? 'Тренировка' : `${m.section === 'rw' ? 'R&W' : 'Math'}, модуль ${m.index}`;
+  const m = run.modules[run.current]!, done = m.answers.filter((a) => a.value).length, name = run.kind === 'drill' ? (run.review ? 'Повторение ошибок' : 'Тренировка') : `${m.section === 'rw' ? 'R&W' : 'Math'}, модуль ${m.index}`;
   return (
     <section className="field field-blue resume" aria-label="Незаконченный тест">
       <h2 className="h-item num">{name}: осталось {clock(m.left)}</h2>
@@ -40,7 +41,7 @@ export function Home({ s }: { s: State }) {
         <section className="map" aria-label="Карта тем">
           <div className="map-grid map-build" onPointerLeave={() => setOver(null)}>
             {SKILLS.map((k, i) => (
-              <a key={k.id} className={`plot at-${k.id}`} href={`#/train/${k.id}`} aria-label={`${k.ru}: ${info(k.id)}`} onPointerEnter={() => setOver(k.id)} onFocus={() => setOver(k.id)} onBlur={() => setOver(null)}>
+              <a key={k.id} className={`plot at-${k.id}`} href={`#/topic/${k.id}`} aria-label={`${k.ru}: ${info(k.id)}`} onPointerEnter={() => setOver(k.id)} onFocus={() => setOver(k.id)} onBlur={() => setOver(null)}>
                 <Shape domain={k.domain} fill={byId[k.id]!.share} className={`${TURN[k.id] ? `turn-${TURN[k.id]}` : ''} ${byId[k.id]!.all.n ? '' : 'shape-empty'}`} style={{ '--i': i }} />
               </a>
             ))}
@@ -48,7 +49,7 @@ export function Home({ s }: { s: State }) {
           <div className="map-read">
             <span className="map-sample">{over ? <Shape domain={skillById[over]!.domain} fill={byId[over]!.share} /> : <Shape domain="adv" fill={0.38} />}</span>
             <div>
-              {over ? <><p className="map-name">{skillById[over]!.ru}</p><p className="note">{info(over)}. Нажми, чтобы тренировать. <span lang="en">{domainOfSkill(over).en}</span></p></>
+              {over ? <><p className="map-name">{skillById[over]!.ru}</p><p className="note">{info(over)}. Нажми, чтобы открыть тему. <span lang="en">{domainOfSkill(over).en}</span></p></>
                 : blank ? <><p className="map-name">Пока это чертёж: 30 тем SAT</p><p className="note">Чем крупнее фигура, тем чаще тема в тесте. Решай, и фигуры начнут заполняться цветом.</p></>
                 : <><p className="map-name">Это твоя карта SAT: 30 тем, 30 фигур</p><p className="note">Чем крупнее фигура, тем чаще тема в тесте. Цвет поднимается с верными ответами.</p></>}
             </div>
@@ -71,6 +72,8 @@ export function Home({ s }: { s: State }) {
           </div>
         </div>
       </div>
+
+      <Today s={s} weak={weak} />
 
       <div className="band">
         {last ? <LastRun run={last} /> : lastBb?.total ? (

@@ -3,14 +3,18 @@ import { DOMAINS, skillById } from '../engine/skills.ts';
 import { bank } from '../lib/bank.ts';
 import { nQuestions, pct } from '../lib/format.ts';
 import { skillStats, weakSkills } from '../lib/stats.ts';
+import type { Level } from '../engine/types.ts';
 import type { State } from '../lib/store.ts';
-import { Icon, Shape, Sheet } from './parts.tsx';
+import { Icon, Shape } from './parts.tsx';
 import { drill } from './start.ts';
+import { useStart } from './useStart.tsx';
+
+const LEVELS = [[undefined, 'Любые'], [1, 'Лёгкие'], [2, 'Средние'], [3, 'Сложные']] as const;
 
 export function Train({ s, preset }: { s: State; preset: string[] }) {
   const stats = skillStats(s), byId = Object.fromEntries(stats.map((x) => [x.id, x]));
   const [picked, setPicked] = useState(() => { const ok = preset.filter((p) => skillById[p]); return ok.length ? ok : weakSkills(stats).map((x) => x.id); });
-  const [n, setN] = useState(10), [ask, setAsk] = useState(false);
+  const [n, setN] = useState(10), [level, setLevel] = useState<Level>(), [instant, setInstant] = useState(true), [start, sheet] = useStart(s);
   const seen = new Set(s.seen), fresh = (id: string) => bank.filter((q) => q.skill === id && !seen.has(q.id)).length;
   const hasMath = picked.some((p) => skillById[p]!.section === 'math'), rwLeft = picked.filter((p) => skillById[p]!.section === 'rw').reduce((a, p) => a + fresh(p), 0);
   const real = hasMath ? n : Math.min(n, rwLeft);
@@ -20,11 +24,13 @@ export function Train({ s, preset }: { s: State; preset: string[] }) {
       <section className="field field-ink train-top">
         <div className="stack">
           <h1 className="h-page">Тренировка</h1>
-          <p className="text">Вопросы только по выбранным темам. После них сразу разбор.</p>
+          <p className="text">Вопросы только по выбранным темам.</p>
         </div>
         <div className="stack">
+          <div className="filter" role="group" aria-label="Сложность">{LEVELS.map(([l, name]) => <button key={name} type="button" className="filter-btn" aria-pressed={level === l} onClick={() => setLevel(l)}>{name}</button>)}</div>
+          <div className="filter" role="group" aria-label="Когда показать разбор">{([[true, 'Разбор сразу'], [false, 'Разбор в конце']] as const).map(([v, name]) => <button key={name} type="button" className="filter-btn" aria-pressed={instant === v} onClick={() => setInstant(v)}>{name}</button>)}</div>
           <div className="filter" role="group" aria-label="Сколько вопросов">{[5, 10, 20, 30].map((k) => <button key={k} type="button" className="filter-btn num" aria-pressed={n === k} onClick={() => setN(k)}>{k}</button>)}</div>
-          <div className="actions"><button className="btn btn-go btn-lg" type="button" disabled={!real} onClick={() => (s.active ? setAsk(true) : drill(picked, n))}>{real ? `Начать, ${nQuestions(real)}` : picked.length ? 'Новых вопросов нет' : 'Выбери тему'}</button></div>
+          <div className="actions"><button className="btn btn-go btn-lg" type="button" disabled={!real} onClick={() => start(() => drill(picked, n, { level, instant }))}>{real ? `Начать, ${nQuestions(real)}` : picked.length ? 'Новых вопросов нет' : 'Выбери тему'}</button></div>
           {real > 0 && real < n && <p className="note">По этим темам осталось только {nQuestions(real)}, которых ты ещё не видел.</p>}
         </div>
       </section>
@@ -51,12 +57,7 @@ export function Train({ s, preset }: { s: State; preset: string[] }) {
           </div>
         ))}
       </div>
-      {ask && (
-        <Sheet title="Один тест уже начат" onClose={() => setAsk(false)}>
-          <p>Если начать тренировку, ответы в незаконченном тесте пропадут.</p>
-          <div className="actions"><a className="btn btn-go" href="#/test">Продолжить начатый</a><button className="btn" type="button" onClick={() => drill(picked, n)}>Начать тренировку</button></div>
-        </Sheet>
-      )}
+      {sheet}
     </>
   );
 }

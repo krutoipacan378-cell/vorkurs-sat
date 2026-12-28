@@ -1,18 +1,20 @@
 import { useCallback, useEffect, useRef, useState, type KeyboardEvent as RKey, type PointerEvent as RPtr } from 'react';
 import { finishModule } from '../engine/assemble.ts';
-import { parseSpr, sprFits } from '../engine/grade.ts';
+import { isCorrect, parseSpr, sprFits } from '../engine/grade.ts';
 import { scoreRun } from '../engine/score.ts';
 import { KEYS, type Answer, type Key, type ModuleRun, type Question, type TestRun } from '../engine/types.ts';
 import { bank } from '../lib/bank.ts';
 import { clock, count, nQuestions } from '../lib/format.ts';
-import { get, saveActive, see, seenSet, setActive, setData } from '../lib/store.ts';
+import { finishRun, get, saveActive, see, seenSet, setActive } from '../lib/store.ts';
 import { go } from './App.tsx';
 import { Break } from './Break.tsx';
 import { Figure } from './Figure.tsx';
 import { Formulas } from './Formulas.tsx';
 import { secName } from './Home.tsx';
+import { addMark, cutMark, useMarks } from './marks.ts';
 import { Icon, Sheet, css } from './parts.tsx';
 import { Inline, Passage, Tex } from './Text.tsx';
+import { Why } from './Why.tsx';
 
 const DESMOS = 'https://www.desmos.com/testing/collegeboard/graphing';
 const LOW = 300;
@@ -28,7 +30,7 @@ function submit() {
   const next = finishModule(run, bank, seenSet());
   if (next.stage !== 'done') { setActive(next); return; }
   const done: TestRun = { ...next, score: scoreRun(next) };
-  setData((d) => ({ runs: [...d.runs, done] }));
+  finishRun(done);
   go(`#/result/${done.id}`);
   setActive(null);
 }
@@ -37,19 +39,22 @@ export function Test({ run }: { run: TestRun }) {
   return run.stage === 'break' ? <Break run={run} /> : <Module run={run} />;
 }
 
-export const moduleName = (run: TestRun, m: ModuleRun) => (run.kind === 'drill' ? 'Тренировка' : `${secName(m.section)}, модуль ${m.index}`);
+export const moduleName = (run: TestRun, m: ModuleRun) => (run.kind === 'drill' ? drillName(run) : `${secName(m.section)}, модуль ${m.index}`);
+const drillName = (run: TestRun) => (run.review ? 'Повторение ошибок' : 'Тренировка');
 
 function Module({ run }: { run: TestRun }) {
   const m = run.modules[run.current]!, n = m.questions.length, at = Math.min(m.at ?? 0, n - 1), q = m.questions[at]!, a: Answer = m.answers[at] ?? { spent: 0 };
   const math = q.section === 'math', left = m.left, low = left <= LOW && m.limit > LOW;
   const [nav, setNav] = useState(false), [hideTime, setHideTime] = useState(false), [calc, setCalc] = useState(false), [calcUsed, setCalcUsed] = useState(false);
   const [sheet, setSheet] = useState<'formulas' | 'review' | 'exit' | null>(null), [w, setW] = useState(44);
-  const top = useRef<HTMLElement>(null), body = useRef<HTMLElement>(null);
+  const top = useRef<HTMLElement>(null), body = useRef<HTMLElement>(null), text = useRef<HTMLDivElement>(null), why = useRef<HTMLDivElement>(null);
+  const picked = useMarks(text, a.marks, q.id), locked = !!a.checked, ask = !!run.instant && !locked && !!a.value;
 
   const closeNav = () => { setNav(false); document.querySelector<HTMLElement>('.nav-open')?.focus(); };
   const jump = useCallback((i: number) => { setNav(false); mutate((m) => ({ ...m, at: Math.min(m.questions.length - 1, Math.max(0, i)) })); }, []);
   const answer = useCallback((f: (a: Answer) => Answer) => mutate((m) => ({ ...m, answers: m.answers.map((x, i) => (i === (m.at ?? 0) ? f(x) : x)) })), []);
-  const pick = useCallback((k: Key) => answer((a) => ({ ...a, value: a.value === k ? undefined : k, crossed: a.crossed?.filter((c) => c !== k) })), [answer]);
+  const pick = useCallback((k: Key) => answer((a) => (a.checked ? a : { ...a, value: a.value === k ? undefined : k, crossed: a.crossed?.filter((c) => c !== k) })), [answer]);
+  const check = useCallback(() => { answer((a) => ({ ...a, checked: true })); requestAnimationFrame(() => why.current?.focus()); }, [answer]);
   const cross = (k: Key) => answer((a) => (a.crossed?.includes(k) ? { ...a, crossed: a.crossed.filter((c) => c !== k) } : { ...a, crossed: [...(a.crossed ?? []), k], value: a.value === k ? undefined : a.value }));
 
   // Вопрос показан: в банке он больше не новый.
@@ -68,7 +73,8 @@ function Module({ run }: { run: TestRun }) {
       last = now;
       // Большой провал означает, что компьютер спал: это время не списываем.
       if (d <= 0 || d > 120) return;
-      mutate((m) => ({ ...m, left: Math.max(0, m.left - d), answers: m.answers.map((x, i) => (i === (m.at ?? 0) ? { ...x, spent: x.spent + d } : x)) }), ++n % 5 === 0);
+      // Пока человек читает разбор, часы стоят.
+      mutate((m) => (m.answers[m.at ?? 0]?.checked ? m : { ...m, left: Math.max(0, m.left - d), answers: m.answers.map((x, i) => (i === (m.at ?? 0) ? { ...x, spent: x.spent + d } : x)) }), ++n % 5 === 0);
       const r = get().active, cur = r?.modules[r.current];
       if (cur && cur.left <= 0) submit();
     }, 1000);
@@ -82,6 +88,7 @@ function Module({ run }: { run: TestRun }) {
       if (e.ctrlKey || e.metaKey || e.altKey || sheet || (e.target as HTMLElement).closest('input, textarea, select, [role=separator]')) return;
       const i = ['KeyA', 'KeyB', 'KeyC', 'KeyD'].indexOf(e.code);
       if (i >= 0 && q.choices) pick(KEYS[i]!);
+      else if (e.key === 'Enter' && ask && (!(e.target as HTMLElement).closest('button, a') || (e.target as HTMLElement).closest('.is-selected > .choice-pick'))) check();
       else if (e.key === 'ArrowRight') { if (at < n - 1) jump(at + 1); else setSheet('review'); }
       else if (e.key === 'ArrowLeft') jump(at - 1);
       else if (e.key === 'Escape') { if (!nav) return; closeNav(); }
@@ -90,7 +97,7 @@ function Module({ run }: { run: TestRun }) {
     };
     addEventListener('keydown', on);
     return () => removeEventListener('keydown', on);
-  }, [sheet, q, at, n, nav, pick, jump]);
+  }, [sheet, q, at, n, nav, ask, pick, jump, check]);
 
   const drag = (e: RPtr<HTMLDivElement>) => {
     if (!e.currentTarget.hasPointerCapture(e.pointerId) || !body.current) return;
@@ -107,7 +114,7 @@ function Module({ run }: { run: TestRun }) {
       <div lang="en">
         {math && q.figure && <Figure fig={q.figure} math />}
         <div className="stem"><Inline math={math}>{q.stem}</Inline></div>
-        {q.choices ? (
+        {locked ? null : q.choices ? (
           <ul className="choices">
             {q.choices.map((c, i) => {
               const k = KEYS[i]!, on = a.value === k, x = !!a.crossed?.includes(k);
@@ -119,15 +126,21 @@ function Module({ run }: { run: TestRun }) {
               );
             })}
           </ul>
-        ) : <Spr key={q.id} value={a.value ?? ''} onChange={(v) => answer((x) => ({ ...x, value: v || undefined }))} />}
+        ) : <Spr key={q.id} value={a.value ?? ''} onChange={(v) => answer((x) => ({ ...x, value: v || undefined }))} onEnter={run.instant && a.value ? check : undefined} />}
       </div>
+      {locked && (
+        <div className="stack" ref={why} tabIndex={-1} role="group" aria-label="Разбор">
+          <p className={`verdict ${isCorrect(q, a.value) ? 'is-right' : 'is-wrong'}`}><Icon name={isCorrect(q, a.value) ? 'check' : 'close'} />{isCorrect(q, a.value) ? 'Верно' : 'Ошибка'}</p>
+          <Why q={q} value={a.value} />
+        </div>
+      )}
     </div>
   );
 
   return (
     <div className="test">
       <header className="test-bar">
-        <h1 className="test-title">{run.kind === 'drill' ? 'Тренировка' : secName(m.section)}<small>{run.kind === 'drill' ? secName(q.section) : `Модуль ${m.index}`}</small></h1>
+        <h1 className="test-title">{run.kind === 'drill' ? drillName(run) : secName(m.section)}<small>{run.kind === 'drill' ? secName(q.section) : `Модуль ${m.index}`}</small></h1>
         <div className={`timer ${hideTime && !low ? 'is-hidden' : ''} ${low ? 'is-low' : ''}`} role="timer" aria-label={`Осталось ${clock(left)}`}>
           <span className="timer-time num">{clock(left)}</span>
           {!low && <button className="timer-toggle" type="button" onClick={() => setHideTime(!hideTime)}>{hideTime ? 'Показать время' : 'Скрыть'}</button>}
@@ -148,7 +161,7 @@ function Module({ run }: { run: TestRun }) {
               onPointerDown={(e) => e.currentTarget.setPointerCapture(e.pointerId)} onPointerMove={drag} onKeyDown={resize} />
           </section>
         )}
-        {split && <section className="pane" aria-label="Текст" lang="en" ref={top}><div className="pane-in"><Source q={q} /></div></section>}
+        {split && <section className="pane" aria-label="Текст" lang="en" ref={top}><div className="pane-in" ref={text}><Source q={q} /></div></section>}
         <section className="pane" aria-label="Вопрос" ref={split ? undefined : top}>{question}</section>
       </main>
       <footer className="test-foot">
@@ -160,8 +173,15 @@ function Module({ run }: { run: TestRun }) {
           <Cells m={m} at={at} onPick={jump} />
           <div><button className="btn" type="button" onClick={() => { setNav(false); setSheet('review'); }}>Проверить и сдать</button></div>
         </section>
-        <button className="btn btn-go" type="button" onClick={() => (at < n - 1 ? jump(at + 1) : setSheet('review'))}>{at < n - 1 ? 'Дальше' : 'Проверить'}</button>
+        {ask ? <button className="btn btn-go" type="button" onClick={check}>Ответить</button>
+          : <button className="btn btn-go" type="button" onClick={() => (at < n - 1 ? jump(at + 1) : setSheet('review'))}>{at < n - 1 ? (run.instant && !locked ? 'Пропустить' : 'Дальше') : run.instant ? 'Закончить' : 'Проверить'}</button>}
       </footer>
+      {picked && (
+        <button className={`marker ${picked.below ? 'is-below' : ''}`} type="button" style={{ left: picked.x, top: picked.y }} onPointerDown={(e) => e.preventDefault()}
+          onClick={() => { const { mark, on } = picked; answer((x) => ({ ...x, marks: on ? cutMark(x.marks ?? [], mark) : addMark(x.marks ?? [], mark) })); getSelection()?.removeAllRanges(); }}>
+          {picked.on ? 'Убрать цвет' : 'Выделить'}
+        </button>
+      )}
       {sheet === 'formulas' && <Sheet title="Формулы" onClose={() => setSheet(null)}><Formulas /></Sheet>}
       {sheet === 'review' && <Review m={m} at={at} drill={run.kind === 'drill'} onPick={(i) => { setSheet(null); jump(i); }} onClose={() => setSheet(null)} />}
       {sheet === 'exit' && (
@@ -194,7 +214,7 @@ const Legend = () => (
 const Cells = ({ m, at, onPick }: { m: ModuleRun; at: number; onPick: (i: number) => void }) => (
   <div className="nav-grid">
     {m.answers.map((a, i) => (
-      <button key={i} type="button" className={`nav-cell num ${a.value ? 'is-answered' : ''} ${a.marked ? 'is-marked' : ''} ${i === at ? 'is-current' : ''}`} aria-current={i === at ? 'step' : undefined}
+      <button key={i} type="button" className={`nav-cell num ${a.value ? 'is-answered' : ''} ${a.checked && !isCorrect(m.questions[i]!, a.value) ? 'is-wrong' : ''} ${a.marked ? 'is-marked' : ''} ${i === at ? 'is-current' : ''}`} aria-current={i === at ? 'step' : undefined}
         aria-label={`Вопрос ${i + 1}, ${a.value ? 'есть ответ' : 'нет ответа'}${a.marked ? ', помечен' : ''}`} onClick={() => onPick(i)}>{i + 1}</button>
     ))}
   </div>
@@ -212,14 +232,14 @@ function Review({ m, at, drill, onPick, onClose }: { m: ModuleRun; at: number; d
   );
 }
 
-function Spr({ value, onChange }: { value: string; onChange: (v: string) => void }) {
+function Spr({ value, onChange, onEnter }: { value: string; onChange: (v: string) => void; onEnter?: () => void }) {
   const v = parseSpr(value), bad = value !== '' && value !== '-' && v === null;
   const set = (raw: string) => { const s = raw.replace(/[−–]/g, '-').replace(',', '.').replace(/[^\d./-]/g, ''); if (sprFits(s)) onChange(s); };
   const frac = value.match(/^(-?)(\d+)\/(\d+)$/);
   return (
     <div className="spr" lang="ru">
       <label htmlFor="spr">Твой ответ</label>
-      <input className="spr-input" id="spr" inputMode="text" autoComplete="off" value={value} onChange={(e) => set(e.target.value)} aria-invalid={bad} aria-describedby="spr-help" />
+      <input className="spr-input" id="spr" inputMode="text" autoComplete="off" value={value} onChange={(e) => set(e.target.value)} onKeyDown={(e) => { if (e.key === 'Enter') onEnter?.(); }} aria-invalid={bad} aria-describedby="spr-help" />
       <p className={`spr-preview ${bad ? 'error' : ''}`} aria-live="polite">{bad ? (/^-?\d+\/$/.test(value) ? 'Допиши знаменатель.' : 'Такой ответ не прочитать.') : v === null ? '' : <>Так ответ прочитает проверка: <Tex>{frac ? `${frac[1]}\\tfrac{${frac[2]}}{${frac[3]}}` : value}</Tex></>}</p>
       <p className="note" id="spr-help">До {count(5, 'знака', 'знаков', 'знаков')}, с минусом до 6. Дробь пиши через косую черту: 7/3. Смешанные числа переводи в неправильную дробь.</p>
     </div>

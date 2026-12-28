@@ -72,6 +72,10 @@ export interface Answer {
   /** Секунды на вопросе. */
   spent: number;
   seen?: boolean;
+  /** Ответ уже показан: менять его нельзя. */
+  checked?: boolean;
+  /** Выделения в тексте: начало и конец по счёту символов. */
+  marks?: [number, number][];
 }
 
 export interface ModuleRun {
@@ -105,5 +109,11 @@ export interface TestRun {
   breakLeft?: number;
   /** Темы тренировки. */
   skills?: string[];
+  /** Разбор сразу после каждого ответа. */
+  instant?: boolean;
+  /** Повторение прошлых ошибок. */
+  review?: boolean;
+  /** Шаблоны Math из прошлых тестов: берём их, только если других нет. */
+  avoid?: string[];
   score?: { rw?: Range; math?: Range; total?: Range };
 }

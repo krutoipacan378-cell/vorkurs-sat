@@ -30,7 +30,7 @@ export const WeakList = ({ items }: { items: SkillStat[] }) => (
       const k = skillById[s.id]!;
       return (
         <li key={s.id}>
-          <a className="weak-row" href={`#/train/${s.id}`}>
+          <a className="weak-row" href={`#/topic/${s.id}`}>
             <Shape domain={k.domain} fill={s.share} />
             <span><b>{k.ru}</b><small lang="en">{k.en}</small></span>
             <span className="weak-pct num">{pct(s.share)}</span>

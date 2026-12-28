@@ -17,6 +17,8 @@ export function appTally(runs: TestRun[]): Record<string, Tally> {
   for (const r of runs)
     for (const m of r.modules)
       m.questions.forEach((q, i) => {
+        // Текст при повторении уже знаком: верный ответ на него о теме не говорит.
+        if (r.review && q.section === 'rw') return;
         const a = m.answers[i];
         // До вопроса не дошли: о теме это ничего не говорит.
         if (!a?.seen && !a?.value) return;

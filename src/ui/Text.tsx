@@ -26,7 +26,7 @@ export function Inline({ children, math = false }: { children: string; math?: bo
     if (p.startsWith('$$')) return <Tex key={i} block>{p.slice(2, -2)}</Tex>;
     if (p.startsWith('$')) {
       const t = tail(parts[i + 1] ?? '');
-      return t ? <span key={i} className="keep"><Tex>{p.slice(1, -1)}</Tex>{t}</span> : <Tex key={i}>{p.slice(1, -1)}</Tex>;
+      return t ? <span key={i} className={p.length > 26 ? 'keep keep-long' : 'keep'}><Tex>{p.slice(1, -1)}</Tex>{t}</span> : <Tex key={i}>{p.slice(1, -1)}</Tex>;
     }
     if (p.startsWith('<u>')) return <u key={i}><Inline math={math}>{p.slice(3, -4)}</Inline></u>;
     return <span key={i} className="blank" role="img" aria-label="blank" />;

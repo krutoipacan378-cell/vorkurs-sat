@@ -2,15 +2,16 @@ import { useState } from 'react';
 import { isCorrect } from '../engine/grade.ts';
 import { correctIn } from '../engine/score.ts';
 import { DOMAINS, skillById } from '../engine/skills.ts';
-import { KEYS, type Answer, type ModuleRun, type Question, type TestRun } from '../engine/types.ts';
-import { clock, dayOf, nQuestions } from '../lib/format.ts';
+import type { Answer, ModuleRun, Question, TestRun } from '../engine/types.ts';
+import { clock, count, dayOf, nQuestions } from '../lib/format.ts';
 import { Figure } from './Figure.tsx';
 import { secName } from './Home.tsx';
-import { Icon, RangeNumber, Scale, Shape } from './parts.tsx';
+import { css, Icon, RangeNumber, Scale, Shape } from './parts.tsx';
 import { Source } from './Test.tsx';
-import { Inline, Tex } from './Text.tsx';
+import { Inline } from './Text.tsx';
+import { answerText, neg, Why } from './Why.tsx';
 
-export const kindName = (r: TestRun) => ({ full: 'Полный мок', rw: 'Reading and Writing', math: 'Math', drill: 'Тренировка' })[r.kind];
+export const kindName = (r: TestRun) => ({ full: 'Полный мок', rw: 'Reading and Writing', math: 'Math', drill: r.review ? 'Работа над ошибками' : 'Тренировка' })[r.kind];
 export const wrongCount = (r: TestRun) => r.modules.reduce((s, m) => s + m.questions.length - correctIn(m), 0);
 
 function Path({ ms }: { ms: ModuleRun[] }) {
@@ -26,7 +27,6 @@ function Path({ ms }: { ms: ModuleRun[] }) {
   );
 }
 
-const neg = (s: string) => s.replace('-', '−');
 const FILTERS = { wrong: 'Ошибки', marked: 'Помеченные', all: 'Все' } as const;
 
 export function Results({ run }: { run?: TestRun }) {
@@ -39,6 +39,9 @@ export function Results({ run }: { run?: TestRun }) {
   for (const x of show.wrong) bad[x.q.skill] = (bad[x.q.skill] ?? 0) + 1;
   const train = Object.entries(bad).sort((a, b) => b[1] - a[1]).slice(0, 6).map(([k]) => k);
   const domains = DOMAINS.map((d) => { const xs = all.filter((x) => skillById[x.q.skill]?.domain === d.id); return { d, n: xs.length, ok: xs.filter((x) => x.ok).length }; }).filter((x) => x.n);
+
+  // Полоска темпа открывает вопрос: он может быть скрыт фильтром.
+  const show1 = (id: string) => { setOnly('all'); setOpen(id); requestAnimationFrame(() => document.getElementById(`q-${id}`)?.scrollIntoView({ block: 'center' })); };
 
   return (
     <>
@@ -63,6 +66,7 @@ export function Results({ run }: { run?: TestRun }) {
           {domains.map(({ d, n, ok }) => <div key={d.id} className="domain field-paper field"><Shape domain={d.id} fill={ok / n} /><div><p className="domain-score num">{ok} <small>из {n}</small></p><p>{d.ru}</p></div></div>)}
         </div>
       </section>
+      {run.modules.some((m) => m.answers.some((a) => a.spent >= 1)) && <Pace run={run} onPick={show1} />}
       <section className="field field-paper stack stack-l">
         <h2 className="h-block">Разбор</h2>
         <div className="actions actions-split">
@@ -81,7 +85,7 @@ export function Results({ run }: { run?: TestRun }) {
                 {list.map(({ q, a, i, ok }) => {
                   const id = `${mi}.${i}`, on = open === id, state = a.value ? (ok ? 'Верно' : 'Ошибка') : a.seen ? 'Без ответа' : 'Не дошёл', key = typeof q.answer === 'number' ? answerText(q.answer) : q.answer;
                   return (
-                    <li key={id} className="q-item">
+                    <li key={id} id={`q-${id}`} className="q-item">
                       <button className="q-row" type="button" aria-expanded={on} onClick={() => setOpen(on ? null : id)}>
                         <span className={`q-state num ${a.value ? (ok ? 'is-right' : 'is-wrong') : 'is-skipped'} ${a.marked ? 'is-marked' : ''}`}>{i + 1}</span>
                         <Shape domain={skillById[q.skill]!.domain} />
@@ -102,11 +106,38 @@ export function Results({ run }: { run?: TestRun }) {
   );
 }
 
-/** Бесконечная дробь в виде обыкновенной: 2,3333 → 7/3. */
-export function answerText(x: number): string {
-  if (Number.isInteger(x) || String(Math.abs(x)).length <= 5) return String(x);
-  for (let d = 2; d < 1000; d++) { const n = x * d; if (Math.abs(n - Math.round(n)) < 1e-7) return `${Math.round(n)}/${d}`; }
-  return x.toFixed(3);
+/** Темп: столбик на каждый вопрос, высота это время. */
+function Pace({ run, onPick }: { run: TestRun; onPick: (id: string) => void }) {
+  const xs = run.modules.flatMap((m) => m.questions.map((q, i) => ({ t: m.answers[i]?.spent ?? 0, ok: isCorrect(q, m.answers[i]?.value), done: !!m.answers[i]?.value, norm: m.limit / m.questions.length })));
+  const wrongFast = xs.filter((x) => x.done && !x.ok && x.t < x.norm * 0.4).length, slow = xs.filter((x) => x.t > x.norm * 2).length, blank = xs.filter((x) => !x.done).length;
+  const tip = [
+    wrongFast > 1 && `${count(wrongFast, 'ошибка сделана', 'ошибки сделаны', 'ошибок сделано')} быстрее чем за 40% отведённого времени. Здесь поможет перечитать вопрос.`,
+    slow > 1 && `На ${count(slow, 'вопрос', 'вопроса', 'вопросов')} ушло вдвое больше обычного. Застрял, пометь и иди дальше.`,
+    blank > 0 && run.kind !== 'drill' && `Без ответа ${nQuestions(blank)}. Штрафа за ошибку нет, ставь хотя бы наугад.`,
+  ].filter(Boolean);
+  return (
+    <section className="field field-plaster stack stack-l">
+      <h2 className="h-block">Темп</h2>
+      <div className="pace-list">
+        {run.modules.map((m, mi) => {
+          const norm = m.limit / m.questions.length, used = m.answers.reduce((s, a) => s + a.spent, 0), top = Math.max(norm * 2, ...m.answers.map((a) => a.spent));
+          return (
+            <div key={mi} className="pace-part stack">
+              <p><b>{run.kind === 'drill' ? 'Все вопросы' : `${m.section === 'rw' ? 'R&W' : 'Math'}, модуль ${m.index}`}</b> <span className="num">{clock(used)}{run.kind !== 'drill' && ` из ${clock(m.limit)}`}</span></p>
+              <div className="pace" style={css({ '--norm': norm / top })}>
+                {m.questions.map((q, i) => {
+                  const a = m.answers[i] ?? { spent: 0 }, ok = isCorrect(q, a.value), id = `${mi}.${i}`;
+                  return <button key={i} type="button" className={`pace-bar ${a.value ? (ok ? 'is-right' : 'is-wrong') : 'is-blank'}`} style={css({ '--h': a.spent / top })} title={`Вопрос ${i + 1}: ${clock(a.spent)}`} aria-label={`Вопрос ${i + 1}, ${a.value ? (ok ? 'верно' : 'ошибка') : 'без ответа'}, ${clock(a.spent)}`} onClick={() => onPick(id)} />;
+                })}
+              </div>
+            </div>
+          );
+        })}
+      </div>
+      <div className="key"><span className="key-item"><i className="pace-key is-right" />Верно</span><span className="key-item"><i className="pace-key is-wrong" />Ошибка</span><span className="key-item"><i className="pace-key is-blank" />Без ответа</span><span className="key-item"><i className="pace-line" />Среднее время на вопрос</span></div>
+      <p className="text">{tip.length ? tip.join(' ') : 'Темп ровный. Нажми на столбик, чтобы открыть вопрос.'}</p>
+    </section>
+  );
 }
 
 function Review({ q, a, m }: { q: Question; a: Answer; m: ModuleRun }) {
@@ -116,27 +147,9 @@ function Review({ q, a, m }: { q: Question; a: Answer; m: ModuleRun }) {
       <div className="stack review-task">
         <div lang="en">{math ? q.figure && <Figure fig={q.figure} math /> : <Source q={q} />}<div className="stem"><Inline math={math}>{q.stem}</Inline></div></div>
         {a.spent > 0 && <p className="note">На вопрос ушло {clock(a.spent)}. В среднем на вопрос есть {clock(m.limit / m.questions.length)}.</p>}
+        <p><a href={`#/topic/${q.skill}`}>Как решать такие вопросы</a></p>
       </div>
-      {q.choices ? (
-        <ul className="why">
-          {q.choices.map((c, i) => {
-            const k = KEYS[i]!, right = q.answer === k, mine = a.value === k;
-            return (
-              <li key={k} className={`why-item ${right ? 'is-right' : mine ? 'is-yours' : ''}`}>
-                <span className="choice-letter">{k}</span>
-                <div className="why-text" lang="en"><Inline math={math}>{c.text}</Inline></div>
-                <div className="why-note">{(right || mine) && <span className="why-tag">{right ? (mine ? 'Верно, это твой ответ. ' : 'Верный ответ. ') : 'Твой ответ. '}</span>}<Inline math={math}>{(right ? q.explain : c.why) ?? ''}</Inline></div>
-              </li>
-            );
-          })}
-        </ul>
-      ) : (
-        <div className="stack">
-          <p className="h-part">Верный ответ: <Tex>{answerText(q.answer as number).replace(/^(-?)(\d+)\/(\d+)$/, '$1\\tfrac{$2}{$3}')}</Tex></p>
-          {a.value && <p>{isCorrect(q, a.value) ? 'Ты ввёл то же число.' : `Ты ввёл ${neg(a.value)}.`}</p>}
-          <div className="why-note"><Inline math>{q.explain}</Inline></div>
-        </div>
-      )}
+      <Why q={q} value={a.value} />
     </div>
   );
 }
