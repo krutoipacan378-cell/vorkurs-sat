@@ -1,3 +1,4 @@
+import { WORDS } from '../content/words.ts';
 import { bank } from '../lib/bank.ts';
 import { nQuestions } from '../lib/format.ts';
 import { TEMPLATES } from '../math/index.ts';
@@ -23,9 +24,14 @@ export const About = () => (
         <p>В Reading and Writing {nQuestions(bank.length)}. Каждый вслепую решил другой ИИ-агент, который не видел ключа. Если его ответ не совпал или подходили два варианта, вопрос выброшен. Показанный вопрос больше не повторяется.</p>
         <p>Имена, исследования и цифры в текстах часто выдуманы, как и на экзамене: отвечай по тексту, фактов из него не запоминай.</p>
       </section>
-      <section className="field field-paper col-12 stack">
+      <section className="field field-pink col-5 stack">
+        <h2 className="h-block">Повторение</h2>
+        <p>Ошибка возвращается на следующий день, потом через 3, 7 и 21 день. Четыре верных ответа подряд, и она уходит из списка. Ошибся снова, всё начинается сначала. Слова ({WORDS.length}) повторяются по тем же дням.</p>
+        <p>Знакомые тексты R&amp;W при повторении в статистику тем не идут, иначе она была бы завышена.</p>
+      </section>
+      <section className="field field-paper col-7 stack">
         <h2 className="h-block">Данные</h2>
-        <p className="text">Ответы и отчёты лежат в твоём браузере и никуда не отправляются. Калькулятор открывается с сайта Desmos, для него нужен интернет.</p>
+        <p className="text">Ответы и отчёты лежат в твоём браузере и никуда не отправляются. После первого захода сайт открывается и без сети, его можно установить как приложение через меню браузера. Калькулятор открывается с сайта Desmos, для него нужен интернет.</p>
         <p className="note">SAT и Bluebook принадлежат College Board, Desmos принадлежит Desmos Studio. Они не связаны с этим сайтом и не одобряли его.</p>
       </section>
     </div>

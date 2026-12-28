@@ -18,7 +18,7 @@ export function pickWords(words: Data['words'], r: Rng, n = LESSON, now = Date.n
 export interface WordCard { word: Word; /** Спрашиваем значение слова или слово по значению. */ ask: 'def' | 'word'; options: Word[] }
 /** Четыре варианта той же части речи, без близких по смыслу. */
 export function wordCard(word: Word, r: Rng): WordCard {
-  const pool = WORDS.filter((w) => w.id !== word.id && (word.pos === 'n' || w.pos === word.pos) && !(word.near && w.near === word.near));
+  const pool = WORDS.filter((w) => w.id !== word.id && w.pos === word.pos && !(word.near && w.near === word.near));
   const wrong: Word[] = [];
   // Два варианта из одной группы близких слов выдают друг друга.
   for (const w of r.shuffle(pool)) { if (wrong.length === 3) break; if (!w.near || !wrong.some((x) => x.near === w.near)) wrong.push(w); }

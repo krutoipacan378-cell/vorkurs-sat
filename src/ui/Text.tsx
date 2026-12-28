@@ -1,12 +1,15 @@
 import katex from 'katex';
 import { Fragment, type ReactNode } from 'react';
 
+/** KaTeX переносит строку на любом знаке, даже внутри скобок. Короткую скобку держим целой: (x − 3)². */
+export const whole = (src: string) => src.replace(/(?<!\\[a-zA-Z]+)\([^()&{}\\]{1,18}\)/g, '{$&}');
+
 const cache = new Map<string, string>();
 export function Tex({ children: src, block = false }: { children: string; block?: boolean }) {
   const key = (block ? 'b' : 'i') + src;
   let html = cache.get(key);
   if (html === undefined) {
-    html = katex.renderToString(src, { throwOnError: false, displayMode: block, output: 'htmlAndMathml', strict: false });
+    html = katex.renderToString(block ? src : whole(src), { throwOnError: false, displayMode: block, output: 'htmlAndMathml', strict: false });
     if (cache.size > 2000) cache.clear();
     cache.set(key, html);
   }

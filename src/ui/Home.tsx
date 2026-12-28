@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, useSyncExternalStore } from 'react';
 import { DOMAINS, SKILLS, skillById } from '../engine/skills.ts';
 import type { TestKind, TestRun } from '../engine/types.ts';
 import { bank } from '../lib/bank.ts';
@@ -25,11 +25,16 @@ function Resume({ run, onDrop }: { run: TestRun; onDrop: () => void }) {
   );
 }
 
+const phone = typeof matchMedia === 'undefined' ? null : matchMedia('(max-width: 767px)');
+const usePhone = () => useSyncExternalStore((f) => { phone?.addEventListener('change', f); return () => phone?.removeEventListener('change', f); }, () => !!phone?.matches);
+
 export function Home({ s }: { s: State }) {
   const [over, setOver] = useState<string | null>(null);
   const [ask, setAsk] = useState<'drop' | 'none' | 'reset' | TestKind | null>(null);
   const stats = skillStats(s), byId = Object.fromEntries(stats.map((x) => [x.id, x])), weak = weakSkills(stats), blank = stats.every((x) => !x.all.n);
   const fresh = freshRw(s), mocks = Math.floor(fresh / 54);
+  // На телефоне план на день не должен прятаться под картой. Но начатый тест важнее.
+  const early = usePhone() && !blank && !s.active;
   const last = s.runs.filter((r) => r.kind !== 'drill').at(-1), lastBb = s.bb.at(-1);
   const start = (k: 'full' | 'rw' | 'math') => { if (s.active) setAsk(k); else if (!begin(k)) setAsk('none'); };
   const info = (id: string) => { const a = byId[id]!.all; return a.n ? `${pct(byId[id]!.share)} верно, ${nQuestions(a.n)}` : 'Ещё не решал'; };
@@ -37,6 +42,7 @@ export function Home({ s }: { s: State }) {
   return (
     <>
       <h1 className="sr-only">Vorkurs, моки Digital SAT</h1>
+      {early && <Today s={s} weak={weak} />}
       <div className="hero">
         <section className="map" aria-label="Карта тем">
           <div className="map-grid map-build" onPointerLeave={() => setOver(null)}>
@@ -73,7 +79,7 @@ export function Home({ s }: { s: State }) {
         </div>
       </div>
 
-      <Today s={s} weak={weak} />
+      {!early && <Today s={s} weak={weak} />}
 
       <div className="band">
         {last ? <LastRun run={last} /> : lastBb?.total ? (

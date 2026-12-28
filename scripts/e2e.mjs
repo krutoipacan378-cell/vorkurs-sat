@@ -189,7 +189,7 @@ for (const w of [1440, 768, 375]) jobs.push(check('учёба', w, async (h, pag
   assert.equal(topics.length, 30);
   for (const t of topics) {
     await h.go(t); await h.has('Как решать'); await h.fits(t); assert.equal(await page.$$eval('.topic-top, .steps, .traps', (e) => e.some((x) => x.innerText.includes('$'))), false, `формула не нарисована: ${t}`);
-    await page.click('.lesson-try .choice-pick, .lesson-try .btn'); await h.tick(); assert.match(await h.text(), /Верный ответ|это твой ответ/); await h.fits(`${t}, ответ`);
+    await page.click('.lesson-answer .choice-pick, .lesson-answer .btn'); await h.tick(); assert.match(await h.text(), /Верный ответ|это твой ответ/); await h.fits(`${t}, ответ`);
   }
   await h.go('#/topic/trig'); await h.shot(`topic-${W(w)}`); await h.go('#/topic/ceq'); await h.shot(`topic-rw-${W(w)}`);
   // Тренировка с ответом сразу

@@ -1,11 +1,11 @@
 import { useState } from 'react';
 import { DOMAINS, skillById } from '../engine/skills.ts';
 import { bank } from '../lib/bank.ts';
-import { nQuestions, pct } from '../lib/format.ts';
+import { count, nQuestions, pct } from '../lib/format.ts';
 import { skillStats, weakSkills } from '../lib/stats.ts';
 import type { Level } from '../engine/types.ts';
 import type { State } from '../lib/store.ts';
-import { Icon, Shape } from './parts.tsx';
+import { domainShape, Icon, Shape } from './parts.tsx';
 import { drill } from './start.ts';
 import { useStart } from './useStart.tsx';
 
@@ -24,7 +24,8 @@ export function Train({ s, preset }: { s: State; preset: string[] }) {
       <section className="field field-ink train-top">
         <div className="stack">
           <h1 className="h-page">Тренировка</h1>
-          <p className="text">Вопросы только по выбранным темам.</p>
+          <p className="text" aria-live="polite">{picked.length ? <>{picked.length > 1 && `${count(picked.length, 'тема', 'темы', 'тем')}: `}{picked.slice(0, 4).map((p, i) => `${i ? ', ' : ''}${skillById[p]!.ru}`)}{picked.length > 4 && ` и ещё ${picked.length - 4}`}.</> : 'Отметь темы ниже. Можно сразу несколько.'}</p>
+          {picked.length > 0 && <div><button className="btn btn-text train-clear" type="button" onClick={() => setPicked([])}>Снять выбор</button></div>}
         </div>
         <div className="stack">
           <div className="filter" role="group" aria-label="Сложность">{LEVELS.map(([l, name]) => <button key={name} type="button" className="filter-btn" aria-pressed={level === l} onClick={() => setLevel(l)}>{name}</button>)}</div>
@@ -40,7 +41,7 @@ export function Train({ s, preset }: { s: State; preset: string[] }) {
             <h2 className="h-block skills-name">{sec === 'rw' ? 'Reading and Writing' : 'Math'}</h2>
             {DOMAINS.filter((d) => d.section === sec).map((d) => (
               <section key={d.id} className="skill-group">
-                <div className="skill-group-head"><Shape domain={d.id} /><h3 className="h-item">{d.ru}</h3></div>
+                <div className="skill-group-head"><Shape domain={d.id} {...domainShape(byId, d)} /><h3 className="h-item">{d.ru}</h3></div>
                 <div className="picks">
                   {d.skills.map((k) => {
                     const st = byId[k.id]!, left = sec === 'rw' ? fresh(k.id) : null;

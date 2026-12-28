@@ -8,6 +8,7 @@ import { SKILLS } from '../engine/skills.ts';
 import type { TestRun } from '../engine/types.ts';
 import { makeMath, TEMPLATES } from '../math/index.ts';
 import { addMark, cutMark } from '../ui/marks.ts';
+import { whole } from '../ui/Text.tsx';
 import { bank } from './bank.ts';
 import { appTally } from './stats.ts';
 import { empty, LEARNED, packData, readData } from './store.ts';
@@ -133,6 +134,13 @@ describe('выделение текста', () => {
     expect(addMark([[10, 20]], [0, 5])).toEqual([[0, 5], [10, 20]]);
     expect(cutMark([[0, 20]], [5, 8])).toEqual([[0, 5], [8, 20]]);
     expect(cutMark([[5, 8]], [0, 20])).toEqual([]);
+  });
+});
+
+describe('формулы', () => {
+  it('короткая скобка не рвётся, функции и дроби не тронуты', () => {
+    expect(whole('(x - 3)^2 + f(2)')).toBe('{(x - 3)}^2 + f{(2)}');
+    expect(whole('\\sin(x) + \\left(a\\right)')).toBe('\\sin(x) + \\left(a\\right)');
   });
 });
 

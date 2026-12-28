@@ -63,6 +63,8 @@ div.stem { text-wrap: pretty; }
 
 /* Тренировка */
 .train-top { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--s5) var(--s7); align-items: end; }
+.train-top .btn:disabled { opacity: 1; border-style: dashed; }
+.train-clear { padding-left: 0; }
 .train-top .filter-btn[aria-pressed="false"]:hover { background: rgb(255 255 255 / 0.16); }
 .picks { display: grid; gap: var(--s2); padding-top: var(--s3); }
 .pick {
@@ -100,106 +102,258 @@ fieldset { min-width: 0; }
 @media (max-width: 767px) {
   .draw text { font-size: 16px; }
   .fig-geo .draw text { font-size: 14px; }
+  .train-top .btn-lg { font-size: 1.25rem; padding-inline: 20px 36px; white-space: nowrap; }
+  .train-top .filter-btn { min-width: 0; }
+  .train-top .filter { max-width: 100%; }
   .sheet .actions-split .btn { width: 100%; }
   .attempt-do { display: grid; justify-items: stretch; }
   .data th, .data td { padding: 6px 8px; }
   .test-body .fig { overflow-x: clip; overflow-clip-margin: 12px; }
 }
 
+/* ---------- Отметки ----------
+   Одна отметка это один вопрос или одно слово.
+   Круг: R&W и слова. Квадрат (unit-sq): Math.
+   Контур: ещё не трогал. Половина: в работе. Заливка: готово или пора сегодня. Крест: ошибка. */
+.units { display: flex; flex-wrap: wrap; gap: var(--unit-gap, 5px); }
+.unit {
+  position: relative; display: inline-block; flex: none; width: var(--unit, 14px); height: var(--unit, 14px);
+  border: 1.5px solid var(--ink); border-radius: 50%;
+}
+.unit-sq { border-radius: 0; }
+.unit.is-half { background: linear-gradient(to top, var(--ink) 50%, transparent 0); }
+.unit.is-full { background: var(--ink); }
+.unit.is-miss::before, .unit.is-miss::after { content: ""; position: absolute; inset: 50% 12% auto; height: 2px; margin-top: -1px; background: var(--ink); rotate: 45deg; }
+.unit.is-miss::after { rotate: -45deg; }
+.unit.is-now { outline: 2px solid var(--ink); outline-offset: 1px; }
+/* Отметка внутри фразы заменяет легенду */
+.text .unit, .words-count .unit { --unit: 0.72em; margin-right: 0.3em; }
+
 /* ---------- Сегодня ---------- */
-.today { display: grid; }
-.today-row { display: grid; grid-template-columns: 4.6rem minmax(0, 1fr); gap: var(--s4); align-items: center; min-height: 68px; padding: var(--s2) 0; border-bottom: 1px solid var(--line-soft); text-decoration: none; }
-.today li:first-child .today-row { border-top: var(--stroke) solid var(--ink); }
-.today-n { font-size: var(--t-l); font-weight: 700; letter-spacing: -0.02em; }
-.today-row b { display: block; font-size: var(--t-m); font-weight: 650; line-height: 1.15; }
-.today-row small { font-size: var(--t-xs); color: var(--ink-2); }
+.today-part { display: grid; grid-template-rows: auto minmax(0, 1fr); min-width: 0; }
+.today-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: var(--s2) var(--s5); }
+.today { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); }
+.today li { display: grid; min-width: 0; }
+.today li:has(.field-ink) + li .field-ink { border-left: 1px solid var(--line-soft); }
+.today-row { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; gap: var(--s5); min-height: 340px; padding: var(--s5) var(--s5) var(--pad); text-decoration: none; }
+.today li:first-child .today-row { padding-left: var(--pad); }
+.today-n { font-size: min(47cqi, 9rem); font-weight: 700; line-height: 0.85; letter-spacing: -0.055em; margin-left: -0.04em; font-variant-numeric: proportional-nums lining-nums; }
+.today-row > .units { --unit: 16px; --unit-gap: 5px; align-content: start; }
+.today-row > .shape { --size: min(78cqi, 190px); }
+.today-row b { display: block; font-size: var(--t-m); font-weight: 700; line-height: 1.15; margin-bottom: 4px; }
+.today-row small { display: block; font-size: var(--t-xs); line-height: 1.3; color: var(--ink-2); }
 .today-row:hover b { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
-.exam { align-content: space-between; gap: var(--s6); }
+.today-row:focus-visible { outline-offset: -6px; }
+
+/* Календарь: каждый квадрат один день, последний это экзамен */
+.exam { display: grid; align-content: space-between; gap: var(--s6); }
+.exam-n { font-size: min(34cqi, 10rem); line-height: 0.75; letter-spacing: -0.055em; margin-left: -0.04em; font-variant-numeric: proportional-nums lining-nums; }
+.exam-left p { margin-top: var(--s3); }
 .exam-date { width: auto; min-height: 48px; }
-.week { display: grid; grid-template-columns: repeat(7, minmax(0, 52px)); gap: 6px; }
-.week li { display: grid; gap: 4px; justify-items: center; font-size: var(--t-xs); }
+.week { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; }
+.week li { display: grid; gap: 6px; font-size: var(--t-xs); line-height: 1; }
+.week li:last-child { font-weight: 700; }
 .week i { width: 100%; aspect-ratio: 1; border: 1.5px dashed var(--ink-2); }
-.week .is-done i { background: var(--ink); border: 1.5px solid var(--ink); }
+.week .is-done i { background: var(--ink); border: 0; }
+.exam-map { --cell: min(44px, (100cqi - 1.75rem) / var(--cols)); display: flex; }
+.exam-map .week, .exam-days { display: grid; grid-template: repeat(7, var(--cell)) / none; gap: 0; }
+.exam-map .week li { grid-template-columns: 1.75rem var(--cell); gap: 0; align-items: center; }
+.exam-map .week i, .exam-days i { width: auto; height: calc(var(--cell) - 4px); margin-right: 4px; aspect-ratio: auto; }
+.exam-days { grid-auto-flow: column; grid-auto-columns: var(--cell); align-items: center; }
+.exam-days i { background: var(--ground); }
+.exam-days i:last-child { background: var(--yellow); border: var(--stroke) solid var(--ink); }
 
 /* ---------- Учить ---------- */
-.learn-part { align-content: space-between; }
-.learn-number { font-size: clamp(5rem, 11vw, 9rem); font-weight: 700; line-height: 0.8; letter-spacing: -0.05em; padding: 0.06em 0; }
-.topics { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s6) var(--s6); }
-.topics-head { display: grid; gap: var(--s3); align-content: end; min-height: 108px; padding-bottom: var(--s3); border-bottom: var(--stroke) solid var(--ink); }
-.topics-head .shape { --size: 44px; }
-.topics-link { display: flex; justify-content: space-between; align-items: center; gap: var(--s3); min-height: var(--tap); padding: 4px 0; line-height: 1.2; border-bottom: 1px solid var(--line-soft); text-decoration: none; }
-.topics-link:hover { text-decoration: underline; }
-.topics-link .num { font-weight: 650; }
+.learn-top { display: grid; grid-template: auto minmax(0, 1fr) / minmax(0, 5fr) minmax(0, 7fr); }
+.learn-due { grid-area: 1 / 2 / span 2; }
+.learn-part { display: grid; align-content: space-between; gap: var(--s6); }
+.learn-count { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--s5) var(--s6); align-items: end; }
+.learn-number { font-size: min(44cqi, 21rem); font-weight: 700; line-height: 0.76; letter-spacing: -0.065em; margin-left: -0.02em; padding: 0.02em 0.04em 0.03em 0; font-variant-numeric: proportional-nums lining-nums; }
+.learn-part .units { --unit: 22px; --unit-gap: 6px; }
+.learn-part .units.is-many { --unit: 11px; --unit-gap: 4px; }
+/* 252 слова: сетка всегда прямоугольная */
+.words-units { display: grid; grid-template-columns: repeat(28, minmax(0, 1fr)); gap: min(5px, 0.8cqi); max-width: 680px; }
+.words-units .unit { width: auto; height: auto; aspect-ratio: 1; }
+
+.topics { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.topics-part { padding: 0 0 var(--s7); }
+.topics-head .shape { --size: min(62cqi, 230px); display: block; }
+.topics-head .h-item { padding: var(--s5) var(--s5) var(--s3) var(--pad); }
+.topics-part ul { padding: 0 var(--s5) 0 var(--pad); }
+/* Линейка под строкой и есть доля верных ответов */
+.topics-link { position: relative; display: flex; justify-content: space-between; align-items: center; gap: var(--s3); min-height: 52px; padding: 6px 0 10px; line-height: 1.2; text-decoration: none; }
+.topics-link::before { content: ""; position: absolute; inset: auto 0 2px; border-top: 1.5px solid var(--ink); }
+.topics-link::after { content: ""; position: absolute; left: 0; bottom: 0; width: calc(var(--share, 0) * 100%); height: 6px; background: var(--ink); }
+.topics-link.is-new::before { border-top-style: dashed; opacity: 0.6; }
+.topics-link.is-new::after { display: none; }
+.topics-link:hover span:first-child { text-decoration: underline; text-underline-offset: 0.2em; }
+.topics-link .num { font-weight: 700; }
 
 /* ---------- Урок ---------- */
-.topic-top { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--s6) var(--s7); align-items: center; }
-.topic-top > .shape { --size: clamp(120px, 22vw, 320px); }
+.topic-top { display: grid; grid-template: minmax(0, 1fr) auto / auto minmax(0, 1fr); padding: 0; }
+.topic-top > .shape { --size: min(40cqi, 560px); grid-row: 1 / 3; align-self: end; }
+.topic-about { padding: var(--pad); grid-area: 1 / 2; }
 .topic-top .h-page + .note { margin-top: var(--s4); }
+.topic-share { grid-area: 2 / 2; display: flex; align-items: baseline; gap: 0.6em; padding: 0 var(--pad) var(--pad); }
+.topic-share b { font-size: var(--t-2xl); line-height: 0.76; letter-spacing: -0.05em; }
+.steps-big { gap: var(--s6); margin-top: var(--s4); }
+.steps-big .step { grid-template-columns: 1fr minmax(0, 7fr); gap: var(--s4); }
+.steps-big .step::before { display: block; width: auto; height: auto; background: none; color: inherit; font-size: clamp(3.5rem, 11cqi, 5.75rem); line-height: 0.76; letter-spacing: -0.05em; font-variant-numeric: proportional-nums lining-nums; }
+.steps-big .step p { padding: 0; font-size: var(--t-m); line-height: 1.4; max-width: 30em; }
 .traps { display: grid; }
-.traps li { padding: var(--s3) 0; border-top: 1px solid var(--ink-2); }
-.traps li:last-child { border-bottom: 1px solid var(--ink-2); }
-.lesson-try { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--s6) var(--s7); align-items: start; }
+.traps li { display: grid; grid-template-columns: 22px minmax(0, 1fr); gap: var(--s4); padding: var(--s4) 0; border-top: 1px solid var(--line-soft); font-size: var(--t-m); line-height: 1.35; }
+.traps .icon { margin-top: 0.15em; color: var(--red); }
+.lesson-try { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.lesson-ask { display: grid; align-content: space-between; gap: var(--s6); }
 .lesson-try .stem { margin-bottom: 0; }
 .lesson-try .fig { margin-top: 0; }
+.lesson-answer { display: grid; align-content: center; }
+.topic-next { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: var(--s4); padding-block: 0; padding-right: 0; min-height: 168px; }
+.topic-next .btn { justify-self: start; }
+.topic-next .shape { --size: 168px; }
+.topic-back { display: flex; align-items: center; }
 
 /* ---------- Слова ---------- */
-.words-main { min-height: 480px; align-content: start; }
+.words-side, .words-main { align-content: space-between; min-height: 480px; }
 .words-main h2:focus { outline: none; }
-.word { font-size: var(--t-xl); letter-spacing: -0.025em; }
-.word-example { font: 400 var(--t-read) / 1.6 var(--font-read); }
-.word-example b { font-weight: 650; }
-.choice-pick.is-right { border-color: var(--blue); background: var(--wash-good); box-shadow: inset 0 0 0 1.5px var(--blue); }
-.choice-pick.is-right .choice-letter { background: var(--blue); border-color: var(--blue); color: var(--on-blue); }
-.choice-pick.is-wrong { border-color: var(--red); background: var(--wash-bad); box-shadow: inset 0 0 0 1.5px var(--red); }
-.choice-pick.is-wrong .choice-letter { background: var(--red); border-color: var(--red); color: var(--on-red); }
-.choice-pick .choice-letter .icon { width: 16px; height: 16px; }
-.choice-pick[aria-disabled="true"] { cursor: default; }
-.choice-pick[aria-disabled="true"]:not(.is-right, .is-wrong) { background: transparent; border-color: var(--line-soft); color: var(--ink-2); }
-.word-list li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr) minmax(0, 2fr); gap: 2px var(--s4); padding: 10px 0; border-bottom: 1px solid var(--line-soft); line-height: 1.3; }
-.word-list .icon { width: 16px; height: 16px; margin-left: 8px; vertical-align: -2px; }
-.word-answer .btn-go { scroll-margin-block: 80px 16px; }
+
+.word-card { display: grid; grid-template: minmax(0, 1fr) auto / minmax(0, 7fr) minmax(0, 5fr); min-height: clamp(560px, 100dvh - 64px, 760px); }
+.word-face { grid-area: 1 / 1; display: grid; align-content: space-between; gap: var(--s6); }
+.word-side { grid-area: 1 / 2 / span 2; display: grid; grid-template-rows: auto minmax(0, 1fr); padding: 0; }
+.word-side > .h-item { padding: var(--pad) var(--pad) var(--s4); }
+.word-track { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s3) var(--s4); }
+.word-track .note { margin-right: auto; }
+.word-track .units { --unit: 18px; --unit-gap: 8px; }
+/* --len это число букв: слово всегда занимает ширину поля и никогда не переносится */
+.word { font-size: min(100cqi / (var(--len) * 0.61), 12rem); line-height: 1; letter-spacing: -0.045em; margin-left: -0.03em; white-space: nowrap; }
+.word-def { font-size: clamp(1.75rem, 7.6cqi, 4rem); line-height: 1.08; letter-spacing: -0.025em; }
 .word-ask { scroll-margin-top: 64px; }
+.word-ask:focus { outline: none; }
+.word-example { font: 400 clamp(1.125rem, 3cqi, 1.5rem) / 1.5 var(--font-read); max-width: 32em; }
+.word-example b { font-weight: 700; }
+
+.word-options { gap: 0; grid-auto-rows: minmax(72px, 1fr); }
+.word-options li { display: grid; border-top: var(--stroke) solid var(--ink); }
+.word-options .choice-pick { border: 0; padding: var(--s3) var(--pad); grid-template-columns: 40px minmax(0, 1fr); font-size: var(--t-m); line-height: 1.35; }
+.word-options .choice-pick:focus-visible { outline-offset: -5px; }
+.word-options .choice-letter { width: 40px; height: 40px; }
+.choice-pick.is-right { background: var(--wash-good); box-shadow: inset 10px 0 0 var(--blue); }
+.choice-pick.is-right .choice-letter { background: var(--blue); border-color: var(--blue); color: var(--on-blue); }
+.choice-pick.is-wrong { background: var(--wash-bad); box-shadow: inset 10px 0 0 var(--red); }
+.choice-pick.is-wrong .choice-letter { background: var(--red); border-color: var(--red); color: var(--on-red); }
+.choice-pick .choice-letter .icon { width: 18px; height: 18px; }
+.choice-pick[aria-disabled="true"] { cursor: default; }
+.choice-pick[aria-disabled="true"]:not(.is-right, .is-wrong) { background: transparent; color: var(--ink-2); }
+
+/* Короткий перевод стоит в одной строке с кнопкой, длинный занимает свою */
+.word-answer { grid-area: 2 / 1; display: flex; flex-wrap: wrap; gap: var(--s4) var(--s5); align-items: end; align-content: start; animation: open var(--mid) var(--ease); }
+.word-verdict { flex: 1 0 100%; display: flex; align-items: center; gap: var(--s3); font-weight: 650; }
+.word-verdict .icon { width: 18px; height: 18px; }
+.word-sign { display: grid; place-items: center; width: 32px; height: 32px; background: var(--ink); color: var(--on-ink); }
+.word-ru { flex: 1 1 auto; max-width: 100%; font-size: clamp(1.5rem, 8.4cqi, 4rem); font-weight: 700; line-height: 1; letter-spacing: -0.03em; overflow-wrap: break-word; }
+.word-answer .word-example { flex: 1 0 100%; max-width: none; font-size: var(--t-read); }
+.word-answer .btn-go { order: 1; scroll-margin-block: 80px 16px; }
+
+.word-list { columns: 2; column-gap: var(--s7); }
+.words-main .word-list { columns: 1; }
+.word-track .btn-text { min-height: 32px; padding-block: 0; }
+.word-list li { display: grid; grid-template-columns: 18px minmax(min-content, 1fr) minmax(min-content, 1fr); gap: 2px var(--s3); align-items: baseline; padding: var(--s3) 0; border-bottom: 1px solid var(--line-soft); line-height: 1.3; break-inside: avoid; }
+.word-list .unit { --unit: 14px; }
+.word-list b { font-size: var(--t-m); font-weight: 700; line-height: 1.15; }
+.word-list span[lang] { grid-column: 2 / -1; font-size: var(--t-xs); color: var(--ink-2); }
 .word-find { display: flex; align-items: center; gap: var(--s3); min-width: 0; }
 .word-find .select { width: 14rem; flex: 0 1 auto; }
 
 /* ---------- Темп ---------- */
-.pace-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); gap: var(--s6) var(--s7); }
-.pace { position: relative; display: flex; gap: 2px; height: 132px; border-bottom: var(--stroke) solid var(--ink); }
-.pace::after { content: ""; position: absolute; inset: auto 0 calc(var(--norm) * 100%); border-top: 1.5px dashed var(--ink); pointer-events: none; }
-.pace-bar { position: relative; flex: 1 1 0; min-width: 0; max-width: 40px; }
-.pace-bar::before { content: ""; position: absolute; inset: auto 0 0; height: calc(var(--h) * 100%); min-height: 3px; }
-.pace-bar:hover { background: color-mix(in srgb, var(--ink) 12%, transparent); }
-.pace-bar:focus-visible { outline-offset: 0; z-index: 1; }
+.pace-head { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--s5) 0; align-items: start; }
+.pace-tips { display: grid; gap: var(--s3); font-size: var(--t-m); line-height: 1.35; max-width: 36em; }
+.pace-head .key { grid-column: 1 / -1; }
+.pace-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.pace-part { display: grid; gap: var(--s5); padding-bottom: 0; padding-right: 0; }
+.pace-part:only-child { grid-column: 1 / -1; }
+.pace-time { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 0.5em; padding-right: var(--pad); }
+.pace-time b { flex: 1 0 100%; font-size: var(--t-m); }
+.pace-time .num { font-size: var(--t-xl); font-weight: 700; line-height: 1; letter-spacing: -0.03em; }
+/* Слева на пунктире подписано среднее время */
+.pace { position: relative; display: flex; gap: 0; height: 220px; margin-left: calc(2.6rem - var(--pad)); }
+.pace::before { content: attr(data-norm); position: absolute; right: calc(100% + 6px); bottom: calc(var(--norm) * 100%); translate: 0 50%; font-size: var(--t-xs); font-weight: 600; font-variant-numeric: tabular-nums; }
+.pace::after { content: ""; position: absolute; inset: auto 0 calc(var(--norm) * 100%); border-top: var(--stroke) dashed var(--ink); pointer-events: none; }
+.pace-bar { position: relative; flex: 1 1 0; min-width: 0; }
+.pace-bar::before { content: ""; position: absolute; inset: auto 1px 0 0; height: calc(var(--h) * 100%); min-height: 4px; }
+.field-pink .pace-bar::before { border-radius: 99px 99px 0 0; }
+.pace-bar:hover { background: color-mix(in srgb, var(--ink) 14%, transparent); }
+.pace-bar:focus-visible { outline-offset: -3px; z-index: 1; }
 .pace-bar.is-right::before, .pace-key.is-right { background: var(--blue); }
-.pace-bar.is-wrong::before, .pace-key.is-wrong { background: repeating-linear-gradient(135deg, var(--red) 0 4px, transparent 4px 6px); box-shadow: inset 0 0 0 1.5px var(--red); }
-.pace-bar.is-blank::before, .pace-key.is-blank { border: 1.5px solid var(--ink-2); }
+.pace-bar.is-wrong::before, .pace-key.is-wrong { background: repeating-linear-gradient(135deg, var(--red) 0 4px, transparent 4px 6px); box-shadow: inset 0 0 0 2px var(--red); }
+.pace-bar.is-blank::before, .pace-key.is-blank { border: 1.5px solid var(--ink); }
+.pace-bar.is-blank::before { border-bottom: 0; }
 .pace-key { width: 16px; height: 22px; }
-.pace-line { width: 28px; border-top: 1.5px dashed var(--ink); }
+.pace-line { width: 28px; border-top: var(--stroke) dashed var(--ink); }
 
 /* ---------- Ответ сразу и выделение ---------- */
 .verdict { display: flex; align-items: center; gap: var(--s3); font-size: var(--t-l); font-weight: 700; line-height: 1.1; }
 .verdict.is-right { color: var(--good); }
 .verdict.is-wrong { color: var(--bad); }
 .pane-in [role="group"]:focus { outline: none; }
-.nav-cell.is-answered.is-wrong { background: var(--red); border-color: var(--red); color: var(--on-red); }
+.nav-cell.is-answered.is-wrong { background: repeating-linear-gradient(135deg, var(--red) 0 3px, transparent 3px 6px) 0 100% / 100% 12px no-repeat, var(--ground); border-color: var(--red); color: var(--ink); }
+.legend .nav-cell.is-wrong { background-size: 100% 100%; }
+.timer-pause { display: flex; align-items: center; text-decoration: none; }
 ::highlight(marks) { background-color: var(--yellow); color: #000; }
 .marker { position: fixed; z-index: 25; translate: -50% -100%; min-height: var(--tap); padding: 0 18px; background: var(--ink); color: var(--on-ink); font-weight: 600; font-size: var(--t-xs); }
 .marker.is-below { translate: -50% 0; }
 
 @media (max-width: 1023px) {
-  .topics { grid-template-columns: 1fr 1fr; }
+  .learn-top { grid-template: none / minmax(0, 1fr); }
+  .learn-due { grid-area: auto; }
+  .topics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  /* Фигура и доля рядом, текст под ними во всю ширину */
+  .topic-top { grid-template: auto auto / auto minmax(0, 1fr); }
+  .topic-top > .shape { --size: 46cqi; grid-row: 1; }
+  .topic-share { grid-area: 1 / 2; flex-direction: column; justify-content: flex-end; gap: var(--s3); padding: var(--pad); line-height: 1.2; }
+  .topic-about { grid-area: 2 / 1 / auto / span 2; }
   .lesson-try { grid-template-columns: minmax(0, 1fr); }
-  .words-main { min-height: 0; }
+  .words-side, .words-main { min-height: 0; }
+  .word-card { grid-template: none / minmax(0, 1fr); min-height: 0; }
+  .word-face, .word-side, .word-answer { grid-area: auto; }
 }
 @media (max-width: 767px) {
+  .today { grid-auto-flow: row; }
+  .today li:has(.field-ink) + li .field-ink { border-left: 0; border-top: 1px solid var(--line-soft); }
+  .today-row, .today li:first-child .today-row { grid-template: auto auto / 7.4rem minmax(0, 1fr); gap: var(--s3) var(--s4); align-content: center; align-items: center; min-height: 128px; padding: var(--s5) var(--pad); }
+  .today-n { font-size: 3.5rem; grid-area: 1 / 1; }
+  .today-row > .units, .today-row > .shape { grid-area: 2 / 2; --unit: 9px; }
+  .today-row > .shape { --size: 48px; }
+  .today-row > span:last-child { grid-area: 1 / 2; }
+  .learn-count { grid-template-columns: minmax(0, 1fr); }
+  .learn-part .units { --unit: 18px; }
+  .learn-part .btn-lg { font-size: var(--t-m); }
+  .words-units { grid-template-columns: repeat(21, minmax(0, 1fr)); }
   .topics { grid-template-columns: minmax(0, 1fr); }
-  .topics-head { min-height: 0; grid-template-columns: auto minmax(0, 1fr); align-items: center; }
-  .topics-head .shape { --size: 32px; }
-  .topic-top { grid-template-columns: minmax(0, 1fr); gap: var(--s4); }
-  .topic-top > .shape { --size: 88px; }
+  .topics-part { padding-bottom: var(--s5); }
+  .topics-head { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; }
+  .topics-head .shape { --size: 104px; }
+  .topics-head .h-item { padding: 0 var(--pad) 0 var(--s4); font-size: var(--t-l); }
+  .topics-part ul { padding: var(--s3) var(--pad) 0; }
   .topic-top .h-page { font-size: clamp(2rem, 10.5vw, 2.75rem); overflow-wrap: break-word; }
-  .word-list li { display: flex; flex-wrap: wrap; gap: 2px var(--s3); }
-  .word-list li span:last-child { flex: 1 0 100%; color: var(--ink-2); font-size: var(--t-xs); }
-  .today-row { grid-template-columns: 3.6rem minmax(0, 1fr); }
-  .pace { height: 104px; }
+  .traps li { font-size: var(--t-s); }
+  .steps-big .step { grid-template-columns: 3rem minmax(0, 1fr); }
+  .steps-big .step p { font-size: var(--t-s); }
+  .topic-next { min-height: 112px; }
+  .topic-next .shape { --size: 112px; }
+  .word-face { gap: var(--s5); }
+  .word-side > .h-item { padding-top: var(--s4); padding-bottom: var(--s3); }
+  .word-options { grid-auto-rows: auto; }
+  .word-options .choice-pick { min-height: 64px; padding-block: 10px; grid-template-columns: 32px minmax(0, 1fr); font-size: 1.0625rem; }
+  .word-options .choice-letter { width: 32px; height: 32px; }
+  .word-track .units { --unit: 14px; --unit-gap: 7px; }
+  .word-list { columns: 1; }
+  .pace-head, .pace-list { grid-template-columns: minmax(0, 1fr); }
+  .pace-tips { font-size: var(--t-s); }
+  .pace { height: 150px; }
+}
+/* Самый узкий телефон: длинный перевод встаёт под слово, уровни сложности чуть мельче. */
+@media (max-width: 400px) {
+  .word-list li { grid-template-columns: 18px minmax(0, 1fr); }
+  .word-list li > span { grid-column: 2; }
+  .train-top .filter-btn { padding-inline: 4px; }
 }

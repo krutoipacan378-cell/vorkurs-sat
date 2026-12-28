@@ -1,5 +1,6 @@
 import { useEffect, useRef, type CSSProperties, type ReactNode } from 'react';
-import { domainById, skillById } from '../engine/skills.ts';
+import { WORDS } from '../content/words.ts';
+import { domainById, skillById, type Domain } from '../engine/skills.ts';
 import type { Range } from '../engine/types.ts';
 import { pct } from '../lib/format.ts';
 import type { SkillStat } from '../lib/stats.ts';
@@ -8,6 +9,14 @@ export const css = (v: Record<`--${string}`, string | number>) => v as CSSProper
 export const Icon = ({ name }: { name: string }) => <i className={`icon icon-${name}`} aria-hidden="true" />;
 export const Shape = ({ domain, fill = 1, className = '', style = {} }: { domain: string; fill?: number; className?: string; style?: Record<`--${string}`, string | number> }) => (
   <i className={`shape shape-${domain} ${className}`} style={css({ '--fill': Number(fill.toFixed(3)), ...style })} aria-hidden="true" />
+);
+
+/** Одна отметка: один вопрос или одно слово. Круг это R&W и слова, квадрат Math. Контур: не начато, половина: в работе, заливка: готово или пора. */
+export interface Mark { sq?: boolean; is?: 'full' | 'half' | 'miss' | 'now' }
+export const Unit = ({ sq, is }: Mark) => <i className={`unit ${sq ? 'unit-sq' : ''} ${is ? `is-${is}` : ''}`} aria-hidden="true" />;
+export const Units = ({ of, many }: { of: Mark[]; many?: boolean }) => <span className={`units ${many ? 'is-many' : ''}`} aria-hidden="true">{of.map((m, i) => <Unit key={i} {...m} />)}</span>;
+export const WordUnits = ({ known, going }: { known: number; going: number }) => (
+  <div className="units words-units" role="img" aria-label={`Выучено ${known} из ${WORDS.length}, в работе ${going}`}>{WORDS.map((w, i) => <Unit key={w.id} is={i < known ? 'full' : i < known + going ? 'half' : undefined} />)}</div>
 );
 
 export const rangeText = (r: Range) => `${r.low}–${r.high}`;
@@ -58,4 +67,9 @@ export function Sheet({ title, onClose, children }: { title: string; onClose: ()
   );
 }
 
+/** Заливка фигуры домена: доля верных по всем его темам. Без данных остаётся чертёж. */
+export function domainShape(by: Record<string, SkillStat>, d: Domain) {
+  const n = d.skills.reduce((s, k) => s + by[k.id]!.all.n, 0), ok = d.skills.reduce((s, k) => s + by[k.id]!.all.ok, 0);
+  return { fill: n ? ok / n : 0, className: n ? '' : 'shape-empty' };
+}
 export const domainOfSkill = (id: string) => domainById[skillById[id]!.domain]!;

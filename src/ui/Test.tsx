@@ -143,7 +143,7 @@ function Module({ run }: { run: TestRun }) {
         <h1 className="test-title">{run.kind === 'drill' ? drillName(run) : secName(m.section)}<small>{run.kind === 'drill' ? secName(q.section) : `Модуль ${m.index}`}</small></h1>
         <div className={`timer ${hideTime && !low ? 'is-hidden' : ''} ${low ? 'is-low' : ''}`} role="timer" aria-label={`Осталось ${clock(left)}`}>
           <span className="timer-time num">{clock(left)}</span>
-          {!low && <button className="timer-toggle" type="button" onClick={() => setHideTime(!hideTime)}>{hideTime ? 'Показать время' : 'Скрыть'}</button>}
+          {locked ? <span className="timer-toggle timer-pause">Пауза</span> : !low && <button className="timer-toggle" type="button" onClick={() => setHideTime(!hideTime)}>{hideTime ? 'Показать время' : 'Скрыть'}</button>}
         </div>
         <div className="tools">
           {math && <button className="tool" type="button" aria-pressed={calc} onClick={() => { setCalc(!calc); setCalcUsed(true); }}><Icon name="calc" /><span>Desmos</span></button>}
@@ -169,9 +169,9 @@ function Module({ run }: { run: TestRun }) {
         <button className="nav-open num" type="button" aria-expanded={nav} aria-controls="navigator" onClick={() => setNav(!nav)}>{at + 1} из {n} <Icon name="up" /></button>
         <section className="navigator" id="navigator" aria-label="Вопросы модуля" hidden={!nav}>
           <div className="navigator-head"><h2 className="h-item">{name}</h2><button className="btn btn-icon" type="button" onClick={closeNav} aria-label="Закрыть"><Icon name="close" /></button></div>
-          <Legend />
+          <Legend instant={run.instant} />
           <Cells m={m} at={at} onPick={jump} />
-          <div><button className="btn" type="button" onClick={() => { setNav(false); setSheet('review'); }}>Проверить и сдать</button></div>
+          <div><button className="btn" type="button" onClick={() => { setNav(false); setSheet('review'); }}>{run.kind === 'drill' ? 'Закончить тренировку' : 'Проверить и сдать'}</button></div>
         </section>
         {ask ? <button className="btn btn-go" type="button" onClick={check}>Ответить</button>
           : <button className="btn btn-go" type="button" onClick={() => (at < n - 1 ? jump(at + 1) : setSheet('review'))}>{at < n - 1 ? (run.instant && !locked ? 'Пропустить' : 'Дальше') : run.instant ? 'Закончить' : 'Проверить'}</button>}
@@ -183,7 +183,7 @@ function Module({ run }: { run: TestRun }) {
         </button>
       )}
       {sheet === 'formulas' && <Sheet title="Формулы" onClose={() => setSheet(null)}><Formulas /></Sheet>}
-      {sheet === 'review' && <Review m={m} at={at} drill={run.kind === 'drill'} onPick={(i) => { setSheet(null); jump(i); }} onClose={() => setSheet(null)} />}
+      {sheet === 'review' && <Review m={m} at={at} drill={run.kind === 'drill'} instant={run.instant} onPick={(i) => { setSheet(null); jump(i); }} onClose={() => setSheet(null)} />}
       {sheet === 'exit' && (
         <Sheet title="Выйти из теста?" onClose={() => setSheet(null)}>
           <p>Ответы сохранятся, таймер остановится. Продолжить можно с главной страницы.</p>
@@ -203,29 +203,29 @@ export function Source({ q }: { q: Question }) {
   );
 }
 
-const Legend = () => (
+const Legend = ({ instant }: { instant?: boolean }) => (
   <div className="legend">
     <span className="legend-item"><i className="nav-cell is-current" />Сейчас</span>
-    <span className="legend-item"><i className="nav-cell is-answered" />Есть ответ</span>
+    {instant ? <><span className="legend-item"><i className="nav-cell is-answered" />Верно</span><span className="legend-item"><i className="nav-cell is-answered is-wrong" />Ошибка</span></> : <span className="legend-item"><i className="nav-cell is-answered" />Есть ответ</span>}
     <span className="legend-item"><i className="nav-cell" />Нет ответа</span>
     <span className="legend-item"><i className="nav-cell is-marked" />Помечен</span>
   </div>
 );
 const Cells = ({ m, at, onPick }: { m: ModuleRun; at: number; onPick: (i: number) => void }) => (
   <div className="nav-grid">
-    {m.answers.map((a, i) => (
-      <button key={i} type="button" className={`nav-cell num ${a.value ? 'is-answered' : ''} ${a.checked && !isCorrect(m.questions[i]!, a.value) ? 'is-wrong' : ''} ${a.marked ? 'is-marked' : ''} ${i === at ? 'is-current' : ''}`} aria-current={i === at ? 'step' : undefined}
-        aria-label={`Вопрос ${i + 1}, ${a.value ? 'есть ответ' : 'нет ответа'}${a.marked ? ', помечен' : ''}`} onClick={() => onPick(i)}>{i + 1}</button>
-    ))}
+    {m.answers.map((a, i) => { const ok = isCorrect(m.questions[i]!, a.value), state = a.checked ? (ok ? 'верно' : 'ошибка') : a.value ? 'есть ответ' : 'нет ответа'; return (
+      <button key={i} type="button" className={`nav-cell num ${a.value ? 'is-answered' : ''} ${a.checked && !ok ? 'is-wrong' : ''} ${a.marked ? 'is-marked' : ''} ${i === at ? 'is-current' : ''}`} aria-current={i === at ? 'step' : undefined}
+        aria-label={`Вопрос ${i + 1}, ${state}${a.marked ? ', помечен' : ''}`} onClick={() => onPick(i)}>{i + 1}</button>
+    ); })}
   </div>
 );
 
-function Review({ m, at, drill, onPick, onClose }: { m: ModuleRun; at: number; drill: boolean; onPick: (i: number) => void; onClose: () => void }) {
+function Review({ m, at, drill, instant, onPick, onClose }: { m: ModuleRun; at: number; drill: boolean; instant?: boolean; onPick: (i: number) => void; onClose: () => void }) {
   const none = m.answers.filter((a) => !a.value).length, marked = m.answers.filter((a) => a.marked).length;
   return (
     <Sheet title={drill ? 'Закончить тренировку?' : 'Сдать модуль?'} onClose={onClose}>
       <p>{none ? `Без ответа ${nQuestions(none)}. Штрафа за ошибку нет, лучше угадать.` : 'На все вопросы есть ответ.'}{marked > 0 && ` Помечено: ${marked}.`}{!drill && ` Осталось ${clock(m.left)}, вернуться в модуль потом нельзя.`}</p>
-      <Legend />
+      <Legend instant={instant} />
       <Cells m={m} at={at} onPick={onPick} />
       <div className="actions actions-split"><button className="btn btn-back" type="button" onClick={onClose}>К вопросам</button><button className="btn btn-go" type="button" onClick={submit}>{drill ? 'Закончить' : 'Сдать модуль'}</button></div>
     </Sheet>

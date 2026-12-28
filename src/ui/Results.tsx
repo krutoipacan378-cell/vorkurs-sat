@@ -41,12 +41,12 @@ export function Results({ run }: { run?: TestRun }) {
   const domains = DOMAINS.map((d) => { const xs = all.filter((x) => skillById[x.q.skill]?.domain === d.id); return { d, n: xs.length, ok: xs.filter((x) => x.ok).length }; }).filter((x) => x.n);
 
   // Полоска темпа открывает вопрос: он может быть скрыт фильтром.
-  const show1 = (id: string) => { setOnly('all'); setOpen(id); requestAnimationFrame(() => document.getElementById(`q-${id}`)?.scrollIntoView({ block: 'center' })); };
+  const show1 = (id: string) => { setOnly('all'); setOpen(id); requestAnimationFrame(() => { const row = document.getElementById(`q-${id}`)?.querySelector<HTMLElement>('.q-row'); row?.scrollIntoView({ block: 'center' }); row?.focus({ preventScroll: true }); }); };
 
   return (
     <>
       <section className="field field-yellow result-top">
-        <div className="result-meta"><h1 className="h-part">{kindName(run)}, {dayOf(run.finishedAt ?? run.startedAt)}</h1><p>Верно {right} из {all.length}</p></div>
+        <div className="result-meta"><h1 className="h-part">{kindName(run)}, {dayOf(run.finishedAt ?? run.startedAt)}</h1>{r && <p>Верно {right} из {all.length}</p>}</div>
         {r ? <><RangeNumber r={r} /><Scale r={r} min={sc?.total ? 400 : 200} max={sc?.total ? 1600 : 800} /><p className="note">Это оценка. Формулу перевода College Board не публикует, поэтому балл показан диапазоном. <a href="#/about">Как он считается</a></p></>
           : <p className="range-number" aria-label={`Верно ${right} из ${all.length}`}>{right}/{all.length}</p>}
       </section>
@@ -116,15 +116,19 @@ function Pace({ run, onPick }: { run: TestRun; onPick: (id: string) => void }) {
     blank > 0 && run.kind !== 'drill' && `Без ответа ${nQuestions(blank)}. Штрафа за ошибку нет, ставь хотя бы наугад.`,
   ].filter(Boolean);
   return (
-    <section className="field field-plaster stack stack-l">
-      <h2 className="h-block">Темп</h2>
+    <section aria-label="Темп">
+      <div className="field field-plaster pace-head">
+        <h2 className="h-block">Темп</h2>
+        <div className="pace-tips">{tip.length ? tip.map((t) => <p key={String(t)}>{t}</p>) : <p>Темп ровный. Нажми на столбик, чтобы открыть вопрос.</p>}</div>
+        <div className="key"><span className="key-item"><i className="pace-key is-right" />Верно</span><span className="key-item"><i className="pace-key is-wrong" />Ошибка</span><span className="key-item"><i className="pace-key is-blank" />Без ответа</span><span className="key-item"><i className="pace-line" />Среднее время на вопрос</span></div>
+      </div>
       <div className="pace-list">
         {run.modules.map((m, mi) => {
-          const norm = m.limit / m.questions.length, used = m.answers.reduce((s, a) => s + a.spent, 0), top = Math.max(norm * 2, ...m.answers.map((a) => a.spent));
+          const norm = m.limit / m.questions.length, used = m.answers.reduce((s, a) => s + a.spent, 0), top = Math.max(norm * 2, ...m.answers.map((a) => a.spent)), drill = run.kind === 'drill';
           return (
-            <div key={mi} className="pace-part stack">
-              <p><b>{run.kind === 'drill' ? 'Все вопросы' : `${m.section === 'rw' ? 'R&W' : 'Math'}, модуль ${m.index}`}</b> <span className="num">{clock(used)}{run.kind !== 'drill' && ` из ${clock(m.limit)}`}</span></p>
-              <div className="pace" style={css({ '--norm': norm / top })}>
+            <div key={mi} className={`field field-${drill ? 'plaster' : m.section === 'rw' ? 'pink' : 'sky'} pace-part`}>
+              <p className="pace-time"><b>{drill ? 'Все вопросы' : `${m.section === 'rw' ? 'R&W' : 'Math'}, модуль ${m.index}`}</b><span className="num">{clock(used)}</span>{!drill && <span>из {clock(m.limit)}</span>}</p>
+              <div className="pace" data-norm={clock(norm)} style={css({ '--norm': norm / top })}>
                 {m.questions.map((q, i) => {
                   const a = m.answers[i] ?? { spent: 0 }, ok = isCorrect(q, a.value), id = `${mi}.${i}`;
                   return <button key={i} type="button" className={`pace-bar ${a.value ? (ok ? 'is-right' : 'is-wrong') : 'is-blank'}`} style={css({ '--h': a.spent / top })} title={`Вопрос ${i + 1}: ${clock(a.spent)}`} aria-label={`Вопрос ${i + 1}, ${a.value ? (ok ? 'верно' : 'ошибка') : 'без ответа'}, ${clock(a.spent)}`} onClick={() => onPick(id)} />;
@@ -134,8 +138,6 @@ function Pace({ run, onPick }: { run: TestRun; onPick: (id: string) => void }) {
           );
         })}
       </div>
-      <div className="key"><span className="key-item"><i className="pace-key is-right" />Верно</span><span className="key-item"><i className="pace-key is-wrong" />Ошибка</span><span className="key-item"><i className="pace-key is-blank" />Без ответа</span><span className="key-item"><i className="pace-line" />Среднее время на вопрос</span></div>
-      <p className="text">{tip.length ? tip.join(' ') : 'Темп ровный. Нажми на столбик, чтобы открыть вопрос.'}</p>
     </section>
   );
 }
