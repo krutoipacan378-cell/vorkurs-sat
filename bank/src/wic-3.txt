@@ -1,0 +1,326 @@
+=== wic-79 | 1
+P: The old oak desk has survived three moves, a flood, and two generations of restless children. Its owners say that it is so ______ that they expect their grandchildren to use it, too.
++ sturdy || Стол всё пережил: он прочный.
+- ordinary || Обычность не объясняет, почему он служит так долго.
+- fragile || Хрупкий стол не пережил бы переездов и потопа.
+- expensive || О цене в тексте ничего нет.
+
+=== wic-80 | 1
+P: Visitors to the cave are asked not to touch the walls. Even a light touch leaves oil from the skin on the rock, and over the years thousands of such touches can ______ paintings that are 15,000 years old.
++ ruin || Просьба не трогать нужна, потому что касания портят рисунки.
+- copy || Прикосновение ничего не копирует.
+- brighten || Жир с кожи не делает краски ярче, и запрещать это было бы незачем.
+- reveal || Если бы касания открывали рисунки, запрет был бы странным.
+
+=== wic-81 | 1
+P: Early in her career, the reporter wrote about whatever her editor needed: weather, sports, local elections. Only later did she ______ in science news, the subject for which she is now known.
++ specialize || Сначала обо всём, потом об одном: она стала специалистом.
+- compete || О соперничестве речи нет.
+- doubt || Сомнение не сделало бы её известной в этой теме.
+- appear || «Появиться в новостях» — не то же, что писать о науке.
+
+=== wic-82 | 1
+P: The river is not deep, but it should not be ______. Each spring, hikers who assume that they can simply walk across it are knocked over by the current.
++ underestimated || Туристы считают реку безобидной и падают: её недооценивают.
+- photographed || Фотографировать реку безопасно.
+- protected || Опасность для туристов не причина не беречь реку.
+- explored || Речь об ошибочной оценке силы реки, а не об изучении.
+
+=== wic-83 | 1
+P: Most owls hunt at night, but the burrowing owl is often ______ during the day. Birdwatchers can see it standing outside its nest at noon, bobbing its head and chasing grasshoppers.
++ active || Днём её видят за охотой, значит она не спит.
+- silent || О звуках речи нет.
+- invisible || Наоборот, её легко увидеть в полдень.
+- asleep || Спящая сова не гонялась бы за кузнечиками.
+
+=== wic-84 | 1
+P: The two recipes are nearly ______. They call for the same flour, the same oven temperature, and the same baking time, and they differ only in the amount of salt.
++ identical || Разница только в соли, остальное совпадает.
+- original || Оригинальность не следует из совпадений.
+- impossible || По рецептам явно пекут.
+- popular || О популярности ничего не сказано.
+
+=== wic-85 | 1
+P: The town's plan to build a theater was ______ in 2008, when money ran out. Ten years later, a gift from a former resident allowed builders to start again.
++ abandoned || Деньги кончились, и строить начали заново лишь через десять лет.
+- celebrated || Нехватка денег не повод праздновать.
+- completed || Если бы план выполнили, начинать снова не пришлось бы.
+- discovered || План был известен и раньше.
+
+=== wic-86 | 1
+P: Coral looks like a plant or a colorful rock, but it is in fact made up of tiny animals. This surprising fact is hard to see without a microscope, so guides at the aquarium always ______ it to young visitors.
++ point out || Факт незаметен глазу, поэтому гиды специально обращают на него внимание.
+- leave out || Тогда посетители так и не узнали бы о нём.
+- give up || «Отказаться от факта» по смыслу не подходит.
+- wear out || «Износить факт» нельзя.
+
+=== wic-87 | 1
+P: Because the desert tortoise can store a large amount of water in its body, it is able to ______ for as long as a year without drinking. Few other animals its size could do the same.
++ survive || Запас воды позволяет прожить без питья.
+- shrink || Уменьшение не связано со способностью хранить воду.
+- wander || О путешествиях речи нет, важна именно жизнь без воды.
+- hesitate || Колебаться без воды — бессмыслица.
+
+=== wic-88 | 1
+P: The following text is from a short story.
+
+Grandmother's house was never quiet. Doors slammed, kettles sang, and cousins ran in and out at every hour. When the last car had gone on Sunday evening, though, a stillness fell over the rooms, and she sat down at the table with a long, contented breath.
+Q: As used in the text, what does the word "stillness" most nearly mean?
++ Silence || Весь день шум, а после отъезда гостей наступила тишина.
+- Sadness || Она вздыхает довольно, грусти нет.
+- Darkness || О свете ничего не сказано.
+- Coldness || О холоде тоже.
+
+=== wic-89 | 2
+P: Critics have called the composer's new symphony a break with everything he wrote before. In fact, the work's most surprising harmonies are ______ in his student pieces, where they appear briefly and then vanish.
++ foreshadowed || Гармонии мелькали уже в ранних работах, то есть были предвещены.
+- condemned || В ранних пьесах их не осуждают, а используют.
+- concealed || Они «появляются», а не спрятаны.
+- resolved || Речь о первом появлении, а не о разрешении.
+
+=== wic-90 | 2
+P: Sea otters keep warm not with a layer of fat but with fur, the ______ of any animal: as many as a million hairs grow on a single square inch of skin. The otters spend hours each day cleaning it.
++ densest || Миллион волос на квадратный дюйм — это густота.
+- longest || О длине волос не сказано.
+- rarest || Редкость меха не следует из числа волос.
+- lightest || О весе или цвете речи нет.
+
+=== wic-91 | 2
+P: For decades, the theory was treated as settled. The new measurements do not disprove it, but they have ______ the debate, and researchers who had moved on to other subjects are now publishing papers about it again.
++ revived || Спор считался закрытым, а теперь о нём снова пишут.
+- settled || Он как раз снова открыт.
+- simplified || О простоте речи нет.
+- avoided || Измерения спор вызвали, а не обошли.
+
+=== wic-92 | 2
+P: The museum's director is known for being frank about money. When reporters asked about the cost of the new roof, she did not ______: the repairs, she said at once, would take a third of the annual budget.
++ equivocate || Она прямолинейна и сразу назвала цену, то есть не увиливала.
+- elaborate || Она как раз дала подробность.
+- apologize || Об извинениях речи нет, важна прямота.
+- calculate || Подсчёт с откровенностью не связан.
+
+=== wic-93 | 2
+P: Many plants of the high mountains grow in low, rounded cushions. The shape is not ______; by hugging the ground, the plants escape the wind and hold on to the little heat that the soil gives off.
++ accidental || У формы есть польза, она не случайна.
+- effective || Форма как раз действует.
+- permanent || О постоянстве формы речи нет.
+- visible || Форма видна, и дальше объясняется её польза, а не заметность.
+
+=== wic-94 | 2
+P: Unlike her brother, who announced each of his plans to the whole family, Leonor was ______ about hers. Her parents learned that she had applied to the academy only when the letter of acceptance arrived.
++ secretive || Родители узнали только из письма: она скрывала планы.
+- anxious || Тревога не противопоставлена объявлениям брата.
+- realistic || О реалистичности планов речи нет.
+- boastful || Это описание брата, а не Леонор.
+
+=== wic-95 | 2
+P: The first maps of the seafloor were made by lowering weighted ropes from ships, a method so slow that whole oceans were represented by a few hundred points. Sound-based instruments ______ these scattered measurements with continuous lines of data.
++ supplanted || Новый способ пришёл на смену старому.
+- imitated || Непрерывные линии не подражают редким точкам.
+- confirmed || Главное здесь — смена способа, а не проверка.
+- confused || Приборы не запутали данные, а улучшили.
+
+=== wic-96 | 2
+P: The following text is from a novel. Captain Reyes has just been told that the harbor is closed.
+
+He took the news with a nod and asked for the loan of a lantern. There was no use in raising his voice; the harbormaster was a small man with a large stamp, and it was the stamp that governed.
+Q: As used in the text, what does the word "governed" most nearly mean?
++ Decided the matter || Решает печать, то есть полномочия, а не сам человек.
+- Ruled a country || Речь о порте, а не о государстве.
+- Behaved politely || О вежливости печати говорить нельзя.
+- Explained the reason || Печать ничего не объясняет.
+
+=== wic-97 | 2
+P: In the 1970s, the neighborhood's murals were painted over almost as quickly as they appeared. Today the city ______ the work of the same artists, paying for new walls and offering guided tours.
++ champions || Раньше закрашивали, теперь платят и показывают: поддерживает.
+- tolerates || Терпеть — слишком слабо: город платит за новые росписи.
+- overlooks || Город замечает и оплачивает работы.
+- imitates || Город не рисует сам.
+
+=== wic-98 | 2
+P: A single experiment is rarely enough. Because chance can produce a striking result once, scientists place more trust in findings that other laboratories have been able to ______.
++ reproduce || Доверяют тому, что удалось повторить другим.
+- advertise || Реклама не защищает от случайности.
+- predict || Дело в повторении опыта, а не в предсказании.
+- challenge || Оспоренному результату доверяли бы меньше.
+
+=== wic-99 | 3
+P: Biographers have long described the physicist as indifferent to politics. Her recently opened letters ______ that portrait: in them she follows elections closely, drafts petitions, and scolds colleagues who fail to vote.
++ belie || Письма показывают обратное, то есть опровергают портрет.
+- embellish || Украсить портрет — значит сохранить его, а он рушится.
+- corroborate || Письма противоречат образу, а не подтверждают.
+- anticipate || Опережать портрет письма не могут, суть в противоречии.
+
+=== wic-100 | 3
+P: The treaty's language was deliberately ______. Each side could read the crucial clause as a victory, and it was precisely this double meaning, the historian argues, that allowed both to sign.
++ ambiguous || У пункта два прочтения, это и есть двусмысленность.
+- conciliatory || Примирительный тон не то же, что двойной смысл.
+- verbose || Дело не в многословии.
+- binding || Обязательность не объясняет разных прочтений.
+
+=== wic-101 | 3
+P: It would be ______ to conclude from one mild winter that the glacier has stopped retreating. Its length has varied from year to year for a century, and the long downward trend is visible only across decades.
++ rash || По одному году делать вывод опрометчиво.
+- prudent || Автор как раз предостерегает от такого вывода.
+- redundant || Вывод не лишний, а необоснованный.
+- candid || Честность тут ни при чём.
+
+=== wic-102 | 3
+P: The essayist's prose has been praised for its spontaneity, yet her notebooks show that the effect was ______: a sentence that seems tossed off in passing often went through a dozen drafts.
++ contrived || Кажущаяся лёгкость создавалась намеренно, через десяток черновиков.
+- unintended || Черновики показывают намерение.
+- diminished || Эффект не ослаблен, его хвалят.
+- commonplace || О распространённости эффекта речи нет.
+
+=== wic-103 | 3
+P: Economists once assumed that consumers compare prices exhaustively. Observation suggests a more ______ process, in which shoppers settle on the first item that seems good enough and look no further.
++ perfunctory || Берут первое подходящее и дальше не смотрят: сравнение поверхностное.
+- rigorous || Это старое предположение, а его отвергли.
+- competitive || О соперничестве речи нет.
+- transparent || Прозрачность не противопоставлена полному сравнению.
+
+=== wic-104 | 3
+P: The committee's report acknowledges that the evidence on both sides is thin. It nevertheless ends with a recommendation so ______ that a reader who saw only the last page would suppose the question to have been closed long ago.
++ categorical || Рекомендация звучит безоговорочно, будто вопрос закрыт.
+- tentative || Осторожный вывод не создал бы такого впечатления.
+- obscure || Неясный вывод не выглядел бы окончательным.
+- belated || О сроках речи нет.
+
+=== wic-105 | 3
+P: Although the two manuscripts were copied in the same monastery, their differences cannot be ______ the carelessness of a single scribe. They follow a consistent pattern, one that suggests two separate sources.
++ ascribed to || Различия нельзя приписать небрежности: в них есть система.
+- reconciled with || С небрежностью их не «примиряют», речь о причине.
+- distinguished from || Смысл не в том, что их нельзя отличить от небрежности.
+- substituted for || Замена тут ни при чём.
+
+=== wic-106 | 3
+P: The senator's supporters call him principled, his critics call him stubborn, and both are describing the same trait: once he has taken a position, he is ______, whatever the cost to his career.
++ intransigent || Он не уступает ни при каких условиях.
+- magnanimous || О великодушии речи нет.
+- circumspect || Осторожный берёг бы карьеру.
+- irresolute || Нерешительный менял бы позицию.
+
+=== wic-107 | 3
+P: The following text is from a novel. Miss Averill has been asked for her opinion of a neighbor's garden.
+
+"It is very bright," said Miss Averill, after a pause in which she appeared to try several words and put them back. The neighbor, who had expected more, thanked her warmly, and only on the way home began to turn the remark over and to find that it had an underside.
+Q: As used in the text, what does the phrase "turn the remark over" most nearly mean?
++ Think carefully about the remark || Сосед обдумывает слова и находит в них скрытый смысл.
+- Repeat the remark to others || Он идёт домой один и никому не пересказывает.
+- Reject the remark as false || Он не спорит с замечанием, а вдумывается в него.
+- Change the wording of the remark || Слова остаются прежними, меняется понимание.
+
+=== wic-108 | 3
+P: Reviewers have faulted the exhibition for offering no explanation of how its objects are related. The omission is not an oversight, the curator replies; the show means to ______ the visitor's own connections, which a printed guide would only crowd out.
++ elicit || Цель выставки — вызвать собственные ассоциации посетителя.
+- preclude || Помешать ассоциациям мог бы печатный гид, а не замысел куратора.
+- authenticate || Подтверждать подлинность связей никто не собирается.
+- summarize || Выставка ничего не обобщает, объяснений в ней нет.
+
+=== wic-109 | 3
+P: That the inventor worked alone is a legend she did little to discourage. Her account books are more ______, recording weekly payments to four assistants.
++ forthcoming || Книги откровеннее неё: в них видны выплаты помощникам.
+- laudatory || Записи о выплатах никого не хвалят.
+- intricate || Важна не сложность книг, а то, что они сообщают правду.
+- speculative || Записи о платежах точны, а не предположительны.
+
+=== wic-110 | 3
+P: The drug's early promise proved ______. In larger trials, the benefit that had excited researchers shrank by half, then disappeared altogether. Its makers have ended the program.
++ illusory || Польза исчезла: надежда была мнимой.
+- infectious || О заразительности речи нет.
+- enduring || Обещание как раз не подтвердилось.
+- negligible || Ранние надежды были велики; «ничтожным» оказался эффект, а не они.
+
+=== wic-111 | 3
+P: Defenders of the old courthouse concede that the building is inconvenient. Their case rests not on its usefulness but on the claim that its demolition would ______ the town of the one structure its residents recognize as their own.
++ divest || «Divest of» — лишить: город потерял бы единственный символ.
+- absolve || «Absolve of» — освободить от вины, а вины тут нет.
+- apprise || «Apprise of» — сообщить, а речь о потере.
+- convince || «Convince of» — убедить, снос никого не убеждает.
+
+=== wic-112 | 3
+P: The philosopher's examples are homely ones, teapots and umbrellas and unpaid bills, but the problem they serve to introduce is anything but ______; it has troubled the ablest minds for two thousand years.
++ trivial || Примеры простые, а проблема вовсе не пустяковая.
+- profound || «Anything but profound» значило бы, что проблема мелкая.
+- perplexing || Проблема как раз ставила в тупик лучшие умы.
+- ancient || Ей две тысячи лет, она как раз древняя.
+
+=== wic-113 | 3
+P: Some ecologists regard the reintroduced wolves as the sole cause of the valley's recovery. Others, noting that rainfall also rose and hunting was banned in the same years, think this view gives the wolves ______ credit.
++ undue || Были и другие причины, значит волкам приписывают лишнее.
+- grudging || Скупая похвала противоречит словам «единственная причина».
+- partial || Критики говорят, что заслугу волков завысили, а не занизили.
+- belated || О запоздалости речи нет.
+
+=== wic-114 | 3
+P: The play was written in haste to mark a single event, the opening of a bridge, and its author assumed that it would be ______. Two centuries later, it is still performed, while the bridge has long since fallen into the river.
++ ephemeral || Пьесу писали на один случай и не ждали, что она проживёт долго.
+- incendiary || О возмущении публики речи нет.
+- definitive || Окончательность не противопоставлена двум векам на сцене.
+- derivative || Вторичность с долговечностью не связана.
+
+=== wic-115 | 3
+P: In a field given to sweeping claims, the archaeologist's caution is refreshing. She describes the pits as "possibly for storage" and, when pressed to name the people who dug them, simply ______.
++ demurs || Она осторожна и отказывается называть людей.
+- capitulates || Сдаться под нажимом значило бы назвать их.
+- pontificates || Вещать с важностью — противоположность осторожности.
+- reminisces || Воспоминания тут ни при чём.
+
+=== wic-116 | 3
+P: The following text is from a short story. Harlan has come to sell his father's horse.
+
+The buyer walked round the animal twice and said nothing, and Harlan, who had prepared answers to a great many questions, found that he had none to a silence. He began to volunteer things. The horse was old. The horse had a cough in winter.
+Q: As used in the text, what does the word "volunteer" most nearly mean?
++ Offer without being asked || Покупатель молчит, а Харлан сам выкладывает недостатки лошади.
+- Work without being paid || Речь о словах, а не о работе.
+- Promise without being sincere || Он говорит правду, даже себе во вред.
+- Agree without thinking || Соглашаться не с чем: ему ничего не предложили.
+
+=== wic-117 | 3
+P: Because the ancient city was rebuilt again and again on the same hill, its layers ought to form a neat sequence. In practice, burrowing animals, later foundations, and careless early excavators have ______ the record, so that a Roman coin may lie beneath a Bronze Age pot.
++ muddled || Порядок слоёв перепутан: поздняя монета ниже раннего горшка.
+- preserved || Сохранённые слои шли бы по порядку.
+- abridged || Запись не сокращена, а перемешана.
+- transcribed || Никто ничего не переписывал.
+
+=== wic-118 | 3
+P: The company insists that its new policy is voluntary. Employees who decline to sign, however, lose their parking spaces, their bonuses, and the attention of their supervisors, a set of consequences that makes the word seem ______.
++ disingenuous || «Добровольно» звучит неискренне: за отказ наказывают.
+- superfluous || Слово не лишнее, а лукавое.
+- euphonious || Благозвучие тут ни при чём.
+- irrefutable || Последствия как раз опровергают это слово.
+
+=== wic-119 | 3
+P: Field recordings of the song differ in every verse. To treat one of them as the correct version would be to ______ on a living tradition a fixity that its singers never sought.
++ impose || «Impose on» — навязать традиции неизменность, чуждую ей.
+- squander || «Растратить неизменность на традицию» — бессмыслица.
+- rely || «Rely on a tradition a fixity» не складывается в предложение.
+- comment || «Comment on… a fixity» грамматически невозможно.
+
+=== wic-120 | 3
+P: The physician's notes are valued today less for their conclusions, many of which are wrong, than for their ______: she recorded every fever, every dose, and every change of weather, whether or not it suited her theory.
++ thoroughness || Она записывала всё подряд, в этом и ценность.
+- originality || О новизне речи нет.
+- accuracy || Выводы часто неверны, а описана именно полнота записей.
+- brevity || «Каждый, каждую, каждое» — противоположность краткости.
+
+=== wic-121 | 3
+P: Far from ______ the rivalry between the two orchestras, the decision to have them share a hall gave the musicians new occasions to compare audiences, reviews, and even dressing rooms.
++ allaying || Общий зал не ослабил соперничество, а добавил поводов.
+- fueling || «Far from fueling» противоречит новым поводам для сравнения.
+- acknowledging || Дело не в признании соперничества, а в его силе.
+- exploiting || Об использовании соперничества речи нет.
+
+=== wic-122 | 3
+P: Early reports of the fish's ability to walk on land were dismissed as ______, the inventions of sailors with time on their hands. When a specimen was finally filmed crossing a beach, the reports had to be read again.
++ apocryphal || Рассказы считали выдумкой моряков.
+- plagiarized || Их считали придуманными, а не списанными.
+- clinical || Сухими наблюдениями выдумки не назовут.
+- premonitory || Предчувствия тут ни при чём.
+
+=== wic-123 | 3
+P: The translator defends her departures from the original on the ground that a strictly literal version, though faithful to each word, would have been ______ the poem's humor, which depends on timing rather than vocabulary.
++ inimical to || Дословность погубила бы юмор, поэтому она и отступила.
+- indebted to || «Обязан юмору» не оправдывает отступлений.
+- redolent of || Напоминать о юморе дословный перевод не мешал бы, спора не было бы.
+- commensurate with || Соразмерность юмору была бы достоинством.

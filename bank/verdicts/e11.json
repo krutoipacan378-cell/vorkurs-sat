@@ -1,0 +1,170 @@
+[
+ {
+  "id": "trn-34",
+  "hash": "4939e23598cd",
+  "answer": "A",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "bnd-48",
+  "hash": "e17ba8844dec",
+  "answer": "A",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "bnd-55",
+  "hash": "42fcbf86933d",
+  "answer": "C",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "bnd-26",
+  "hash": "686cb5a6ec20",
+  "answer": "C",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "fss-47",
+  "hash": "ea1ff25e6c69",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "trn-65",
+  "hash": "d74bc2023533",
+  "answer": "A",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "trn-72",
+  "hash": "932fb46b552d",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "fss-27",
+  "hash": "640e68137046",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "cet-25",
+  "hash": "13bb8ff32faa",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "trn-53",
+  "hash": "9cb89df7aed2",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "ceq-10",
+  "hash": "953a4c1cdeb6",
+  "answer": "A",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "ceq-36",
+  "hash": "77482b336b79",
+  "answer": "C",
+  "also": [],
+  "note": "The graph title says \"Speed\" of repair, but the axis and the passage are about how long the patches last (months until new cracks), so the title mislabels the data."
+ },
+ {
+  "id": "bnd-23",
+  "hash": "0dad6e1c657f",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "fss-17",
+  "hash": "7e2e15aa4637",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "bnd-75",
+  "hash": "d3979fed4369",
+  "answer": "A",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "cet-17",
+  "hash": "ce4a2f5e8eaf",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "fss-23",
+  "hash": "219cdfe11fed",
+  "answer": "C",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "trn-66",
+  "hash": "3488ef1f1984",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "trn-06",
+  "hash": "070b7f76db1c",
+  "answer": "A",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "bnd-38",
+  "hash": "0fd5900dd26b",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "ceq-35",
+  "hash": "da778998b802",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "bnd-71",
+  "hash": "b1fa6ed91ac7",
+  "answer": "C",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "bnd-60",
+  "hash": "590143730ff9",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "fss-18",
+  "hash": "8af18a46d8fc",
+  "answer": "A",
+  "also": [],
+  "note": ""
+ }
+]

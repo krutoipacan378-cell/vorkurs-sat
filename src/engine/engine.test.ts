@@ -3,13 +3,13 @@ import { LIMITS, NotEnough, finishModule, startDrill, startTest, tplOf } from '.
 import { isCorrect, parseSpr } from './grade.ts';
 import { Rng } from './rng.ts';
 import { scoreRun } from './score.ts';
-import { DOMAINS, RW_MODULE, domainOf } from './skills.ts';
+import { DOMAINS, RW_MODULES, domainOf } from './skills.ts';
 import type { Key, Level, ModuleRun, Question, TestRun } from './types.ts';
 
 const c = { text: 'x' };
 const fake = (n: number): Question[] =>
-  Object.entries(RW_MODULE).flatMap(([skill, k]) =>
-    Array.from({ length: k * n }, (_, i): Question => ({
+  Object.entries(RW_MODULES[1]).flatMap(([skill, k]) =>
+    Array.from({ length: Math.round(((k + RW_MODULES[2][skill]!) / 2) * n) }, (_, i): Question => ({
       id: `${skill}-${i}`, section: 'rw', skill, level: ((i % 3) + 1) as Level, stem: 's', choices: [c, c, c, c], answer: 'ABCD'[i % 4] as Key, explain: '',
     })),
   );
@@ -57,11 +57,27 @@ describe('формат теста', () => {
       const ids = run.modules.flatMap((m) => m.questions.map((q) => tplOf(q.id)));
       expect(new Set(ids).size).toBe(ids.length);
       for (const m of run.modules)
-        for (const d of DOMAINS.filter((d) => d.section === m.section)) expect(m.questions.filter((q) => domainOf(q.skill).id === d.id).length).toBe(d.quota);
+        for (const d of DOMAINS.filter((d) => d.section === m.section)) expect(m.questions.filter((q) => domainOf(q.skill).id === d.id).length).toBe(d.quota ?? d.skills.reduce((a, k) => a + RW_MODULES[m.index][k.id]!, 0));
       const spr = run.modules[2]!.questions.filter((q) => !q.choices).length;
       expect(spr).toBeGreaterThanOrEqual(4);
       expect(spr).toBeLessThanOrEqual(6);
     }
+  });
+});
+
+describe('порядок R&W', () => {
+  it('домены по порядку; в грамматике навыки перемешаны, а сложность растёт', () => {
+    const order = DOMAINS.map((d) => d.id);
+    let mixed = 0;
+    for (let s = 1; s < 30; s++)
+      for (const m of play('rw', () => true, s).modules) {
+        const at = m.questions.map((q) => order.indexOf(domainOf(q.skill).id));
+        expect(at).toEqual([...at].sort((a, b) => a - b));
+        const sec = m.questions.filter((q) => domainOf(q.skill).id === 'sec');
+        expect(sec.map((q) => q.level)).toEqual(sec.map((q) => q.level).sort());
+        if (sec.findIndex((q) => q.skill === 'fss') < sec.findLastIndex((q) => q.skill === 'bnd')) mixed++;
+      }
+    expect(mixed).toBeGreaterThan(20);
   });
 });
 

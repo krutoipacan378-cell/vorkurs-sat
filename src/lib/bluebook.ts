@@ -1,5 +1,5 @@
 import { parseSpr } from '../engine/grade.ts';
-import { DOMAINS, RW_MODULE, SKILLS } from '../engine/skills.ts';
+import { DOMAINS, RW_MODULES, SKILLS } from '../engine/skills.ts';
 import type { Section } from '../engine/types.ts';
 import type { BbItem, BbReport } from './store.ts';
 
@@ -14,10 +14,10 @@ const RW = /reading\s*(?:and|&)\s*writing|\br\s*&\s*w\b/i, MATH = /\bmath\b/i;
 const secOf = (s: string): Section | undefined => (RW.test(s) ? 'rw' : MATH.test(s) ? 'math' : undefined);
 const modOf = (s: string): 1 | 2 | undefined => { const m = s.match(/\bmodule\s*#?\s*([12])\b/i); return m ? (Number(m[1]) as 1 | 2) : undefined; };
 
-/** Навык R&W по номеру: темы в модуле идут в одном и том же порядке. */
-export function guessSkill(n: number): string {
+/** Навык R&W по номеру: темы идут в одном порядке. В грамматике два навыка перемешаны, там это только догадка. */
+export function guessSkill(n: number, module: 1 | 2): string {
   let sum = 0;
-  for (const [id, k] of Object.entries(RW_MODULE)) if (n <= (sum += k)) return id;
+  for (const [id, k] of Object.entries(RW_MODULES[module])) if (n <= (sum += k)) return id;
   return 'rhs';
 }
 
@@ -98,7 +98,7 @@ export function parseReport(text: string, now = Date.now()): Parsed {
     const domain = domainNames.find(([name]) => f.includes(` ${name} `))?.[1];
     items.push({
       section, module, n: r.n, ok,
-      ...(skill ? { skill } : section === 'rw' && !ok ? { skill: guessSkill(r.n), guess: true } : {}),
+      ...(skill ? { skill } : section === 'rw' && !ok ? { skill: guessSkill(r.n, module), guess: true } : {}),
       ...(domain && !skill && { domain }),
     });
   }
@@ -148,7 +148,7 @@ export function fromWrongs(w: Wrong): { items: BbItem[]; bad: string[] } {
       }
       for (let n = 1; n <= SIZE[section]; n++) {
         const ok = !wrong.has(n);
-        items.push({ section, module, n, ok, ...(!ok && section === 'rw' && { skill: guessSkill(n), guess: true }) });
+        items.push({ section, module, n, ok, ...(!ok && section === 'rw' && { skill: guessSkill(n, module), guess: true }) });
       }
     }
   return { items, bad };

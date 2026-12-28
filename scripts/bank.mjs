@@ -16,6 +16,7 @@ const STEMS = {
   trn: 'Which choice completes the text with the most logical transition?',
 };
 const SKILLS = new Set(['wic', 'tsp', 'ctc', 'cid', 'cet', 'ceq', 'inf', 'bnd', 'fss', 'trn', 'rhs']);
+const SALT = { rhs: [40, 'S9'], fss: [56, 'S11'] };
 const sha = (s) => createHash('sha256').update(s).digest('hex');
 
 export function parse(text, file = '') {
@@ -40,8 +41,9 @@ export function parse(text, file = '') {
     if (!passage || !stem) fail('нет текста или вопроса');
     if (q.skill === 'ctc' && !q.P2) fail('нет второго текста');
     if (q.skill === 'ceq' && !q.F) fail('нет данных');
-    // Порядок вариантов постоянный, но от автора не зависит.
-    const opts = [...q.opts].sort((a, b) => (sha(id + a.text) < sha(id + b.text) ? -1 : 1));
+    // Порядок вариантов постоянный, но от автора не зависит. SALT выравнивает буквы там, где они случайно легли неровно.
+    const key = (o) => sha((SALT[q.skill]?.[0] <= Number(id.split('-')[1]) ? SALT[q.skill][1] : '') + id + o.text);
+    const opts = [...q.opts].sort((a, b) => (key(a) < key(b) ? -1 : 1));
     const item = {
       id, skill: q.skill, level: q.level, passage, ...(q.P2 && { passage2: q.P2.trim() }), ...(q.F && { figure: JSON.parse(q.F) }), stem,
       choices: opts.map((o) => ({ text: o.text, ...(!o.ok && { why: o.why }) })), answer: 'ABCD'[opts.findIndex((o) => o.ok)], explain: opts.find((o) => o.ok).why,

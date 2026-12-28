@@ -1,0 +1,356 @@
+=== fss-56 | 1
+P: The keys to the storage room ______ in the top drawer of the desk. Please return them before you leave for the day, and write your name and the time in the green notebook next to the door.
++ are || Подлежащее «keys» во множественном числе.
+- is || Глагол согласован с «room», а не с «keys».
+- was || Единственное число не подходит к «keys».
+- has been || Тоже единственное число.
+
+=== fss-57 | 1
+P: Yesterday the wind was so strong that it ______ three trees in the park. No one was hurt, but workers needed most of the morning to clear the path around the lake.
++ knocked down || «Yesterday» — действие закончилось в прошлом.
+- knocks down || Настоящее время не сочетается с «yesterday».
+- will knock down || Будущее не сочетается с «yesterday».
+- knocking down || Причастие не может быть сказуемым.
+
+=== fss-58 | 1
+P: Ravens are clever birds. ______ can learn to open boxes and even to trade objects for food. In one study, a raven saved a tool for seventeen hours because it expected to need it later.
++ They || «Ravens» — множественное число.
+- It || Местоимение в единственном числе не подходит.
+- He || Птиц много, и они не «он».
+- Them || Форма дополнения не может быть подлежащим.
+
+=== fss-59 | 1
+P: The museum's two oldest ______ are kept in a room with no windows, because daylight would fade the ink. Visitors can see full-size copies in the main hall.
++ maps || Нужно обычное множественное число.
+- map's || Это «чей?», а карте ничего не принадлежит.
+- maps' || Притяжательная форма здесь не нужна.
+- map || После «two» нужно множественное число.
+
+=== fss-60 | 1
+P: The students spent the afternoon cleaning the beach, sorting the trash, and ______ what they had found. The most common item, they discovered, was not the plastic bottle but the bottle cap.
++ recording || Ряд одинаковых форм: cleaning, sorting, recording.
+- to record || Инфинитив ломает ряд.
+- recorded || Прошедшее время ломает ряд.
+- they recorded || Целое предложение не встаёт в ряд с формами на -ing.
+
+=== fss-61 | 1
+P: The old lighthouse, which stands on a rocky island, ______ still guiding ships into the harbor. Its lamp, once lit by whale oil, now runs on power from the sun.
++ is || Подлежащее «lighthouse» в единственном числе.
+- are || Множественное число не подходит к «lighthouse».
+- were || Тоже множественное число.
+- being || Без вспомогательного глагола это не сказуемое.
+
+=== fss-62 | 1
+P: By the end of next summer, the workers ______ the bridge, and trains will be able to cross the valley again. Until then, passengers must leave the train at the edge of the valley and continue by bus.
++ will have finished || К моменту в будущем дело уже будет сделано.
+- finished || Прошедшее не сочетается с «next summer».
+- have finished || К будущему сроку нужен will have.
+- had finished || Это о прошлом до другого прошлого.
+
+=== fss-63 | 1
+P: The baker said that the secret of her bread is the water, and that people who try to copy ______ in another city always fail. The flour and the oven, she says, matter far less.
++ it || «It» заменяет «bread».
+- them || Заменять нужно «bread», это единственное число.
+- they || Форма подлежащего здесь не годится.
+- its || Притяжательное слово требует существительного.
+
+=== fss-64 | 1
+P: After ______ the letter twice, Samir put it in a drawer and went for a walk. When he came back, he sat down at the kitchen table and began to write an answer.
++ reading || После предлога «after» нужна форма на -ing.
+- read || После предлога «after» глагол без -ing не ставят.
+- he reads || Настоящее время не сочетается с «put» и «went».
+- to read || «After to read» по-английски не говорят.
+
+=== fss-65 | 2
+P: The number of visitors who arrive by train ______ risen every year since the new station opened. Hotels near the tracks, once nearly empty, are now full from May to October.
++ has || Подлежащее «the number» — единственное число.
+- have || Глагол согласован с «visitors», а не с «number».
+- are || И число, и форма не подходят.
+- having || Это не сказуемое.
+
+=== fss-66 | 2
+P: Exhausted by the long climb, ______ at the first hut they came to and slept until noon. The keeper of the hut, who had seen many such guests, let them sleep and kept the soup warm.
++ the hikers stopped || Устали туристы, они и должны стоять после запятой.
+- the first hut was where the hikers stopped || Получится, что устала хижина.
+- there was a stop made by the hikers || Кто устал, из начала фразы не видно.
+- a stop was made by the hikers || Получится, что устала остановка.
+
+=== fss-67 | 2
+P: Several species of frog, including one that was believed to be extinct, ______ in the reserve since the pond was restored. Volunteers record the animals' calls on spring nights.
++ have been seen || «Several species» — множественное число, «since» требует перфекта.
+- has been seen || Единственное число не подходит к «several species».
+- is seen || И число, и время не подходят.
+- being seen || Это не сказуемое.
+
+=== fss-68 | 2
+P: If the volunteers ______ the nest sooner, they could have moved the eggs before the storm arrived. As it was, they saved only two of the seven eggs, both of which hatched in June.
++ had found || Нереальное условие о прошлом: had + причастие.
+- found || При «could have moved» условие требует had found.
+- have found || Настоящий перфект не выражает нереального прошлого.
+- would have found || В части с «if» would не ставят.
+
+=== fss-69 | 2
+P: Unlike the rivers of the eastern plain, ______ are too shallow for large boats. Goods bound for the western towns have always traveled by road, which makes them more expensive.
++ those of the west || Реки сравниваются с реками.
+- the west || Реки сравниваются с западом.
+- in the west they || С реками сравнивается место, «in the west».
+- that of the west || «That» не может заменять «rivers».
+
+=== fss-70 | 2
+P: The mayor asked that every shop on the square ______ its lights on until midnight during the festival. Most of the owners agreed at once, and the bookseller hung a string of lanterns above her door.
++ keep || После «asked that» глагол стоит в начальной форме.
+- keeps || После просьбы окончание -s не ставят.
+- kept || Прошедшее время не выражает просьбу.
+- is keeping || Просьба требует начальной формы.
+
+=== fss-71 | 2
+P: The chemist and the photographer worked in different cities, but ______ letters, which were published last year, show how closely they followed each other's experiments.
++ their || Письма принадлежат обоим, нужно «чьи?».
+- there || Это «там».
+- they're || Это сокращение «they are».
+- its || Людей двое, единственное число не подходит.
+
+=== fss-72 | 3
+P: The variety of dialects spoken in the mountain villages, each with its own words for snow and slope, ______ linguists who expected a single regional speech.
++ has surprised || Подлежащее «variety» — единственное число.
+- have surprised || Глагол согласован с «dialects» или «villages».
+- were surprising || Множественное число не подходит к «variety».
+- surprising || Без вспомогательного глагола это не сказуемое.
+
+=== fss-73 | 3
+P: Commissioned to paint the governor's portrait, ______ instead a study of the servant who had opened the door. He refused the picture, and it now hangs in the national gallery.
++ the artist delivered || Заказ получил художник, он и должен стоять после запятой.
+- what the artist delivered was || Причастие повисает: заказ получило «то, что».
+- the governor received || Получится, что портрет заказали писать губернатору.
+- there was delivered || Не видно, кому заказали портрет.
+
+=== fss-74 | 3
+P: The archive's collection of glass negatives, most of which were rescued from a flooded basement by two retired teachers, ______ at last been cataloged.
++ has || Подлежащее «collection» — единственное число.
+- have || Согласовано с «negatives» или «teachers», а не с «collection».
+- are || «Are been» не бывает.
+- having || Предложение останется без сказуемого.
+
+=== fss-75 | 3
+P: No sooner ______ the last page of her novel than she began to doubt the first. By the following spring, she had rewritten eleven of its twelve chapters.
++ had she finished || «No sooner» в начале меняет порядок слов: had she.
+- she had finished || После «no sooner» в начале нужен обратный порядок.
+- she finished || Нет ни обратного порядка, ни предпрошедшего.
+- has she finished || Время не сочетается с «began».
+
+=== fss-76 | 3
+P: What the excavators took for a row of storage jars ______, on closer inspection, the casing of a drainage pipe. The mistake was not discovered until a second team returned to the site with better equipment.
++ was || Подлежащее — вся часть «What the excavators took…», это единственное число.
+- were || Согласовано с «jars», а они не подлежащее.
+- being || Это не сказуемое.
+- have been || Множественное число не подходит, и время лишнее.
+
+=== fss-77 | 3
+P: The commission recommended not that the dam be removed but that it ______ low enough for fish to pass. Lowering the wall by four meters would cost half as much as removing it.
++ be made || Как и «be removed»: после «recommended that» начальная форма.
+- is made || Рекомендация требует начальной формы, и ряд ломается.
+- was made || Прошедшее время не выражает рекомендацию.
+- to be made || После «that it» инфинитив с «to» не ставят.
+
+=== fss-78 | 3
+P: Historians now doubt that the general, whose memoirs appeared thirty years after the battle and whose memory was by then failing, ______ the order himself.
++ gave || Подлежащее «the general» ждёт сказуемого; действие в прошлом.
+- giving || Причастие не может быть сказуемым.
+- having given || «The general» останется без сказуемого.
+- to give || Инфинитив не может быть сказуемым.
+
+=== fss-79 | 3
+P: The reefs on the island's sheltered side recover from storms in a few years; ______ on the exposed side may take decades. The difference appears to depend on the force of the waves.
++ those || Заменяет «the reefs», множественное число.
+- that || Единственное число не заменит «reefs».
+- it || Единственное число, и с «on the exposed side» не сочетается.
+- them || Форма дополнения не может быть подлежащим.
+
+=== fss-80 | 3
+P: Among the reasons given for the closing of the theater ______ a decline in ticket sales, which had been falling since the war. The owner, however, blamed the new road.
++ was || Обратный порядок: подлежащее «a decline», единственное число.
+- were || Согласовано с «reasons», а это не подлежащее.
+- being || Это не сказуемое.
+- have been || Множественное число не подходит к «a decline».
+
+=== fss-81 | 3
+P: Although often described as a botanist, ______ spent most of her life studying the insects that plants attract. Her notebooks describe more than four hundred species of beetle.
++ Eleanor Pryce || Ботаником называют её саму, она и стоит после запятой.
+- Eleanor Pryce's career was || Ботаником окажется карьера.
+- it was Eleanor Pryce who || «Described as a botanist» относится к безличному «it».
+- the life of Eleanor Pryce was || Ботаником окажется жизнь.
+
+=== fss-82 | 3
+P: The orchestra's musicians, few of whom had ever played outdoors, found that the wind not only scattered their music but also ______ the sound of the violins away from the audience.
++ carried || Пара «not only scattered… but also carried»: одинаковые формы.
+- carrying || После «scattered» нужна такая же форма.
+- to carry || Инфинитив ломает пару.
+- it carried || Лишнее подлежащее ломает пару «not only… but also».
+
+=== fss-83 | 3
+P: By the time the first settlers reached the valley, the people who built the mounds ______ for more than two centuries. No one has discovered where they went.
++ had been gone || К моменту прихода поселенцев их уже не было двести лет.
+- have been gone || Отсчёт идёт от прошлого, нужен had.
+- were gone || «For more than two centuries» к прошлому моменту требует перфекта.
+- are gone || Настоящее время не подходит к прошлому.
+
+=== fss-84 | 3
+P: Each of the letters that the sisters exchanged during the winters they spent apart ______ with the same line from a childhood song. The song is about a bridge that is mended every day and broken every night.
++ ends || Подлежащее «each» — единственное число.
+- end || Согласовано с «letters» или «winters», а подлежащее «each».
+- ending || Предложение останется без сказуемого.
+- have ended || Множественное число не подходит к «each».
+
+=== fss-85 | 3
+P: The sculptor's early figures are smooth and nearly weightless, whereas her late ones, hacked from blocks that still ______ the marks of the quarry, seem to be struggling out of the stone.
++ bear || Подлежащее «blocks» (that), множественное число.
+- bears || «Blocks» во множественном числе, -s не нужно.
+- bearing || Придаточное останется без сказуемого.
+- to bear || Инфинитив не может быть сказуемым придаточного.
+
+=== fss-86 | 3
+P: It was not until 1995, long after the painter's death, that anyone ______ the second portrait hidden beneath the first. Dozens of experts had examined the picture before then.
++ noticed || «It was not until 1995 that…» — событие в прошлом.
+- has noticed || Точная дата в прошлом не сочетается с настоящим перфектом.
+- had been noticing || Речь об одном событии в 1995 году, а не о длительном до него.
+- notices || Настоящее время не подходит к 1995 году.
+
+=== fss-87 | 3
+P: Written in a code that has yet to be broken, ______ to several ingenious theories and at least one lawsuit. Its pages show plants that no botanist has been able to identify.
++ the notebook has given rise || Шифром написан блокнот, он и стоит после запятой.
+- scholars have been led by the notebook || Получится, что шифром написаны учёные.
+- there are scholars whom the notebook has led || Причастию не к чему относиться.
+- scholars' fascination with the notebook has led || Шифром написан блокнот, а не увлечение им.
+
+=== trn-56 | 1
+P: People who share their homes with animals must often adjust to unusual hours. Cats are often asleep during the day. ______ they become lively at dawn and dusk, when small animals are easiest to catch.
++ By contrast, || Днём спят, а на рассвете оживают: противопоставление.
+- For example, || Оживление — не пример сна.
+- As a result, || Бодрость на рассвете не следствие дневного сна по тексту.
+- In other words, || Смысл другой, это не пересказ.
+
+=== trn-57 | 1
+P: The museum has no parking lot. ______ visitors are advised to come by bus or by bicycle. On weekends, a free shuttle also runs every twenty minutes from the central station.
++ Therefore, || Нет парковки, поэтому советуют автобус.
+- Nevertheless, || Совет вытекает из нехватки парковки, а не противоречит ей.
+- For instance, || Совет не пример.
+- Similarly, || Сравнивать нечего.
+
+=== trn-58 | 1
+P: Some animals change color with the seasons. The snowshoe hare, ______ is brown in summer and white in winter. Each coat hides the animal from foxes and owls.
++ for example, || Заяц — пример таких животных.
+- however, || Заяц подтверждает правило, а не спорит с ним.
+- therefore, || Окраска зайца не вывод из правила.
+- finally, || Это не конец ряда.
+
+=== trn-59 | 1
+P: The cook toasts the spices in a dry pan until they begin to smell sweet. ______ she grinds them into a fine powder. The powder loses its flavor quickly, so she prepares only as much as she needs that day.
++ Then || Следующий шаг.
+- Instead, || Шаги идут один за другим, а не вместо.
+- Likewise, || Сходства между шагами нет.
+- Even so, || Противоречия нет.
+
+=== trn-60 | 2
+P: Tides are caused mainly by the pull of the Moon. The Sun, ______ plays a part: when it lines up with the Moon, high tides are higher than usual. When the two pull in different directions, high tides are lower.
++ too, || Солнце — ещё одна причина приливов.
+- instead, || Солнце действует вместе с Луной, а не вместо неё.
+- by contrast, || Солнце делает то же самое, контраста нет.
+- in conclusion, || Это дополнение, а не итог.
+
+=== trn-61 | 2
+P: The explorer's journal is full of precise measurements of temperature, wind, and distance. ______ it says almost nothing about the people who traveled with him.
++ Curiously, || Подробный дневник молчит о спутниках: это странно.
+- Consequently, || Молчание о людях не следует из точных измерений.
+- For instance, || Молчание — не пример точности.
+- Similarly, || Одно подробно, другое пропущено, сходства нет.
+
+=== trn-62 | 2
+P: Glaciers do not melt only at the surface. ______ warm seawater often eats away at them from below, where the damage is hard to see. Researchers have begun to send small robots beneath the ice to measure it.
++ In fact, || Вторая фраза усиливает первую: тают и снизу.
+- In contrast, || Обе фразы говорят об одном.
+- Otherwise, || Условия здесь нет.
+- Afterward, || Порядка событий нет.
+
+=== trn-63 | 2
+P: Moving the entire library would have meant closing it for a year. The staff ______ moved one floor at a time, so that readers could always reach at least part of the collection.
++ instead || Вместо переезда целиком — по этажу.
+- likewise || Способы разные, сходства нет.
+- moreover || Это замена, а не добавление.
+- for instance || Поэтапный переезд не пример закрытия на год.
+
+=== trn-64 | 3
+P: The philosopher never wrote a book. ______ he never finished one: his desk held the opening chapters of eleven. Each breaks off at the moment when an answer seems to be near.
++ More precisely, || Уточнение: писал, но не заканчивал.
+- As a result, || Вторая фраза исправляет первую, а не следует из неё.
+- By the same token, || Это не второй похожий случай, а поправка.
+- In the meantime, || О времени речи нет.
+
+=== trn-65 | 3
+P: Early photographs required the sitter to remain still for several minutes. It is no wonder, ______ that so few people in them are smiling. A frown is easier to hold than a grin.
++ then, || «It is no wonder, then» — вывод из предыдущего.
+- however, || Вывод согласуется с первой фразой, а не спорит.
+- meanwhile, || О совпадении во времени речи нет.
+- for example, || Это вывод, а не пример.
+
+=== trn-66 | 3
+P: The new alloy is stronger than steel at room temperature and lighter by half. ______ it is unlikely to replace steel soon: a single beam costs as much as a small house.
++ All the same, || Достоинства есть, но замены не будет.
+- To that end, || Цели, ради которой действуют, нет.
+- By the same token, || Вторая фраза против первой, а не в ту же сторону.
+- That is, || Это возражение, а не пояснение.
+
+=== trn-67 | 3
+P: Reviewers complained that the film's dialogue was impossible to follow. The director had recorded it that way on purpose; he wanted the audience, ______ to feel as lost as the hero.
++ in other words, || Поясняет, что значило «специально».
+- in contrast, || Противопоставления со словами режиссёра нет.
+- nonetheless, || Желание режиссёра объясняет приём, а не спорит с ним.
+- in addition, || Это объяснение той же цели, а не новая.
+
+=== trn-68 | 3
+P: The survey found that most residents want more parks. It did not ask whether they would accept higher taxes to pay for them. ______ the results tell the council what people wish for, not what they will support.
++ At best, then, || Вывод с ограничением: опрос показывает только желания.
+- On the contrary, || Вывод следует из сказанного, а не возражает.
+- In the same way, || Второго похожего случая нет.
+- At the same time, || «Одновременно» противопоставило бы вывод доводу, а он из него следует.
+
+=== trn-69 | 3
+P: Octopuses solve puzzles, use tools, and recognize individual keepers. They do all this, ______ with a nervous system in which most of the neurons lie not in the brain but in the arms.
++ moreover, || К перечню добавлен ещё более удивительный факт.
+- in short, || Это новое сведение, а не итог.
+- therefore, || Устройство нервов не следствие умений.
+- for example, || Это не пример умения.
+
+=== trn-70 | 3
+P: Many of the poet's admirers assume that she disliked cities. Her most famous poems do take place on farms. ______ she lived for forty years in the center of Chicago, by choice, and wrote every one of them there.
++ Yet || Стихи о фермах, а жила в городе и по своей воле: возражение.
+- Hence || Жизнь в городе не следует из стихов о фермах.
+- Likewise, || Факты противопоставлены, а не похожи.
+- Specifically, || Это не уточнение стихов о фермах, а возражение.
+
+=== trn-71 | 3
+P: A species can vanish from a region long before anyone notices. ______ a species can be declared extinct while a few individuals survive in some unvisited valley.
++ Conversely, || Обратный случай: исчез, но не заметили; объявлен исчезнувшим, но жив.
+- Consequently, || Одно не вытекает из другого.
+- In particular, || Это не частный случай первой фразы, а обратный.
+- To sum up, || Это новое утверждение, а не итог.
+
+=== trn-72 | 3
+P: No one has shown that the painting is a forgery. ______ no one has shown that it is genuine, and until someone does, the museum will hang it without a name.
++ Then again, || Добавлено соображение с другой стороны.
+- As a result, || Второе не следует из первого.
+- For instance, || Это не пример.
+- In that case, || Условия, на которое можно сослаться, нет.
+
+=== trn-73 | 3
+P: The treaty banned the building of new fortresses along the border. It said nothing about the repair of old ones. ______ within ten years, several ruined towers had been "repaired" to three times their former height.
++ Predictably, || Лазейкой воспользовались, как и следовало ждать.
+- Nevertheless, || Лазейка объясняет перестройку, противоречия нет.
+- By comparison, || Ничего не сравнивается.
+- In other words, || Это новое событие, а не пересказ.
+
+=== trn-74 | 3
+P: The engineer did not claim that her bridge would never fail. She claimed only that it would fail slowly, with warnings that anyone could see. ______ she had designed not against collapse but against surprise.
++ In effect, || Сжатая суть предыдущих фраз.
+- Even so, || Вывод согласуется с её словами, а не спорит.
+- Additionally, || Это та же мысль другими словами, а не новая.
+- For one thing, || Перечень причин не начинается.

@@ -1,68 +1,68 @@
 === trn-20 | 1
-P: The bakery opens at six in the morning. ______ the bakers begin work at two, so that the first loaves are ready when the doors open.
+P: Fresh bread cannot be hurried: the dough has to be mixed, left to rise, shaped, and baked. The bakery does not open until six in the morning. ______ the bakers begin work at two, so that the first loaves are ready when the doors open.
 + However, || Открывается в шесть, но работа начинается гораздо раньше.
 - For example, || Работа в два часа — не пример открытия в шесть.
 - Similarly, || Сходства нет, есть контраст.
 - In conclusion, || Это не итог.
 
 === trn-21 | 1
-P: Peat bogs contain very little oxygen. ______ objects buried in them, even cloth and butter, can last for thousands of years.
+P: When something is buried, tiny organisms that need oxygen usually break it down. Peat bogs contain very little oxygen. ______ objects buried in them, even cloth and butter, can last for thousands of years.
 + As a result, || Мало кислорода — поэтому вещи сохраняются.
 - Nevertheless, || Второе следует из первого, а не противоречит ему.
 - For instance, || Это следствие, а не пример нехватки кислорода.
 - Meanwhile, || Речь не об одновременности.
 
 === trn-22 | 1
-P: Many words in English come from other languages. ______ "ketchup" can be traced to a word used in southern China for a kind of fish sauce.
+P: Many words in English come from other languages. ______ "ketchup" can be traced to a word used in southern China for a kind of fish sauce. Another common word, "shampoo," comes from Hindi.
 + For example, || «Ketchup» — пример заимствования.
 - Instead, || Ничто не заменяется.
 - Therefore, || Происхождение одного слова не следует из общего правила.
 - Even so, || Противопоставления нет.
 
 === trn-23 | 1
-P: To make paper by hand, first soak the plant fibers until they are soft. ______ beat them into a pulp and spread the pulp on a screen to dry.
+P: Paper was made by hand for more than a thousand years, and the process can still be carried out in an ordinary kitchen. To make paper by hand, first soak the plant fibers until they are soft. ______ beat them into a pulp and spread the pulp on a screen to dry.
 + Next, || Следующий шаг инструкции.
 - In contrast, || Шаги не противопоставлены.
 - For this reason, || Это не следствие, а порядок действий.
 - In other words, || Второй шаг не пересказ первого.
 
 === trn-24 | 1
-P: The actor had never sung in public before. ______ she accepted the leading role in the musical and practiced for six hours a day.
+P: When the theater announced its new season, few people expected to see Dina Farrow's name on the poster. The actor had never sung in public before. ______ she accepted the leading role in the musical and practiced for six hours a day.
 + Nevertheless, || Опыта не было, но роль она взяла.
 - Accordingly, || Отсутствие опыта — не причина взять роль.
 - For instance, || Это не пример отсутствия опыта.
 - Likewise, || Сходства нет.
 
 === trn-25 | 1
-P: Bats help farmers by eating insects that damage crops. ______ some bats carry pollen from flower to flower, which helps fruit trees produce fruit.
+P: Bats help farmers by eating insects that damage crops. ______ some bats carry pollen from flower to flower, which helps fruit trees produce fruit. Without them, growers would have to spend far more on chemicals.
 + In addition, || Ещё одна польза летучих мышей.
 - As a result, || Опыление не следует из поедания насекомых.
 - On the contrary, || Обе вещи говорят о пользе.
 - In short, || Это новое, а не итог.
 
 === trn-26 | 1
-P: At the beginning of the twentieth century, most homes in the town were lit by gas. ______ by 1940, nearly every house had electric lights.
+P: At the beginning of the twentieth century, most homes in the town were lit by gas. ______ by 1940, nearly every house had electric lights. The old lamps survive only on one street, where they are kept for visitors.
 + By contrast, || Газ в начале века и электричество к 1940 году противопоставлены.
 - For example, || Это не пример газового освещения.
 - In other words, || Смысл другой, это не пересказ.
 - Similarly, || Положение изменилось, а не повторилось.
 
 === trn-27 | 1
-P: The bridge was closed for repairs in March. ______ drivers had to take a longer route through the hills until June.
+P: The only crossing for thirty miles was an iron bridge that had stood since 1902. The bridge was closed for repairs in March. ______ drivers had to take a longer route through the hills until June.
 + Consequently, || Мост закрыли — пришлось ехать в объезд.
 - Otherwise, || Это не то, что случилось бы в ином случае.
 - For example, || Это следствие, а не пример.
 - Similarly, || Сходства нет.
 
 === trn-28 | 1
-P: Whales look like fish and spend their whole lives in the sea. They breathe air, ______ and they feed their young with milk, as all mammals do.
+P: It is easy to see why early naturalists were confused. Whales look like fish and spend their whole lives in the sea. They breathe air, ______ and they feed their young with milk, as all mammals do.
 + however, || Похожи на рыб, но дышат воздухом.
 - therefore, || Дыхание воздухом не следует из сходства с рыбами.
 - for instance, || Это не пример сходства.
 - likewise, || Это отличие, а не сходство.
 
 === trn-29 | 1
-P: Scientists wanted to know whether plants grow faster with music. ______ they placed speakers in one greenhouse and left a second greenhouse silent.
+P: Scientists wanted to know whether plants grow faster with music. ______ they placed speakers in one greenhouse and left a second greenhouse silent. Every plant received the same light and the same amount of water.
 + To find out, || Опыт поставили, чтобы ответить на вопрос.
 - Even so, || Опыт не противоречит вопросу.
 - In summary, || Это начало, а не итог.
@@ -83,21 +83,21 @@ P: Critics expected the novel to sell poorly because it was long, difficult, and
 - Specifically, || Это не уточнение ожиданий.
 
 === trn-32 | 2
-P: The museum could not afford to buy the entire collection. ______ it purchased the twelve letters that historians considered most important.
+P: In 2018, the family of a well-known explorer offered to sell more than three hundred of his papers. The museum could not afford to buy the entire collection. ______ it purchased the twelve letters that historians considered most important.
 + Instead, || Вместо всей коллекции — двенадцать писем.
 - In other words, || Покупка писем не пересказывает нехватку денег.
 - Similarly, || Сходства нет.
 - For example, || Это не пример того, чего музей не смог.
 
 === trn-33 | 2
-P: Not every bright light in the night sky is a star. ______ the brightest of all, after the Moon, is a planet: Venus.
+P: Not every bright light in the night sky is a star. ______ the brightest of all, after the Moon, is a planet: Venus. It shines by reflecting the light of the Sun and can sometimes be seen even before sunset.
 + In fact, || Второе усиливает первое: самый яркий огонь — планета.
 - By contrast, || Венера подтверждает мысль, а не спорит с ней.
 - As a result, || Это не следствие.
 - Meanwhile, || Одновременность ни при чём.
 
 === trn-34 | 2
-P: The two composers were born in the same year, in the same city, and studied with the same teacher. ______ their music could hardly be less alike.
+P: The two composers were born in the same year, in the same city, and studied with the same teacher. ______ their music could hardly be less alike. One wrote enormous symphonies; the other, tiny songs that rarely last two minutes.
 + Even so, || Столько общего, а музыка разная.
 - For this reason, || Общее детство не причина различия.
 - Likewise, || Речь о различии.
@@ -111,14 +111,14 @@ P: Some deep-sea fish produce their own light in order to attract prey. ______ o
 - In conclusion, || Итога нет.
 
 === trn-36 | 2
-P: The town had been warned about the flood two days in advance. ______ everyone had time to move to higher ground, and no one was hurt.
+P: The town had been warned about the flood two days in advance. ______ everyone had time to move to higher ground, and no one was hurt. Some residents even had time to carry their furniture upstairs.
 + Fortunately, || Предупредили заранее, и, к счастью, все успели уйти.
 - Nonetheless, || Спасение не противоречит предупреждению.
 - By contrast, || Контраста нет.
 - For example, || Это итог, а не пример.
 
 === trn-37 | 2
-P: Many people think that camels store water in their humps. The humps ______ are made of fat, which the animals use for energy when food is scarce.
+P: Many people think that camels store water in their humps. The humps ______ are made of fat, which the animals use for energy when food is scarce. The water is stored elsewhere, mostly in the animal's blood and tissues.
 + actually || Исправляется распространённая ошибка.
 - therefore || Состав горба не следует из заблуждения.
 - also || «Также» подтвердило бы, что в горбах вода.
@@ -146,7 +146,7 @@ P: The archaeologists had expected to find coins, since the site lay on a busy t
 - In short, || Это не итог.
 
 === trn-41 | 2
-P: A violin's sound depends on the wood from which it is made. ______ it depends on the varnish, the glue, and the hands of the person playing it.
+P: Visitors to the workshop often ask what makes one instrument sound better than another. A violin's sound depends on the wood from which it is made. ______ it depends on the varnish, the glue, and the hands of the person playing it.
 + Just as important, || К дереву добавлены столь же важные вещи.
 - As a result, || Лак не зависит от дерева как следствие.
 - For this reason, || Причины здесь нет.
@@ -160,7 +160,7 @@ P: The first printed cookbooks gave few measurements, telling readers to add "en
 - By contrast, || Вторая фраза объясняет первую.
 
 === trn-43 | 2
-P: Coffee plants need shade, steady rain, and cool nights. ______ they grow well on the slopes of tropical mountains, where all three can be found.
+P: Coffee plants need shade, steady rain, and cool nights. ______ they grow well on the slopes of tropical mountains, where all three can be found. In the lowlands, the nights are usually too warm.
 + For this reason, || Условия есть в горах — поэтому кофе там и растёт.
 - In spite of this, || Горы подходят именно благодаря этим условиям.
 - Alternatively, || Другого варианта не предлагают.
@@ -232,7 +232,7 @@ P: If the bones had been carried to the cave by a river, they would be worn smoo
 === trn-53 | 3
 P: Economists once treated housework as if it had no value, since no one was paid for it. ______ when a family hires someone to do the same tasks, the cost appears in the nation's accounts at once.
 + Yet || Работа та же, но, когда за неё платят, ценность вдруг появляется.
-- Thus || Второе показывает нелепость первого, а не следует из него.
+- Previously, || Обе фразы не о порядке во времени: «when» описывает обычное дело.
 - Similarly, || Отношение к работе разное.
 - In short, || Это возражение, а не итог.
 

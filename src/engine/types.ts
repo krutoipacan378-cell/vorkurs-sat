@@ -3,9 +3,13 @@ export type Level = 1 | 2 | 3;
 export type Key = 'A' | 'B' | 'C' | 'D';
 export const KEYS: readonly Key[] = ['A', 'B', 'C', 'D'];
 
+/** Столбцы или линии: по одному числу на подпись в каждом ряду. */
+export interface Rows { title?: string; yLabel?: string; labels: string[]; series: { name?: string; values: number[] }[] }
+
 export type Figure =
   | { type: 'table'; title?: string; head: string[]; rows: (string | number)[][] }
-  | { type: 'bar'; title?: string; yLabel?: string; labels: string[]; series: { name?: string; values: number[] }[] }
+  | ({ type: 'bar' } & Rows)
+  | ({ type: 'line' } & Rows)
   | {
       type: 'plot';
       title?: string;

@@ -237,11 +237,11 @@
 
 /* Места 30 навыков: номер строки / колонки / размер */
 .at-wic  { grid-area: 1 / 1 / span 4 / span 4; }
-.at-bnd  { grid-area: 1 / 5 / span 4 / span 4; }
-.at-tsp  { grid-area: 5 / 1 / span 3 / span 3; }
-.at-fss  { grid-area: 8 / 1 / span 3 / span 3; }
+.at-fss  { grid-area: 1 / 5 / span 4 / span 4; }
+.at-rhs  { grid-area: 5 / 1 / span 3 / span 3; }
+.at-bnd  { grid-area: 8 / 1 / span 3 / span 3; }
 .at-trn  { grid-area: 5 / 4 / span 3 / span 3; }
-.at-rhs  { grid-area: 5 / 7 / span 2 / span 2; }
+.at-tsp  { grid-area: 5 / 7 / span 2 / span 2; }
 .at-cid  { grid-area: 7 / 7 / span 2 / span 2; }
 .at-inf  { grid-area: 9 / 7 / span 2 / span 2; }
 .at-cet  { grid-area: 8 / 4 / span 2 / span 2; }

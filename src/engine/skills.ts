@@ -10,8 +10,8 @@ export interface Domain {
   section: Section;
   en: string;
   ru: string;
-  /** Сколько вопросов в модуле. */
-  quota: number;
+  /** Сколько вопросов в модуле Math. Для R&W считается по навыкам, см. RW_MODULES. */
+  quota?: number;
   skills: Skill[];
 }
 
@@ -20,7 +20,7 @@ const s = (id: string, en: string, ru: string): Skill => ({ id, en, ru });
 /** Домены и навыки по открытой спецификации Digital SAT; порядок R&W такой же, как в модуле. */
 export const DOMAINS: Domain[] = [
   {
-    id: 'cs', section: 'rw', en: 'Craft and Structure', ru: 'Слова и устройство текста', quota: 8,
+    id: 'cs', section: 'rw', en: 'Craft and Structure', ru: 'Слова и устройство текста',
     skills: [
       s('wic', 'Words in Context', 'Слова в контексте'),
       s('tsp', 'Text Structure and Purpose', 'Структура и цель текста'),
@@ -28,7 +28,7 @@ export const DOMAINS: Domain[] = [
     ],
   },
   {
-    id: 'ii', section: 'rw', en: 'Information and Ideas', ru: 'Информация и идеи', quota: 7,
+    id: 'ii', section: 'rw', en: 'Information and Ideas', ru: 'Информация и идеи',
     skills: [
       s('cid', 'Central Ideas and Details', 'Главная мысль и детали'),
       s('cet', 'Command of Evidence: Textual', 'Доказательства в тексте'),
@@ -37,14 +37,14 @@ export const DOMAINS: Domain[] = [
     ],
   },
   {
-    id: 'sec', section: 'rw', en: 'Standard English Conventions', ru: 'Грамматика и пунктуация', quota: 7,
+    id: 'sec', section: 'rw', en: 'Standard English Conventions', ru: 'Грамматика и пунктуация',
     skills: [
       s('bnd', 'Boundaries', 'Границы предложений'),
       s('fss', 'Form, Structure, and Sense', 'Форма и согласование'),
     ],
   },
   {
-    id: 'eoi', section: 'rw', en: 'Expression of Ideas', ru: 'Выражение идей', quota: 5,
+    id: 'eoi', section: 'rw', en: 'Expression of Ideas', ru: 'Выражение идей',
     skills: [
       s('trn', 'Transitions', 'Связки'),
       s('rhs', 'Rhetorical Synthesis', 'Сборка из заметок'),
@@ -91,9 +91,11 @@ export const DOMAINS: Domain[] = [
   },
 ];
 
-/** Сколько вопросов каждого навыка R&W в одном модуле. */
-export const RW_MODULE: Record<string, number> = {
-  wic: 4, tsp: 3, ctc: 1, cid: 2, cet: 2, ceq: 1, inf: 2, bnd: 4, fss: 3, trn: 3, rhs: 2,
+/** Сколько вопросов каждого навыка в модулях 1 и 2 R&W. Суммы по доменам лежат в границах спецификации,
+    доли навыков взяты из разборов официальных тестов: слов в контексте больше всего, пар текстов меньше всего. */
+export const RW_MODULES: Record<1 | 2, Record<string, number>> = {
+  1: { wic: 5, tsp: 1, ctc: 1, cid: 2, cet: 2, ceq: 2, inf: 2, bnd: 3, fss: 3, trn: 3, rhs: 3 },
+  2: { wic: 5, tsp: 2, ctc: 1, cid: 2, cet: 2, ceq: 1, inf: 2, bnd: 3, fss: 4, trn: 3, rhs: 2 },
 };
 
 export const SKILLS = DOMAINS.flatMap((d) => d.skills.map((k) => ({ ...k, domain: d.id, section: d.section })));

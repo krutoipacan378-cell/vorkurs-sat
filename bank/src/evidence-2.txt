@@ -1,5 +1,5 @@
 === cet-14 | 1
-P: A gardener believes that her tomato plants grow better when basil is planted beside them.
+P: Basil is an herb with a strong smell, and many gardeners grow it near other plants in the hope of keeping insects away. A gardener believes that her tomato plants grow better when basil is planted beside them.
 Q: Which finding, if true, would most directly support the gardener's belief?
 + Tomato plants next to basil produced more fruit than identical plants grown without basil in the same garden. || Одинаковые условия, разница только в базилике, и помидоров больше.
 - Basil and tomatoes are often served together in salads. || Кулинария о росте растений не говорит.
@@ -15,7 +15,7 @@ Q: Which quotation from "The Night Ferry" most effectively illustrates the claim
 - "Her sister had promised to write every week, and so far she had written twice, both times about the price of coal and the health of the cat." || О письмах сестры, а не о страхе.
 
 === cet-16 | 1
-P: Scientists think that some moths avoid bats by listening for the high-pitched calls that bats make while hunting.
+P: Bats find insects in the dark by producing calls and listening for the echoes. Not every insect is an easy meal, however. Scientists think that some moths avoid bats by listening for the high-pitched calls that bats make while hunting.
 Q: Which finding, if true, would most directly support the scientists' idea?
 + When recordings of bat calls were played, the moths quickly changed direction or dropped to the ground. || Мотыльки спасаются, услышав крик, даже без самой летучей мыши.
 - The moths are active at night, when bats also hunt. || Общее время ещё не показывает, что они слышат.
@@ -23,7 +23,7 @@ Q: Which finding, if true, would most directly support the scientists' idea?
 - The wings of the moths are nearly the same color as the bark of the trees on which they rest during the day. || Это защита окраской, а не слухом.
 
 === cet-17 | 1
-P: The manager of a movie theater claims that lowering the price of tickets on Tuesdays has brought in customers who would not otherwise have come.
+P: On Tuesdays, a movie theater charges half its usual price for every seat, and the seats are nearly always full. The manager of a movie theater claims that lowering the price of tickets on Tuesdays has brought in customers who would not otherwise have come.
 Q: Which finding, if true, would most directly support the manager's claim?
 + Many people in the Tuesday audience said that they could not afford to come at the regular price. || Без скидки эти люди не пришли бы.
 - The theater shows the same movies on Tuesdays as it does on other days. || Репертуар не показывает, откуда зрители.
@@ -31,7 +31,7 @@ Q: Which finding, if true, would most directly support the manager's claim?
 - The theater sells more popcorn on weekends than on weekdays. || Попкорн с ценой билета не связан.
 
 === cet-18 | 1
-P: "To the Lamplighter" is a poem by George Ellery. In the poem, the speaker expresses gratitude for work that others fail to notice: ______
+P: "To the Lamplighter" is a poem by George Ellery about a man who tends the street lamps of a small town. In the poem, the speaker expresses gratitude for work that others fail to notice: ______
 Q: Which quotation from "To the Lamplighter" most effectively illustrates the claim?
 + "They hurry home beneath your light / and never lift an eye; / so let me thank you for the night / you teach us to walk by." || Прохожие не замечают, а говорящий благодарит.
 - "The lamps go down the hill in pairs / like couples from a dance; / the last one flickers on the stairs / and gives the dark a chance." || Описание фонарей без благодарности.
@@ -39,7 +39,7 @@ Q: Which quotation from "To the Lamplighter" most effectively illustrates the cl
 - "When I was small I feared the street, / its corners and its cats, / the sound of unfamiliar feet, / the gentlemen in hats." || О детских страхах.
 
 === cet-19 | 1
-P: A doctor suspects that patients at her clinic miss appointments mainly because they forget about them, not because they are unable to come.
+P: About one in five patients at a small clinic does not appear for an appointment. The clinic loses money, and other patients wait longer. A doctor suspects that patients at her clinic miss appointments mainly because they forget about them, not because they are unable to come.
 Q: Which finding, if true, would most directly support the doctor's suspicion?
 + After the clinic began sending reminders the day before each visit, missed appointments fell by more than half. || Напоминание помогло, значит дело было в забывчивости.
 - The clinic is open on Saturdays as well as on weekdays. || Часы работы о причине не говорят.
@@ -47,7 +47,7 @@ Q: Which finding, if true, would most directly support the doctor's suspicion?
 - Most patients say that they are pleased with the care they receive at the clinic. || Довольство не объясняет пропуски.
 
 === cet-20 | 1
-P: Historian Marta Quiroga claims that the village of Santa Rosa traded with towns on the coast long before the road to the sea was built in 1780.
+P: Historian Marta Quiroga claims that the village of Santa Rosa traded with towns on the coast long before the road to the sea was built in 1780. Before that year, the only way to the coast was a steep path through the mountains.
 Q: Which finding, if true, would most directly support Quiroga's claim?
 + Seashells and dried-fish bones have been found in Santa Rosa in layers dating to around 1650. || Морские товары попали в деревню за век с лишним до дороги.
 - The population of Santa Rosa doubled in the twenty years after the road was built. || Это уже после дороги.
@@ -55,7 +55,7 @@ Q: Which finding, if true, would most directly support Quiroga's claim?
 - Santa Rosa's oldest church was built from local stone in 1640. || Местный камень связи с побережьем не показывает.
 
 === cet-21 | 2
-P: Ornithologist Grace Amadi hypothesizes that crows remember the faces of people who have threatened them and pass this knowledge to other crows.
+P: Crows live for many years and often feed near people, most of whom ignore them. Some people, though, chase them or throw stones. Ornithologist Grace Amadi hypothesizes that crows remember the faces of people who have threatened them and pass this knowledge to other crows.
 Q: Which finding, if true, would most directly support both parts of Amadi's hypothesis?
 + Crows scolded a mask worn by a person who had once trapped them, and years later crows hatched after the trapping scolded it too. || Ловленные птицы запомнили лицо, а молодые узнали о нём от других.
 - Crows scolded a mask worn by a person who had once trapped them but ignored other masks worn on the same day. || Память доказана, а передача знания — нет.
@@ -87,7 +87,7 @@ Q: Which finding, if true, would most directly support Mori's proposal?
 - Many musicians reported that they find crowded restaurants unpleasant and avoid them whenever they can. || Нелюбовь к ресторанам о причине не говорит.
 
 === cet-25 | 2
-P: "The Glass Orchard" is a 1931 novel by Vera Holloway. A student claims that the narrator remembers the orchard as more beautiful than it really was.
+P: In the opening chapter, the narrator, now an old man, describes the orchard in which he played as a child. "The Glass Orchard" is a 1931 novel by Vera Holloway. A student claims that the narrator remembers the orchard as more beautiful than it really was.
 Q: Which quotation from "The Glass Orchard" most effectively illustrates the student's claim?
 + "In my mind the trees are always in blossom, a hundred of them; my brother, who kept the accounts, says there were eleven, and that most of them had blight." || Память рисует сто цветущих деревьев, а их было одиннадцать, и больных.
 - "The orchard lay behind the house, and past it was the wall, and past the wall was the road to town." || Просто расположение.
@@ -151,7 +151,7 @@ Q: Which finding, if true, would most directly support Bianchi's proposed explan
 - Writers scored no higher than those who sat quietly when the exam covered material that none of them had studied. || Это ограничение эффекта, а не его причина.
 
 === cet-33 | 3
-P: Historian Samuel Okafor contends that the shipping company's famous safety rules of 1890 were adopted to reassure investors, not to protect sailors.
+P: Historian Samuel Okafor contends that the shipping company's famous safety rules of 1890 were adopted to reassure investors, not to protect sailors. The company published the rules in several newspapers and had them framed on every ship.
 Q: Which finding, if true, would most directly support Okafor's contention?
 + The rules were printed in full in the company's annual report to shareholders but were never sent to its captains. || Правила показали акционерам, а капитанам не сообщили.
 - The rules were stricter than those of any other shipping company at the time. || Строгость не раскрывает мотива.
@@ -183,7 +183,7 @@ Q: Which finding, if true, would most directly support Ferrer's position?
 - Neanderthals and modern humans are known to have lived at some of the same sites in Europe, though not always at the same time. || Общие стоянки скорее допускают подражание.
 
 === cet-37 | 3
-P: Sociologist Dalia Haddad argues that neighborhood libraries strengthen local friendships even among residents who rarely borrow books.
+P: Attendance at events in neighborhood libraries has risen even as the number of books borrowed has fallen. Sociologist Dalia Haddad argues that neighborhood libraries strengthen local friendships even among residents who rarely borrow books.
 Q: Which finding, if true, would most directly support Haddad's argument?
 + In neighborhoods that gained a library, people who had borrowed no books in a year still came to know more of their neighbors than before. || Книг не брали, а знакомых стало больше после открытия библиотеки.
 - In neighborhoods with libraries, people who borrowed the most books said that they had the most friends nearby. || Здесь речь о тех, кто много берёт.
@@ -207,7 +207,7 @@ Q: Which finding, if true, would most directly support Whitford's argument?
 - Another friend of the poet wrote in 1825 that he composed quickly, disliked revising, and seldom looked at a poem again. || Это подтверждает слова сестры.
 
 === ceq-08 | 1
-P: A café recorded how many cups of each drink it sold on one weekend. The owner noticed that ______
+P: Business at a café on the harbor depends heavily on the weather. The second day of a recent weekend was much colder than the first. A café recorded how many cups of each drink it sold on one weekend. The owner noticed that ______
 F: {"type":"table","title":"Cups Sold on One Weekend","head":["Drink","Saturday","Sunday"],"rows":[["Coffee","140","165"],["Tea","60","48"],["Hot chocolate","35","72"]]}
 Q: Which choice most effectively uses data from the table to complete the statement?
 + sales of hot chocolate more than doubled from Saturday to Sunday. || Было 35, стало 72: больше чем вдвое.
@@ -225,7 +225,7 @@ Q: Which choice most effectively uses data from the graph to complete the statem
 - were exactly twice as tall on average as the plants under the red lamp. || Вдвое было бы 48, а не 30.
 
 === ceq-10 | 1
-P: The city of Marlow wants to know which of its parks need more benches. A park official claims that Elm Park is used mainly in the evening.
+P: Benches are expensive, so the city plans to begin with a single park and to place lamps beside the benches if people come there after dark. The city of Marlow wants to know which of its parks need more benches. A park official claims that Elm Park is used mainly in the evening.
 F: {"type":"table","title":"Visitors Counted on One Day","head":["Park","Morning","Afternoon","Evening"],"rows":[["Elm Park","40","55","210"],["River Park","120","180","95"],["Hill Park","85","60","70"]]}
 Q: Which choice best describes data from the table that support the official's claim?
 + Elm Park had 210 visitors in the evening but only 95 in the morning and afternoon combined. || 40 + 55 = 95, а вечером 210.

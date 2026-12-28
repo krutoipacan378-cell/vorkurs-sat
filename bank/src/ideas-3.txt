@@ -1,0 +1,123 @@
+=== cid-40 | 1
+P: The kitchen garden at the school is only as wide as a classroom, but it does a great deal of work. Science classes measure its rainfall. Art classes draw its beetles. In September, the cook uses its tomatoes, and in winter, the youngest students read under its bare fig tree.
+Q: Which choice best states the main idea of the text?
++ A small garden is useful to the school in many ways. || Маленький сад служит урокам, кухне и чтению.
+- The school's cook would like to have a larger garden. || О желаниях повара ничего.
+- Students learn more from gardens than they do from books. || Сравнения с книгами нет.
+- The garden is busiest at the school in September. || Сентябрь — лишь одна деталь.
+
+=== cid-41 | 1
+P: Hermit crabs do not grow shells of their own. They live in the empty shells of sea snails, and as they grow, they must move to larger ones. When a big shell washes ashore, crabs sometimes line up beside it in order of size. As soon as the largest crab moves in, each of the others takes the shell of the crab ahead of it.
+Q: According to the text, why do hermit crabs move from one shell to another?
++ Because they become too big for the shells they have || «As they grow, they must move to larger ones».
+- Because their old shells are washed away by the sea || Море приносит раковины, а не уносит.
+- Because sea snails return to claim their shells || Раковины пустые.
+- Because other crabs force them to leave || Крабы ждут в очереди, а не выгоняют.
+
+=== cid-42 | 1
+P: The following text is from a short story.
+
+Every morning, Mr. Adeyemi swept the step in front of his shop, though no one had asked him to and few people noticed. "A step is a kind of handshake," he told his nephew. "It is the first thing the customer meets, and you would not offer a dirty hand."
+Q: According to the text, why does Mr. Adeyemi sweep the step?
++ He believes that it gives customers their first impression of the shop. || Ступенька — «рукопожатие», первое, что видит покупатель.
+- He hopes that his nephew will learn to do the job in his place. || О такой надежде не сказано.
+- He has been told to do so by the customers of the shop. || Никто его не просил.
+- He has injured his hand and cannot do heavier work in the shop. || «Рука» здесь сравнение.
+
+=== cid-43 | 2
+P: The dye called mauve was an accident. In 1856, eighteen-year-old William Henry Perkin was trying to make a medicine for malaria when he found a purple sludge at the bottom of his flask. Others would have washed it away. Perkin tested it on silk, saw that the color did not fade, and built a factory. Within a few years, chemists all over Europe were searching coal tar for other colors.
+Q: Which choice best states the main idea of the text?
++ By recognizing the value of an unexpected result, Perkin helped to begin a new industry. || Случайный осадок он не вылил, а превратил в производство, и за ним пошли другие.
+- By working on a medicine for malaria, Perkin showed that young chemists could make important discoveries. || Лекарства он не получил, и возраст не главное.
+- Before 1856, there was no way for the makers of silk to color their cloth purple without its fading. || Такого в тексте нет.
+- Chemists across Europe had been searching coal tar for new colors long before Perkin tested his purple sludge. || Наоборот, они начали после него.
+
+=== cid-44 | 3
+P: The following text is from a novel. Vera has been promoted over an older colleague, Mr. Dunne.
+
+Mr. Dunne congratulated her handsomely, and in front of everyone. He praised her youth, which he said would be such an advantage; he praised her confidence, which he trusted that experience would not disturb. When he had finished, there was applause, and Vera, who had been given nothing that she could object to, went back to her desk feeling as though she had been carefully wrapped and labeled.
+Q: Based on the text, how does Vera respond to Mr. Dunne's speech?
++ She senses that its compliments were meant to diminish her, though she cannot point to an open insult. || «Не к чему придраться», но чувствует себя завёрнутой и с ярлыком.
+- She is flattered that a colleague with so much experience would praise her in front of everyone at work. || Похвала её не радует.
+- She is embarrassed because she believes that Mr. Dunne deserved the promotion more than she did. || О том, кто достойнее, она не думает.
+- She is angry with her colleagues because their applause interrupted what Mr. Dunne was saying to her. || Аплодисменты были после речи, злости на коллег нет.
+
+=== cid-45 | 3
+P: Cartographers speak of "trap streets," nonexistent roads slipped into a map so that its publisher can prove when a rival has copied it. The trick has an odd consequence. In at least one case, a false town printed on a map in the 1930s acquired a real general store, whose owner had taken the name from the map; when the publisher later accused a competitor of theft, the competitor could reply that the place was there for anyone to see.
+Q: Which choice best states the main idea of the text?
++ A device intended to expose copying can lose its force when the fiction it relies on becomes fact. || Выдуманный город стал настоящим, и ловушка перестала работать.
+- Publishers who place false towns on their maps are more likely than others to be accused of theft. || Обвиняют не их, а они сами.
+- Maps made in the 1930s were so inaccurate that shop owners could not rely on the names printed on them. || Имя вписано намеренно, а не по неточности.
+- Because trap streets are easily noticed, most cartographers have given up using them to protect their work. || Ни того ни другого в тексте нет.
+
+=== cid-46 | 3
+P: The following text is from a poem.
+
+You ask me what the mountain said. / It said what mountains say: / the weather's name, the hawk's, and then / nothing, the rest of the day. / I had gone up with questions, / a whole coat full of them. / I came down lighter by the coat / and did not climb again / for answers.
+Q: Which choice best states the main idea of the text?
++ The speaker finds on the mountain not answers but relief from the need for them. || Вопросы остались наверху «вместе с пальто», за ответами больше не ходит.
+- The speaker regrets having climbed the mountain without preparing for the weather. || «Пальто» здесь — груз вопросов, а сожаления нет.
+- The speaker learns the names of the hawks and other birds that live on the mountain. || Имена — лишь деталь, а суть в молчании горы.
+- The speaker is disappointed that the mountain did not say more and decides to ask someone else. || Разочарования нет: спустился налегке.
+
+=== cid-47 | 3
+P: Historians have often treated the account books of eighteenth-century households as windows onto ordinary life. Amara Diallo cautions that such books record only what someone thought worth recording. Purchases appear; the bread baked, shirts mended, and children taught at home do not, since no money changed hands. A historian who relies on the ledgers alone, she observes, will conclude that the women of the house did almost nothing.
+Q: According to the text, what does Diallo say about household account books?
++ They leave out unpaid work and can therefore give a misleading picture of women's contributions. || Домашний труд без денег в книги не попадал, и кажется, что женщины ничего не делали.
+- They were usually kept by women, who chose not to write down the work that they themselves had done. || Кто вёл книги, не сказано.
+- They contain so many errors that historians would do better to study other records of the period. || Дело в пробелах, а не в ошибках.
+- They show that most households of the eighteenth century bought bread and clothing instead of making them. || Наоборот, пекли и чинили дома, но это не записано.
+
+=== cid-48 | 3
+P: That a vaccine protects those who receive it is well known; that it may protect those who do not is less often appreciated. When enough people in a community are immune, a disease finds too few hosts to keep spreading, and even newborns too young for the vaccine are sheltered. The threshold differs from one disease to another. For measles, which spreads with unusual ease, about 95 percent of the community must be immune, so a small drop in vaccination can undo what decades have built.
+Q: Based on the text, why can a small drop in vaccination be especially serious in the case of measles?
++ Measles spreads so easily that nearly everyone must be immune in order for the disease to be held back. || Порог около 95%, запаса почти нет.
+- Measles is more dangerous to newborns than are any of the other diseases for which there is a vaccine. || О сравнительной опасности для младенцев не сказано.
+- The vaccine for measles protects those who receive it less well than do the vaccines for other diseases. || О слабости вакцины речи нет.
+- Communities have needed decades to understand that a vaccine can protect people who do not receive it. || «Десятилетия» — о достигнутой защите, а не о понимании.
+
+=== cid-49 | 3
+P: The following text is from a novel. The narrator is describing his mother.
+
+She did not lie, exactly. She arranged. If the roof leaked, we were "camping"; if there was no money for the train, it was a pity to miss the walk. I was fourteen before I understood that we had been poor, and I remember that I felt no anger, only the kind of respect one feels on seeing the back of a stage set, with all its ropes.
+Q: Based on the text, how does the narrator feel about his mother's way of describing the family's hardships?
++ He admires the effort that she put into hiding the truth from him. || Уважение, как к декорациям, когда видишь все верёвки.
+- He resents her for having kept him from knowing that the family was poor. || Прямо сказано: злости не было.
+- He is amused that she never realized how little money the family had. || Она знала и потому «устраивала».
+- He wishes that she had allowed him to work in the theater when he was fourteen. || Сцена здесь сравнение.
+
+=== ctc-22 | 1
+P1: Paper maps belong in a museum. A phone shows where you are, finds the fastest road, and warns you of traffic, all in a second.
+P2: Last summer, my phone lost its signal in the mountains an hour before dark. The folded map in the glove box, twenty years old and torn at the corners, brought us home.
+Q: Based on the texts, how would the author of Text 2 most likely respond to the claim in Text 1 that paper maps "belong in a museum"?
++ By arguing that paper maps are still useful when a phone does not work || Связи не было, а карта помогла доехать.
+- By agreeing that paper maps are too old to be trusted on the road || Старая карта как раз не подвела.
+- By explaining that phones are slower than paper maps at finding a road || О скорости автор 2 не говорит.
+- By suggesting that museums should collect more maps of the mountains || О музеях он не думает.
+
+=== ctc-23 | 2
+P1: The invention of the washing machine freed women from an entire day of labor each week. No other appliance did as much to change the lives of women in the twentieth century.
+P2: Household diaries from the 1920s and the 1950s tell an unexpected story. Laundry took less effort per load once machines arrived, but families began to change their clothes more often. The hours that women spent on washing hardly fell at all.
+Q: Based on the texts, how would the author of Text 2 most likely respond to the first sentence of Text 1?
++ By pointing out that rising standards of cleanliness used up most of the time that the machine might have saved || Одежду стали менять чаще, и часы почти не сократились.
+- By arguing that diaries from the 1920s exaggerate the number of hours that women had spent on washing clothes || Дневникам автор 2 верит.
+- By agreeing that the machine saved women a day each week but adding that other appliances saved them even more time || Он пишет, что часы почти не сократились.
+- By claiming that a single load of laundry took women as much effort in the 1950s as it had taken in the 1920s || Прямо сказано: на одну стирку сил уходило меньше.
+
+=== ctc-24 | 3
+P1: The great apes that learned hand signs in the 1970s did not merely ask for food. They combined signs in new ways, and one, seeing a swan for the first time, is said to have signed "water bird." Such inventions are the beginnings of grammar.
+P2: The difficulty with the celebrated examples is that they are examples. A film of a full afternoon shows an ape producing hundreds of combinations, most of them meaningless repetitions, from which a hopeful trainer writes down two. Before we speak of grammar, we need to know what was left out of the notebook.
+Q: Based on the texts, how would the author of Text 2 most likely characterize the "water bird" anecdote in Text 1?
++ As a selected case that says little without a record of everything else the ape signed || Без остальных сотен сочетаний удачный пример ничего не доказывает.
+- As a false report, since there is no evidence that the ape ever made the two signs one after the other || Он не говорит, что случай выдуман.
+- As a sign that apes are able to use grammar when they talk about animals but not when they ask for food || Такого различия он не проводит.
+- As proof that trainers taught the apes to repeat certain combinations of signs whenever a camera was present || О таком обучении речи нет.
+
+=== ctc-25 | 3
+P1: Economist Tessa Lindqvist holds that patents encourage invention. Without the promise of a period free from imitators, she reasons, few firms would risk money on research whose results others could copy at once.
+P2: In a survey of manufacturers, economist Devon Achterberg found that most relied on secrecy and on being first to market to protect their new products. Only in a few industries, notably pharmaceuticals, did firms say that they would have done much less research without patents.
+Q: Based on the texts, how would Achterberg most likely respond to Lindqvist's reasoning?
++ By suggesting that it holds for certain industries but overlooks other ways in which firms protect their inventions || Для фармацевтики верно, остальные обходятся тайной и скоростью.
+- By rejecting it on the ground that firms in every industry would do as much research if patents did not exist || Он сам назвал исключения.
+- By agreeing with it on the ground that most of the manufacturers in his survey relied on patents to keep out imitators || Большинство полагалось на другое.
+- By objecting that it ignores the money that firms spend in order to keep the results of their research secret || О расходах на тайну он не говорит.

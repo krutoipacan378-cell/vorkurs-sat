@@ -61,15 +61,16 @@ describe('отчёт Bluebook', () => {
     expect(bad).toEqual(['99', 'x']);
   });
   it('навык по номеру вопроса', () => {
-    expect([1, 5, 8, 9, 20, 27].map(guessSkill)).toEqual(['wic', 'tsp', 'ctc', 'cid', 'fss', 'rhs']);
+    expect([1, 6, 7, 8, 19, 27].map((n) => guessSkill(n, 1))).toEqual(['wic', 'tsp', 'ctc', 'cid', 'fss', 'rhs']);
+    expect([5, 7, 8, 22, 26].map((n) => guessSkill(n, 2))).toEqual(['wic', 'tsp', 'ctc', 'fss', 'rhs']);
   });
 });
 
 describe('статистика', () => {
-  const report = { id: 'b', name: 'x', date: 0, items: fromWrongs({ rw1: '16,17,18', rw2: '16', math1: '1,2', math2: '3' }).items.map((i) => (i.section === 'math' && !i.ok ? { ...i, skill: 'circ' } : i)) };
+  const report = { id: 'b', name: 'x', date: 0, items: fromWrongs({ rw1: '16,17,18', rw2: '17', math1: '1,2', math2: '3' }).items.map((i) => (i.section === 'math' && !i.ok ? { ...i, skill: 'circ' } : i)) };
   it('ошибки из Bluebook попадают в слабые темы', () => {
     const t = bbTally([report]);
-    expect(t.bnd).toEqual({ ok: 4, n: 8 });
+    expect(t.bnd).toEqual({ ok: 2, n: 6 });
     expect(t.circ).toEqual({ ok: 0, n: 3 });
     expect(weakSkills(skillStats({ runs: [], bb: [report] })).map((s) => s.id)).toEqual(expect.arrayContaining(['bnd', 'circ']));
   });

@@ -1,7 +1,7 @@
 import { TEMPLATES, makeMath } from '../math/index.ts';
 import { isCorrect } from './grade.ts';
 import { newSeed, Rng } from './rng.ts';
-import { DOMAINS, RW_MODULE, domainOf, skillById } from './skills.ts';
+import { DOMAINS, RW_MODULES, domainOf, skillById } from './skills.ts';
 import type { Answer, Level, ModuleRun, Question, Route, Section, TestKind, TestRun } from './types.ts';
 
 export const LIMITS = { rw: { n: 27, sec: 32 * 60 }, math: { n: 22, sec: 35 * 60 } } as const;
@@ -26,8 +26,8 @@ function pickNear<T extends { level: Level }>(pool: T[], want: Level, r: Rng): T
 
 export class NotEnough extends Error {}
 
-/** Модуль R&W: только непройденные вопросы, по навыкам, в порядке доменов. */
-export function rwModule(bank: Question[], used: ReadonlySet<string>, route: Route, r: Rng): Question[] {
+/** Модуль R&W: только непройденные вопросы, в порядке доменов. */
+export function rwModule(bank: Question[], used: ReadonlySet<string>, index: 1 | 2, route: Route, r: Rng): Question[] {
   const free = bank.filter((q) => !used.has(q.id));
   if (free.length < LIMITS.rw.n) throw new NotEnough();
   const taken = new Set<string>(), out: Question[] = [];
@@ -38,14 +38,15 @@ export function rwModule(bank: Question[], used: ReadonlySet<string>, route: Rou
     return !!q;
   };
   let i = 0;
-  for (const [skill, n] of Object.entries(RW_MODULE))
+  for (const [skill, n] of Object.entries(RW_MODULES[index]))
     for (let k = 0; k < n; k++) {
       const lvl = want[i++]!;
       // Навык закончился: берём соседний из того же домена, потом любой.
       if (!take((q) => q.skill === skill, lvl) && !take((q) => domainOf(q.skill).id === domainOf(skill).id, lvl)) take(() => true, lvl);
     }
-  const order = Object.keys(RW_MODULE);
-  return out.sort((a, b) => order.indexOf(a.skill) - order.indexOf(b.skill) || a.level - b.level);
+  // Как в настоящем тесте: внутри навыка от лёгких к трудным, а в грамматике навыки перемешаны и порядок только по сложности.
+  const order = Object.keys(RW_MODULES[index]), place = (q: Question) => (q.skill === 'fss' ? order.indexOf('bnd') : order.indexOf(q.skill));
+  return r.shuffle(out).sort((a, b) => place(a) - place(b) || a.level - b.level);
 }
 
 /** Модуль Math: шаблоны не повторяются внутри теста, числа новые, трудные вопросы ближе к концу. */
@@ -55,7 +56,7 @@ export function mathModule(route: Route, usedTpl: ReadonlySet<string>, r: Rng): 
   let i = 0;
   for (const d of DOMAINS.filter((d) => d.section === 'math')) {
     const skills = r.shuffle(d.skills.map((s) => s.id));
-    for (let k = 0; k < d.quota; k++) {
+    for (let k = 0; k < d.quota!; k++) {
       const lvl = want[i++]!, skill = skills[k % skills.length]!;
       const free = TEMPLATES.filter((t) => !taken.has(t.id) && !usedTpl.has(t.id) && skillById[t.skill]!.domain === d.id);
       const exact = free.filter((t) => t.skill === skill && t.level === lvl);
@@ -97,7 +98,7 @@ function make(section: Section, index: 1 | 2, route: Route, bank: Question[], se
   if (section === 'rw') {
     const used = new Set(seen);
     prev.forEach((m) => m.questions.forEach((q) => used.add(q.id)));
-    return newModule('rw', index, route, rwModule(bank, used, route, r), lim.sec);
+    return newModule('rw', index, route, rwModule(bank, used, index, route, r), lim.sec);
   }
   const usedTpl = new Set(prev.flatMap((m) => m.questions.map((q) => tplOf(q.id))));
   return newModule('math', index, route, mathModule(route, usedTpl, r), lim.sec);

@@ -1,0 +1,258 @@
+=== rhs-40 | 1
+P: • Penguins are birds that cannot fly.
+• They use their wings to swim.
+• Emperor penguins can dive deeper than 500 meters.
+• Ostriches are also birds that cannot fly.
+• They use their long legs to run at up to 70 kilometers per hour.
+Q: The student wants to emphasize a similarity between penguins and ostriches. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Penguins and ostriches are both birds that cannot fly. || Общее у них одно: не летают.
+- Penguins use their wings to swim, but ostriches use their long legs to run. || Это отличие.
+- Emperor penguins can dive deeper than 500 meters below the surface of the water. || Только о пингвинах.
+- Ostriches, which have long legs, can run at up to 70 kilometers per hour. || Только о страусах.
+
+=== rhs-41 | 1
+P: • The Eiffel Tower was built for a world's fair held in Paris in 1889.
+• It was meant to stand for only twenty years.
+• It proved useful as a radio antenna.
+• For that reason, the city decided to keep it.
+Q: The student wants to explain why the Eiffel Tower was not taken down. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The city kept the Eiffel Tower because it proved useful as a radio antenna. || Названа причина, по которой башню оставили.
+- The Eiffel Tower was built for a world's fair that was held in Paris in 1889. || Зачем построили, а не почему оставили.
+- The Eiffel Tower was at first meant to stand in the city for only twenty years. || Первоначальный план, а не причина сохранить.
+- A radio antenna was one of the attractions of the world's fair of 1889. || Такого в заметках нет.
+
+=== rhs-42 | 1
+P: • Cacao trees grow in hot, wet countries near the equator.
+• Their seeds are used to make chocolate.
+• The seeds are first left to ferment for several days.
+• They are then dried in the sun.
+• Finally, they are roasted and ground.
+Q: The student wants to describe the steps by which cacao seeds are prepared. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Cacao seeds are fermented, dried in the sun, and then roasted and ground. || Все шаги по порядку.
+- Cacao trees, whose seeds are used to make chocolate, grow near the equator. || Где растут, а не как готовят.
+- Chocolate is made from the seeds of a tree that needs hot and wet weather. || Шагов нет.
+- Before they are roasted, cacao seeds spend several days in a hot, wet country. || Искажает заметки и пропускает шаги.
+
+=== rhs-43 | 1
+P: • Mae Jemison was the first African American woman to travel in space.
+• She flew on the space shuttle Endeavour in 1992.
+• She is also a doctor.
+• Before becoming an astronaut, she worked as a medical officer in West Africa.
+Q: The student wants to introduce Mae Jemison to an audience that has never heard of her. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Mae Jemison, a doctor and astronaut, was the first African American woman to travel in space. || Кто она и чем известна.
+- Jemison's work as a medical officer took place before the 1992 flight of the Endeavour. || Не сказано, кто она, слушатели не поймут.
+- The space shuttle Endeavour, which flew in 1992, carried a doctor who had worked in West Africa. || Имени нет.
+- Like many other doctors, Jemison worked in West Africa before she changed her career. || Главного о ней нет, и о «многих врачах» в заметках ничего.
+
+=== rhs-44 | 1
+P: • A team tested whether bees can recognize human faces.
+• The bees were shown photographs of faces.
+• They were given sugar water when they flew to one particular face.
+• Later, with no sugar water, most bees still flew to that face.
+Q: The student wants to present the result of the study. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Even without sugar water, most of the bees flew to the face they had been trained to choose. || Это и есть итог опыта.
+- A team of researchers wanted to know whether bees are able to recognize human faces. || Это вопрос исследования.
+- The bees were shown photographs and given sugar water when they flew to one of the faces. || Это метод.
+- Researchers used both photographs and sugar water in their study of the behavior of bees. || Это материалы.
+
+=== rhs-45 | 2
+P: • The Mary Celeste was an American merchant ship.
+• In December 1872, it was found drifting in the Atlantic Ocean.
+• No one was on board.
+• The ship's lifeboat was missing.
+• Its cargo of alcohol was nearly untouched.
+Q: The student wants to suggest that the crew of the Mary Celeste was not attacked by robbers. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ When the empty ship was found, its cargo was nearly untouched. || Грабители забрали бы груз.
+- When the ship was found drifting in the Atlantic, there was no one on board. || Пустой корабль нападения не исключает.
+- The Mary Celeste, an American merchant ship, was carrying a cargo of alcohol in 1872. || Что вёз корабль, но не что груз цел.
+- The ship was found in December 1872, and its lifeboat was missing. || Пропажа шлюпки сама по себе о грабителях не говорит.
+
+=== rhs-46 | 2
+P: • Vertical farms grow crops indoors on stacked shelves.
+• They use up to 95 percent less water than ordinary fields.
+• They need electric light for most of the day.
+• The electricity makes their vegetables expensive.
+• Most vertical farms grow lettuce and herbs.
+Q: The student wants to present both an advantage and a disadvantage of vertical farms. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Vertical farms save a great deal of water, but the electricity they need makes their vegetables expensive. || Плюс — вода, минус — цена из-за электричества.
+- Vertical farms, which need electric light for most of the day, grow mostly lettuce and herbs on stacked shelves. || Плюса не названо.
+- By growing crops indoors on shelves, vertical farms can use up to 95 percent less water than ordinary fields. || Только плюс.
+- The vegetables from vertical farms are expensive because these farms need electric light for most of the day. || Только минус.
+
+=== rhs-47 | 2
+P: • Marian Anderson was an American singer.
+• In 1939, she was refused permission to sing at Constitution Hall in Washington, DC, because she was Black.
+• She sang instead on the steps of the Lincoln Memorial.
+• About 75,000 people came.
+• Millions more listened on the radio.
+Q: The student wants to emphasize the size of the audience for Anderson's 1939 performance. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Some 75,000 people gathered to hear Anderson at the Lincoln Memorial, while millions more listened on the radio. || Оба числа говорят о размере публики.
+- Refused permission to sing at Constitution Hall in 1939, Anderson sang on the steps of the Lincoln Memorial instead. || О числе слушателей ничего.
+- Anderson's 1939 performance at the Lincoln Memorial could be heard not only in Washington, DC, but also on the radio. || Нет чисел, размера не видно.
+- Because she was Black, the American singer Marian Anderson was not allowed to perform at Constitution Hall. || Это причина отказа.
+
+=== rhs-48 | 2
+P: • Peatlands cover about 3 percent of Earth's land.
+• They store more carbon than all of the world's forests combined.
+• When a peatland is drained for farming, it begins to release that carbon.
+• Some countries now pay farmers to flood drained peatlands again.
+Q: The student wants to make a case for protecting peatlands to an audience concerned about climate change. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Peatlands store more carbon than all the world's forests, and they begin to release it once they are drained. || Довод о климате: огромный запас углерода и угроза его выброса.
+- Peatlands cover only about 3 percent of Earth's land, and many of them have been drained so that they can be farmed. || О климате ни слова.
+- Farmers in some countries are now being paid to flood peatlands that had once been drained for farming. || Что делают, но не почему это важно для климата.
+- Although forests cover more of Earth's land, peatlands are also found in many of the countries that have farms. || Довода нет, и такого в заметках не сказано.
+
+=== rhs-49 | 2
+P: • The kora is a stringed instrument from West Africa.
+• It has 21 strings and is made from half of a large gourd.
+• It is traditionally played by families of musicians called jeliw.
+• The banjo is a stringed instrument developed by enslaved Africans in the Americas.
+• Early banjos were also made from gourds.
+Q: The student wants to contrast the origins of the two instruments. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The kora comes from West Africa, whereas the banjo was developed in the Americas by enslaved Africans. || Два разных места происхождения.
+- The kora is made from half of a large gourd, and early banjos were made from gourds as well. || Это сходство.
+- The kora, which has 21 strings, is traditionally played in West Africa by families of musicians called jeliw. || Только о коре.
+- Both the kora and the banjo are stringed instruments with a connection to Africa and its musicians. || Это сходство, а не отличие.
+
+=== rhs-50 | 3
+P: • Researchers compared two ways of teaching statistics.
+• In one, students listened to a lecture.
+• In the other, students solved problems in small groups.
+• Students in the groups scored higher on the final test.
+• When asked, they said that they had learned less than the students in the lecture.
+Q: The student wants to emphasize a surprising aspect of the study's results. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Students who worked in groups learned more than those who heard a lecture, even though they believed that they had learned less. || Удивляет расхождение между баллами и ощущением.
+- Researchers compared students who listened to a lecture on statistics with students who solved statistics problems in small groups. || Это замысел опыта, результата нет.
+- Students who solved problems in small groups scored higher on the final test than did students who listened to a lecture. || Результат есть, но удивительной части нет.
+- When they were asked about it, the students who had worked in small groups said that they had not learned very much from the lecture. || Искажает заметки: они сравнивали себя с другими.
+
+=== rhs-51 | 3
+P: • Phillis Wheatley published a book of poems in 1773.
+• She was enslaved in Boston at the time.
+• Many readers doubted that she had written the poems.
+• The book therefore opened with a statement signed by eighteen Boston men, who affirmed that she was the author.
+• She was the first African American to publish a book of poetry.
+Q: The student wants to use Wheatley's case to support a generalization about how authorship could be denied to enslaved writers. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ An enslaved writer's word was not always enough to establish her authorship: Wheatley's 1773 book opened with a statement by eighteen men affirming that the poems were hers. || Общее утверждение и пример, который его подтверждает.
+- In 1773, while she was enslaved in Boston, Phillis Wheatley became the first African American to publish a book of poetry, one that opened with a statement by eighteen men. || Факты есть, обобщения нет.
+- Enslaved writers were seldom able to publish books, and Phillis Wheatley, whose book of poems appeared in 1773, was the first African American to publish a book of poetry. || Обобщение о публикации, а не о сомнении в авторстве.
+- Many readers doubted that Wheatley had written the poems in her 1773 book, although eighteen men from Boston knew that she was their author. || Только о Уитли, общего вывода нет.
+
+=== rhs-52 | 3
+P: • Two teams studied how a river changed after a dam was removed.
+• Kim's team counted fish at ten points along the river.
+• It found twice as many salmon as before.
+• Alvarez's team measured the mud on the riverbed.
+• It found that the mud had buried many of the insects that young salmon eat.
+Q: The student wants to indicate why the findings of Kim's team may not tell the whole story. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Kim's team found twice as many salmon, but Alvarez's findings suggest that young salmon may now have less to eat. || Рост числа рыбы ещё не всё: корма для молоди стало меньше.
+- Kim's team counted fish at ten points along the river, while Alvarez's team measured the mud that covered the riverbed. || Сравнение методов, ограничения вывода не видно.
+- After the dam was removed, Kim's team found twice as many salmon in the river, and Alvarez's team found a great deal of mud. || Два факта рядом, почему это важно для лосося, не сказано.
+- Both Kim's team and Alvarez's team found that the river had changed a great deal in the years after the dam was removed. || Говорит о согласии команд.
+
+=== rhs-53 | 3
+P: • The word "salary" comes from the Latin "salarium."
+• "Salarium" is related to "sal," the Latin word for salt.
+• It is often said that Roman soldiers were paid in salt.
+• No ancient source says so.
+• Some historians think that the salarium was an allowance for buying salt.
+Q: The student wants to correct a common misconception. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Although it is often said that Roman soldiers were paid in salt, no ancient source supports the claim. || Названо заблуждение и показано, что оно не подтверждено.
+- The word "salary" can be traced to the Latin "salarium," which is related to the word for salt. || Происхождение слова, заблуждения нет.
+- Some historians think that Roman soldiers were given an allowance with which to buy salt. || Мнение историков без самого заблуждения.
+- Roman soldiers are often said to have been paid in salt, which in Latin was called "sal." || Повторяет заблуждение, не исправляя его.
+
+=== rhs-54 | 3
+P: • Ants of the genus Megalomyrmex live in the nests of fungus-farming ants.
+• They eat the fungus that their hosts grow.
+• The guests carry a strong venom.
+• When raiders of another species attack the nest, the guests use the venom to drive them off.
+• Hosts with guests in their nests survive such raids more often than hosts without them.
+Q: The student wants to argue that the guest ants are not simply parasites. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Although they eat their hosts' fungus, the guest ants drive off raiders, and hosts that shelter them survive raids more often. || Вред признан, но показана и польза для хозяев.
+- The guest ants, which belong to the genus Megalomyrmex, live in the nests of fungus-farming ants and eat the fungus grown there. || Это как раз описание паразита.
+- When raiders of another species attack a nest of fungus-farming ants, the nest does not always survive, even if there are guests in it. || Ослабляет довод.
+- Fungus-farming ants grow their own food, but guest ants of the genus Megalomyrmex carry a venom that is stronger than that of their hosts. || Яд хозяев не упомянут, польза не показана.
+
+=== rhs-55 | 3
+P: • Architect Minoru Yamasaki designed the Pruitt-Igoe housing project in St. Louis.
+• It opened in 1954 and was demolished in the 1970s.
+• Critics blamed its modern design for its failure.
+• Historians note that the city never paid enough for its upkeep.
+• They also note that the city's population was falling quickly.
+Q: The student wants to challenge the critics' explanation of the failure of Pruitt-Igoe. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Critics blamed Pruitt-Igoe's design, but historians point to poor funding of its upkeep and the city's shrinking population. || Предложены другие причины провала.
+- Designed by Minoru Yamasaki, Pruitt-Igoe opened in 1954 and was demolished in the 1970s, only about two decades later. || Факты о здании, причин нет.
+- Critics argued that the modern design of Pruitt-Igoe, which was the work of architect Minoru Yamasaki, was to blame for the project's failure. || Повторяет их объяснение.
+- Pruitt-Igoe was demolished in the 1970s, at a time when critics were beginning to blame modern design for the problems of many cities. || Возражения нет, и такого в заметках нет.
+
+=== rhs-56 | 3
+P: • Linguist Pilar Ocampo recorded speakers of a language with a whistled form.
+• The whistled form is used to communicate across deep valleys.
+• She played the recordings to listeners.
+• Fluent speakers understood 90 percent of the whistled sentences.
+• People who spoke the language but had never learned to whistle it understood 40 percent.
+Q: The student wants to make and support a claim about what is needed to understand the whistled form. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Knowing the spoken language is not enough to understand its whistled form well: those who had never learned to whistle it understood only 40 percent of the sentences. || Утверждение и число в его поддержку.
+- The whistled form of the language, which linguist Pilar Ocampo recorded, is used by speakers who need to communicate with one another across deep valleys. || Зачем нужен свист, а не что нужно для понимания.
+- In a study by linguist Pilar Ocampo, recordings of whistled sentences were played to listeners, who understood between 40 and 90 percent of them. || Числа есть, утверждения нет.
+- Understanding the whistled form requires practice, which is why the form is used by people who live on opposite sides of the same deep valley. || Причинная связь выдумана, данных нет.
+
+=== rhs-57 | 3
+P: • A town replaced a traffic light with a roundabout in 2015.
+• Accidents at the crossing fell from 30 a year to 12.
+• Injuries fell from 14 a year to 2.
+• The average delay for each car fell from 20 seconds to 11.
+• Some drivers complained that the roundabout was confusing.
+Q: The student wants to present the most dramatic improvement in safety in relative terms. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ After the roundabout was built, injuries at the crossing fell to one-seventh of their former number. || С 14 до 2 — в семь раз, это самое резкое улучшение безопасности.
+- After the roundabout was built, there were 18 fewer accidents at the crossing each year. || Абсолютное число, и падение слабее, чем у травм.
+- The roundabout cut the average delay for each car by nearly half, from 20 seconds to 11. || Это о времени, а не о безопасности.
+- Although some drivers found it confusing, the roundabout reduced both accidents and injuries. || Насколько, не сказано.
+
+=== rhs-58 | 3
+P: • Some seeds of the date palm were found at Masada, a fortress in Israel.
+• They are about 2,000 years old.
+• In 2005, researchers planted one of them.
+• It grew into a healthy tree, which was named Methuselah.
+• Most seeds of that age fail to sprout.
+Q: The student wants to emphasize how exceptional the Methuselah tree is. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ While most seeds that are some 2,000 years old fail to sprout, one from Masada grew into a healthy tree. || Другие не всходят, а это взошло: исключение видно.
+- In 2005, researchers planted a seed that had been found at the fortress of Masada, and the tree that grew from it was named Methuselah. || Чем дерево особенное, не сказано.
+- The Methuselah tree is a date palm, a kind of tree whose seeds were found at Masada, an ancient fortress in Israel. || Звучит буднично, исключительности нет.
+- Because they are about 2,000 years old, the seeds found at the fortress of Masada were of great interest to researchers in 2005. || О дереве ничего.
+
+=== rhs-59 | 3
+P: • The painter Artemisia Gentileschi (1593–c. 1653) worked in Rome, Florence, and Naples.
+• For centuries, some of her paintings were attributed to her father, Orazio.
+• One reason was that their styles were similar.
+• Another was that the paintings were unsigned.
+• In the twentieth century, letters and contracts allowed scholars to identify her work.
+Q: The student wants to explain to readers already familiar with Gentileschi how scholars corrected the attribution of her paintings. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ In the twentieth century, letters and contracts enabled scholars to recognize as Gentileschi's own some works long credited to her father. || Как исправили, и без лишнего знакомства с художницей.
+- Artemisia Gentileschi, a painter who was born in 1593 and worked in Rome, Florence, and Naples, wrote letters that scholars studied in the twentieth century. || Знакомит с той, кого читатели и так знают, исправления нет.
+- Some of Gentileschi's paintings were long attributed to her father, Orazio, because the paintings were unsigned and the two artists had similar styles. || Почему ошибались, а не как исправили.
+- Scholars of the twentieth century were able to show that Gentileschi and her father, Orazio, who was also a painter, had worked in very similar styles. || Стиль был причиной ошибки, а не способом исправления.
+
+=== rhs-60 | 3
+P: • Lake Natron is a shallow lake in Tanzania.
+• Its water is so alkaline that it can burn the skin of most animals.
+• Few predators go near it.
+• Lesser flamingos have tough skin on their legs.
+• About 75 percent of the world's lesser flamingos are born at Lake Natron.
+Q: The student wants to show how a feature that makes Lake Natron dangerous to most animals may benefit the lesser flamingo. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The alkaline water that burns most animals keeps few predators near Lake Natron's flamingos, whose tough-skinned legs protect them. || Опасная вода отпугивает врагов, а фламинго защищён.
+- About 75 percent of the world's lesser flamingos are born at Lake Natron, a shallow lake in Tanzania with very alkaline water. || Связи между водой и пользой нет.
+- Few predators go near Lake Natron, a shallow lake in Tanzania whose water is so alkaline that it can burn the skin of most animals. || О фламинго ничего.
+- Lesser flamingos have tough skin on their legs, a feature that sets them apart from most of the other animals of Tanzania. || Об опасной воде ничего.
+
+=== rhs-61 | 3
+P: • In a 1962 television show, people in an elevator turned to face the back when everyone else did.
+• The other passengers were actors.
+• In the 1950s, group pressure had also been studied in laboratories.
+• The studies found that about a third of people's answers followed the group even when the group was plainly wrong.
+Q: The student wants to use a specific quantitative finding to illustrate the strength of group pressure. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ In laboratory studies, about a third of people's answers followed the group even when the group was plainly wrong. || Число есть, и оно показывает силу давления.
+- When the actors in a crowded elevator turned to face the back, the other passenger turned to face the back as well. || Яркий пример, но без числа.
+- The pressure that groups exert was studied in laboratories in the 1950s and was shown to television audiences in 1962. || Хронология, а не результат.
+- People are strongly influenced by those around them, both in crowded elevators and in the laboratories where pressure is studied. || Общие слова без числа.

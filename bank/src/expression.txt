@@ -27,14 +27,14 @@ P: Glass can be melted and reshaped again and again without losing quality. Pape
 - Meanwhile, || Одновременности событий нет.
 
 === trn-05 | 1
-P: The town's new library has twice as many computers as the old one. ______ it stays open three hours later every weekday.
+P: The town's new library has twice as many computers as the old one. ______ it stays open three hours later every weekday. Residents who work late say that they can finally use it on their way home.
 + In addition, || Добавлено второе преимущество.
 - However, || Противопоставления нет: оба факта хорошие.
 - As a result, || Поздние часы не следуют из числа компьютеров.
 - For instance, || Часы работы не пример компьютеров.
 
 === trn-06 | 1
-P: Some spiders build a new web every night. The golden silk orb-weaver, ______ may use the same web for weeks, repairing it as needed.
+P: For a spider, silk is costly to produce, and different species spend it in different ways. Some spiders build a new web every night. The golden silk orb-weaver, ______ may use the same web for weeks, repairing it as needed.
 + by contrast, || Один паук строит сеть каждую ночь, другой чинит старую: контраст.
 - as a result, || Причинной связи нет.
 - for example, || Он не пример пауков, которые строят сеть каждую ночь.
@@ -55,7 +55,7 @@ P: Tea plants grow best in warm climates with heavy rainfall. Most of the world'
 - previously || О прошлом речи нет.
 
 === trn-09 | 2
-P: Critics complained that the musical's plot made little sense. ______ audiences adored it, and it ran for eleven years.
+P: Critics complained that the musical's plot made little sense. ______ audiences adored it, and it ran for eleven years. Several of its songs are still sung at weddings and football matches.
 + Still, || Критики ругали, а зрители любили: уступка.
 - Consequently, || Любовь зрителей не следует из жалоб критиков.
 - In other words, || Это противоположная мысль, а не пересказ.

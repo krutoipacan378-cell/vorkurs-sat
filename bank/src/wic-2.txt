@@ -62,14 +62,14 @@ P: Learning to juggle takes patience. Beginners drop the balls again and again, 
 - depart || Кто ушёл, тот не научится.
 
 === wic-36 | 1
-P: Critics loved the film's quiet opening, but audiences were less ______. Many people left the theater before the first hour was over.
+P: Critics loved the film's quiet opening, but audiences were less ______. Many people left the theater before the first hour was over. Reviews in the newspapers, meanwhile, praised its patience.
 + enthusiastic || Зрители, в отличие от критиков, не были в восторге и уходили.
 - numerous || Уход зрителей говорит о мнении, а не о числе пришедших.
 - impatient || Уходившие были как раз нетерпеливы, «less» здесь не подходит.
 - confused || Критики не были растеряны, сравнение «less» теряет смысл.
 
 === wic-37 | 1
-P: The village has only one doctor, so she must be ______. In a single morning she may set a broken arm, deliver a baby, and treat a farmer's cough.
+P: The village has only one doctor, so she must be ______. In a single morning she may set a broken arm, deliver a baby, and treat a farmer's cough. She keeps a bicycle, a boat, and a pair of skis by her door.
 + versatile || Она умеет очень разное: это разносторонность.
 - identical || Не сказано, кому она тождественна.
 - isolated || Она всё утро с людьми, и примеры не об одиночестве.
@@ -97,7 +97,7 @@ P: The poet rarely explained her work. When readers wrote to ask what a line mea
 - managed || Ей не удалось ответить, она и не собиралась.
 
 === wic-41 | 1
-P: The explorers had planned to cross the mountains in June, but heavy snow ______ their journey until late August.
+P: The explorers had planned to cross the mountains in June, but heavy snow ______ their journey until late August. By then, half of their supplies had been used up.
 + delayed || Поход сдвинулся с июня на август.
 - inspired || Снег не вдохновлял на поход «до августа».
 - shortened || Срок сдвинулся, о длине пути не сказано.
@@ -160,7 +160,7 @@ P: Early telephones were sold mainly to businesses, and the companies that made 
 - misplaced || «Потерять» звонок здесь не имеет смысла.
 
 === wic-50 | 2
-P: Corals look like plants or even rocks, but this appearance is ______. Each branch is a colony of tiny animals that catch food with their tentacles.
+P: Corals look like plants or even rocks, but this appearance is ______. Each branch is a colony of tiny animals that catch food with their tentacles. At night, they extend these to feed.
 + deceptive || Вид обманчив: на деле это колония животных.
 - fleeting || Внешний вид не мимолётный, а вводящий в заблуждение.
 - typical || «But» требует слова, которое спорит с видимостью.
@@ -359,5 +359,5 @@ P: Far from ______ the regulations, as its rivals had alleged, the company had f
 P: Linguists no longer regard slang as a corruption of proper speech. New words, they point out, are ______ in every generation, and many that once offended schoolteachers, "mob" and "bus" among them, now pass without notice.
 + coined || Каждое поколение придумывает новые слова.
 - purged || Слова прижились, а не были изъяты.
-- lamented || Довод о том, что слова появляются и приживаются, а не о сожалениях.
+- translated || О переводе с других языков речи нет.
 - archived || Хранение слов в архиве не объясняет, как они входят в речь.

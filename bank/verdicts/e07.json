@@ -1,0 +1,170 @@
+[
+ {
+  "id": "bnd-04",
+  "hash": "0ed8153e98c2",
+  "answer": "A",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "cet-49",
+  "hash": "6eb34bfbf2ab",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "bnd-06",
+  "hash": "b67254b79015",
+  "answer": "C",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "trn-36",
+  "hash": "79b0c395ad71",
+  "answer": "C",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "trn-27",
+  "hash": "9d9dd16cf51e",
+  "answer": "C",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "fss-34",
+  "hash": "190a736e8699",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "rhs-59",
+  "hash": "7683e07fba26",
+  "answer": "C",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "cid-45",
+  "hash": "b328d52b3770",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "fss-37",
+  "hash": "6671ccff0136",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "wic-120",
+  "hash": "9c5640874451",
+  "answer": "C",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "bnd-52",
+  "hash": "57a200c233fb",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "cet-48",
+  "hash": "e6644dc5aa45",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "trn-20",
+  "hash": "abf70d12b2e0",
+  "answer": "B",
+  "also": [],
+  "note": "The natural relation is causal (therefore/so), which no option expresses; \"However\" fits only loosely as a contrast between opening at six and starting at two."
+ },
+ {
+  "id": "cid-40",
+  "hash": "b884c2a8b830",
+  "answer": "C",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "cet-19",
+  "hash": "ef703ae93f71",
+  "answer": "C",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "trn-61",
+  "hash": "776372ec3b0c",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "bnd-59",
+  "hash": "79806fca703b",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "wic-104",
+  "hash": "db60eb95afcb",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "ceq-30",
+  "hash": "3d3834988ba9",
+  "answer": "C",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "cet-41",
+  "hash": "24991c7b78b6",
+  "answer": "C",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "bnd-45",
+  "hash": "1431494945f9",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "cid-48",
+  "hash": "774bcc480518",
+  "answer": "A",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "ceq-31",
+  "hash": "b851a17e0e6d",
+  "answer": "C",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "bnd-64",
+  "hash": "383dceae5a2a",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ }
+]

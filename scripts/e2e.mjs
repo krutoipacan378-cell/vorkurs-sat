@@ -97,11 +97,11 @@ for (const w of [1440, 768, 375]) {
     await page.keyboard.press('KeyC'); assert.equal((await h.active()).modules[0].answers[0].value, 'C');
     await page.keyboard.press('KeyC'); assert.equal((await h.active()).modules[0].answers[0].value, undefined);
     await page.click('.nav-open'); await h.tick(); await h.shot(`nav-${W(w)}`, false); await h.fits('навигатор');
-    await h.click('Вопрос 9, нет ответа'); await h.has('9 из 27');
-    await page.keyboard.press('ArrowLeft'); await h.has('8 из 27');
+    await h.click('Вопрос 8, нет ответа'); await h.has('8 из 27');
+    await page.keyboard.press('ArrowLeft'); await h.has('7 из 27');
     await h.has('Text 1'); await h.has('Text 2'); await h.fits('два текста'); await h.shot(`ctc-${W(w)}`, false);
     // Обновили страницу: тест на месте
-    await page.reload(); await page.waitForSelector('.q-number'); await h.has('8 из 27');
+    await page.reload(); await page.waitForSelector('.q-number'); await h.has('7 из 27');
     await h.click('Скрыть'); assert.ok(!(await page.$eval('.timer-time', (e) => e.checkVisibility())));
     for (let i = 8; i > 1; i--) await page.keyboard.press('ArrowLeft');
     await h.click('Вернуть вариант B');

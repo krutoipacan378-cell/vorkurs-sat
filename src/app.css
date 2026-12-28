@@ -15,6 +15,8 @@ div.stem { text-wrap: pretty; }
 .passage + .passage { margin-top: var(--s4); }
 .passage-name-2 { margin-top: var(--s6); }
 .keep { white-space: nowrap; }
+/* Длинная формула переносится на своих знаках, а точка после неё остаётся рядом. */
+.keep .katex-html { white-space: normal; }
 .notes { list-style: disc; padding-left: 1.2em; display: grid; gap: var(--s2); }
 .passage u, .stem u { text-underline-offset: 0.22em; text-decoration-thickness: 1.5px; }
 .test-foot .btn-back:disabled { visibility: hidden; }
@@ -28,6 +30,7 @@ div.stem { text-wrap: pretty; }
 .fig-box { position: relative; }
 .draw { display: block; width: 100%; height: auto; overflow: visible; }
 .draw text { font: 500 14px var(--font-ui); fill: var(--ink); }
+.ticks text { paint-order: stroke; stroke: var(--ground); stroke-width: 4px; stroke-linejoin: round; }
 .fig .grid { stroke: var(--line-soft); stroke-width: 1; }
 .fig .axis { stroke: var(--ink); stroke-width: 1.75; }
 .fig .curve { fill: none; stroke: var(--blue); stroke-width: 2.5; }
@@ -36,6 +39,11 @@ div.stem { text-wrap: pretty; }
 .bar-0 { fill: var(--blue); background: var(--blue); }
 .bar-1 { fill: var(--yellow); background: var(--yellow); }
 .bar-2 { fill: var(--ground); background: var(--ground); }
+.trend { fill: none; stroke: var(--ink); stroke-width: 2.5; stroke-linejoin: round; }
+.trend-1 { stroke-dasharray: 8 5; }
+.trend-2 { stroke-dasharray: 2 5; stroke-linecap: round; }
+.mark { stroke: var(--ink); stroke-width: 1.5; }
+.fig-key .key-line { width: 34px; height: 14px; }
 .fig-key { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--s2) var(--s5); margin-bottom: var(--s3); }
 .fig-key li { display: flex; align-items: center; gap: 8px; }
 .fig-key i { width: 16px; height: 16px; border: 1.5px solid var(--ink); }

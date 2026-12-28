@@ -1,5 +1,5 @@
 import { isCorrect } from '../engine/grade.ts';
-import { DOMAINS, RW_MODULE, SKILLS } from '../engine/skills.ts';
+import { DOMAINS, RW_MODULES, SKILLS } from '../engine/skills.ts';
 import type { TestRun } from '../engine/types.ts';
 import type { BbReport, Data } from './store.ts';
 
@@ -9,7 +9,7 @@ export interface SkillStat { id: string; app: Tally; bb: Tally; all: Tally; shar
 const FULL = { rw: 54, math: 44 } as const;
 /** Сколько вопросов навыка обычно в целом тесте (два модуля). */
 export const perTest: Record<string, number> = Object.fromEntries(
-  DOMAINS.flatMap((d) => d.skills.map((s) => [s.id, 2 * (RW_MODULE[s.id] ?? d.quota / d.skills.length)])),
+  DOMAINS.flatMap((d) => d.skills.map((s) => [s.id, d.quota ? (2 * d.quota) / d.skills.length : RW_MODULES[1][s.id]! + RW_MODULES[2][s.id]!])),
 );
 
 export function appTally(runs: TestRun[]): Record<string, Tally> {

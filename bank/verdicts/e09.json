@@ -1,0 +1,170 @@
+[
+ {
+  "id": "wic-123",
+  "hash": "59e98a1ea88e",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "fss-20",
+  "hash": "9c422ca9a995",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "inf-41",
+  "hash": "bfbb9a0b5342",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "cet-44",
+  "hash": "a622bc21ce10",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "trn-29",
+  "hash": "b07bbba37334",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "rhs-41",
+  "hash": "9a30a0623cb4",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "inf-49",
+  "hash": "52f7d0d83940",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "inf-48",
+  "hash": "d50579740a3d",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "wic-108",
+  "hash": "eb429e7c42e1",
+  "answer": "C",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "cet-42",
+  "hash": "83d46d940587",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "bnd-32",
+  "hash": "3fef03c10a92",
+  "answer": "D",
+  "also": [],
+  "note": "Answer is unaffected, but the sentence is redundant: it opens with 'As soon as the applause ended' and closes with 'after the concert'."
+ },
+ {
+  "id": "fss-54",
+  "hash": "a066bed14024",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "inf-43",
+  "hash": "1a8aa68b9ded",
+  "answer": "A",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "fss-38",
+  "hash": "d71bd8bd335e",
+  "answer": "A",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "ctc-23",
+  "hash": "2fbe51152da2",
+  "answer": "C",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "wic-107",
+  "hash": "1c3a7149da6f",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "wic-97",
+  "hash": "c34969654f90",
+  "answer": "A",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "fss-59",
+  "hash": "16d7d786010e",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "rhs-45",
+  "hash": "23f079254372",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "fss-28",
+  "hash": "837e0f92784f",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "trn-43",
+  "hash": "6998435e92f5",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "cid-47",
+  "hash": "ca6861ac6672",
+  "answer": "B",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "fss-75",
+  "hash": "d94624735f23",
+  "answer": "D",
+  "also": [],
+  "note": ""
+ },
+ {
+  "id": "fss-68",
+  "hash": "1990526511c5",
+  "answer": "C",
+  "also": [],
+  "note": ""
+ }
+]

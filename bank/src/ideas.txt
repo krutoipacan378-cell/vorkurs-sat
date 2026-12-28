@@ -134,7 +134,7 @@ Q: Which quotation from "The Lantern Road" most effectively illustrates the clai
 - "She thanked everyone, the postman and the priest and the boy who brought the milk, as if each had done her a great favor." || Здесь благодарит она сама, а нужно наоборот.
 
 === cet-03 | 1
-P: Researchers studying a town's new bicycle lanes hypothesize that the lanes have led some residents to cycle to work instead of driving.
+P: In 2021, a town painted bicycle lanes along its four busiest streets, all of which lead to the center, where most offices are located. Researchers studying the town's new bicycle lanes hypothesize that the lanes have led some residents to cycle to work instead of driving.
 Q: Which finding, if true, would most directly support the researchers' hypothesis?
 + In a survey, many residents who now cycle to work said they had driven until the lanes opened. || Прямо видно, что люди пересели с машины на велосипед после появления дорожек.
 - The lanes are wider than those in most other towns of the same size. || Ширина не говорит, кто ими пользуется.
